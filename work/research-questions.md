@@ -47,7 +47,7 @@ Answered by all seven themes together. Its method is the whole process, Discover
 
 | ID | Level | Question | Planned method (timeline step) | Evidence so far | Status |
 |---|---|---|---|---|---|
-| T2.1 | Major | Which signals make learners trust an expert with no formal credential, and how can the platform show them? | 1.3 competitor analysis (trust mechanisms), 1.4 mentee interviews, 1.5 survey, 4.2 user testing | Desk leads only: reputation systems have known biases, and national digital ID is widely used in Vietnam. See [Technological](pestel/technological.md) | partial |
+| T2.1 | Major | Which signals make learners trust an expert with no formal credential, and how can the platform show them? | 1.3 competitor analysis (trust mechanisms), 1.4 mentee interviews, 1.5 survey, 4.2 user testing | Desk leads only: reputation systems have known biases, national digital ID is widely used in Vietnam ([Technological](pestel/technological.md)), and in a 2025 online survey only 32% of scam victims reported to the authorities ([Social](pestel/social.md)) | partial |
 
 ## T3 Matching and fit
 *Objective 2: let learners find the right-fit mentor against their own expectations, so the relationship lasts longer.*
@@ -55,8 +55,8 @@ Answered by all seven themes together. Its method is the whole process, Discover
 | ID | Level | Question | Planned method (timeline step) | Evidence so far | Status |
 |---|---|---|---|---|---|
 | T3.1 | Major | What criteria do learners use to judge the right mentor, and do mentors judge fit the same way? Does this differ by domain? | 1.4 interviews, 1.5 survey | None yet | open |
-| T3.2 | Major | Which expectations (goal, level, format, style, budget, availability) must be aligned at the start for a relationship to continue? | 1.4 retrospective interviews, 2.1 personas, 2.3 journey map | None yet | open |
-| T3.3 | Major | Is better fit associated with longer mentoring relationships? | 1.4 retrospective interview questions (the exposé names this as a proxy for duration) | None yet. Related only: mentoring is linked to better career outcomes with small effects, and evidence on fully remote mentoring is thin ([Social](pestel/social.md)) | open |
+| T3.2 | Major | Which expectations (goal, level, format, style, budget, availability) must be aligned at the start for a relationship to continue? | 1.4 retrospective interviews, 2.1 personas, 2.3 journey map | None yet. Related lead on roles: Vietnam scores high on power distance and student mentors in one study saw themselves as authorities ([Social](pestel/social.md)) | open |
+| T3.3 | Major | Is better fit associated with longer mentoring relationships? | 1.4 retrospective interview questions (the exposé names this as a proxy for duration) | None yet. Related only: a meta-analysis of 112 studies links mentoring to favourable outcomes with generally small effects (correlations about 0.05 to 0.20), covering one-on-one mentoring and not online mentoring ([Social](pestel/social.md)). It does not test match quality or duration | open |
 | T3.4 | Major | Which matching approach finds the right mentor best: browse and search, a fit questionnaire, AI suggestions, or a mix? | 1.3 competitor analysis, 3.1 to 3.3 design, 4.2 user testing | None yet. Related lead: an AI-mediated first-contact prototype was linked to higher motivation and perceived competence in one study, abstract only ([Technological](pestel/technological.md)) | open |
 | RQ2 | Supporting | What criteria do mentees use to judge "the right mentor", and do they hold across a hard skill like coding and a soft skill like leadership coaching? | 1.4 interviews with mentees across domains, 1.5 survey (group comparison) | None yet | open |
 | RQ4 | Supporting | Does match quality correlate with how long a mentoring relationship lasts, compared with short one-off engagements? | 1.4 retrospective interview questions | None yet | open |

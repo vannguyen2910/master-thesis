@@ -62,11 +62,11 @@ Drawn only from the rows that remain, each backed by a source that was read.
 - Market size of online education in Vietnam: `KenResearch_2025_VNeLearning`. The willingness-to-pay study (`VJOL_WTPFeeBasedContent`) is now on the Economic page.
 - Freelancers and side income: `VietnamBriefing_2025_GigEconomy`.
 - Digital strategy: Resolution 57 is now on the Political page (about 60% of the English translation read). The text of Decision 131/QD-TTg is still to read.
-- Hierarchy norms in Vietnamese mentoring: `Nguyen_2020_PeerMentoringDiscourse`, `VNMentors_2022_HierarchyNegotiation`.
-- Career guidance and skills gap: `Tran_2013_SkillsHigherEdVN`.
-- Online fraud: `MPS_2025_OnlineFraud`.
+- Hierarchy norms in Vietnamese mentoring: Hofstede's power distance score and one peer-mentoring study (abstract only) are now on the Social page. The 2022 study on academic mentors (`VNMentors_2022_HierarchyNegotiation`) could not be opened (HTTP 403), so it stays `unknown`.
+- Career guidance and skills gap: `Tran_2013_SkillsHigherEdVN` is still unread. An ILO 2014 piece is on the Social page, and the 2025 paper by Andre, Webster and Le could not be reached.
+- Online fraud: now on the Social page from news reports of ministry figures and a National Cybersecurity Association survey. The ministry's own release is still to open (`MPS_2025_OnlineFraud`).
 - Influencers and career advice: `Vero_2025_VNInfluencers`, `Zety_2025_GenZMisinfluence`.
-- Population and demographics: UN World Population Prospects or census data (no library source yet).
+- Population and demographics: now on the Social page from DataReportal (UN data, October 2025). The UN or census release is still to open.
 - Zalo as the main channel: `Zalo_2026_UsageVN`.
 - AI quality in Vietnamese: `VMLU_2025_VietnameseBenchmark`.
 - Review patterns and advisor credibility: `Vassileva_2015_AdvisorCredibility`.
