@@ -44,6 +44,13 @@ Both Vietnam's AI law and the EU AI Act add transparency duties, with detailed r
 ## Images
 *None yet. Drop image files in this folder, number the names (`1-`, `2-`). Add the line `Source: title or link, date accessed` under each image here. Without a source line the caption reads `source unknown`.*
 
+**Figures from the sources**
+Cut from the PDF in `work/literature/`. The PDF does not state a licence, although the journal page lists the article as open access. **Check the licence before reusing the figure in the paper.**
+
+![Five boxes: recording of online lectures, compliance of online platform providers with GDPR, unauthorised access, data loss, and cyberattacks](figures/from-sources/jekabsone-2023-fig1-gdpr-challenges.png)
+
+*Figure 1. The main challenges experienced by adult education institutions in offering online learning and teaching in the context of data protection. From Jekabsone (2023), Figure 1. Licence not stated in the PDF. Cropped from the PDF page.*
+
 ## References
 APA 7, copied from `work/literature/index.md`. Tier A is peer-reviewed, B official, C industry, D news. Check the status before citing a figure in the paper.
 

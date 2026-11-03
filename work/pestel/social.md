@@ -48,8 +48,30 @@ Mentoring is linked to better career outcomes, with small effects, and evidence 
 |---|---|---|
 | `[Global]` Meta-analyses find mentoring linked to better career outcomes, but effects on objective outcomes are small. No meta-analysis isolating virtual mentoring was found (Allen et al., 2004; Eby et al., 2008) | Claims about the service should be modest and framed around perceived benefits. Fully remote mentoring evidence is thin | Medium |
 
+### Attitudes to AI
+
+Teachers in Viet Nam show the highest agreement among the systems charted that AI brings benefits, and students mostly use AI to get information and explanations.
+
+| Factor | Impact on the product | Level |
+|---|---|---|
+| `[Vietnam]` In the OECD's chart of the 2024 TALIS teacher survey, the OECD average for lower secondary teachers who used AI in teaching in the previous 12 months was 36%. Viet Nam has the highest value of all education systems charted on three benefit statements (AI helps write or improve lesson plans, adapt material to different abilities, and automate administrative tasks) and the lowest value on the statement that AI enables students to misrepresent others' work. The chart does not print Viet Nam's own values (OECD, 2026) | Teachers in Viet Nam appear open to AI as a helper. This is about school teachers, not mentors, so it is only a lead on attitudes to AI-assisted guidance (`inferred`) | Low |
+| `[Global]` In a survey of 7,000 students in seven European countries, the European average of students using AI outside school was 56% to get information, 45% to have concepts explained, 31% for complete solutions, 29% for interactive adaptive content and 20% for a personalised learning plan and progress tracking. The data are from the Vodafone Foundation (2025), as shown in the OECD report (OECD, 2026) | Students use AI mostly for information and explanations and little for planning, so a human may add structure and accountability (`inferred`). Europe, not Viet Nam | Low |
+
+
 ## Images
-*None yet. Drop image files in this folder, number the names (`1-`, `2-`). Add the line `Source: title or link, date accessed` under each image here. Without a source line the caption reads `source unknown`.*
+Figures cut from the PDFs in `work/literature/`. Each keeps its own source line. Credit the authors when you reuse one in the paper. The files are in `work/pestel/figures/from-sources/`.
+
+![Chart: lower secondary teachers' use of and opinions about AI in teaching in the 2024 TALIS survey, with Viet Nam marked at the highest value on three benefit statements](figures/from-sources/oecd-2026-fig1-4-teachers-ai-use.png)
+
+*Figure 1. Teachers' use of and opinions about AI in teaching, 2024. From OECD (2026), Figure 1.4, with data from the OECD TALIS 2024 database. Licence: CC BY 4.0, stated on page 4 of the report. Cropped from the PDF page.*
+
+![Chart: how European students use AI to study outside school, by country, with the European average falling from 56% for information to 20% for a personalised learning plan](figures/from-sources/oecd-2026-fig1-2-european-students-ai-use.png)
+
+*Figure 2. How European students use AI to study, 2024. From OECD (2026), Figure 1.2, with data from the Vodafone Foundation (2025). Licence: CC BY 4.0. Cropped from the PDF page. The OECD licence covers OECD material, so check its terms for third-party data.*
+
+![Word cloud of feedback from participants after using AI prompts to support career development, with helpful, answer, response and specific as the largest words](figures/from-sources/chang-2024-fig2-participant-feedback-wordcloud.png)
+
+*Figure 3. Word cloud of participant feedback after using AI prompts to support career development. From Chang et al. (2024), Figure 2. Licence: CC BY, stated on page 1 of the article. Original image, no changes.*
 
 ## References
 APA 7, copied from `work/literature/index.md`. Tier A is peer-reviewed, B official, C industry, D news. Check the status before citing a figure in the paper.

@@ -93,7 +93,15 @@ Charts use the numbers cited on this page. The flowchart is a reading of the cir
 *Figure 4. Vietnamese digital, AI and tutoring policies, 2022 to 2026. Events are evenly spaced, not to scale. Sources: see the References.*
 
 **Figures from the sources**
-No figure from the sources I hold fits this page. The PDFs in `work/literature/` are about AI in education and mentoring. UNESCO's guidance could not be opened. Resolution 57, Decision 146 and Circular 29 are text only.
+Cut from the PDF in `work/literature/`. The ADBI case study is licensed CC BY-NC-SA 4.0 (non-commercial, share-alike), stated on its first page. Credit the authors when you reuse a figure.
+
+![Timeline of the Internet Connection and Computers for Students programme: donations called for in August and September 2021, the Prime Minister announcing the programme on 12 September 2021, and implementation from September 2021 to February 2022](figures/from-sources/adbi-2022-fig1-program-timeline.png)
+
+*Figure 5. Summary of the programme timeline, Internet Connection and Computers for Students. From Dao et al. (2022), Figure 1. Licence: CC BY-NC-SA 4.0. Cropped from the PDF page.*
+
+![Doughnut chart: online learning equipment 72.3%, smartphones 15.5%, desktop computers and tablets 12.1%](figures/from-sources/adbi-2022-fig3-internet-connection-components.png)
+
+*Figure 6. Components of the Internet Connection and Computers for Students programme: online learning equipment 72.3%, smartphones 15.5%, desktop computers and tablets 12.1%. From Dao et al. (2022), Figure 3, with data from the Vietnam News Agency (2022). Licence: CC BY-NC-SA 4.0. Cropped from the PDF page.*
 
 ## References
 APA 7, copied from `work/literature/index.md`. Tier A is peer-reviewed, B official, C industry, D news. Check the status before citing a figure in the paper.

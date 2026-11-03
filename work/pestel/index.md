@@ -40,14 +40,14 @@ Drawn only from the rows that remain, each backed by a source that was read.
 **Threats**
 - **Data protection and localisation:** consent and cross-border rules (Uniconsent, n.d.) and the Cybersecurity Law's local storage and presence duties (Allen & Gledhill, 2026) add design constraints and cost. AI rules (Baker McKenzie, 2026; Gibson Dunn, 2026) add more, and some are still being written.
 - **Trust:** reputation systems are the main trust tool of platform markets but have known biases (Tadelis, 2016), and first contact is a friction point (Wang et al., 2026). Trust in non-credentialed experts needs design.
-- **Free anchor:** the best-known peer mentoring platform is free for mentees (ADPList, 2026), which sets a price anchor.
+- **Free anchor:** the best-known peer mentoring platform is free for mentees (ADPList, 2026), which sets a price anchor. A 2017 Vietnamese survey found a free mentality is the strongest drag on attitude to paying for online content (Nguyen & Tran, 2017).
 
 ## Implications
 1. **Design phone-first and low-bandwidth, and test with learners who have weaker devices and skills.** (National Statistics Office, 2025; World Bank, 2021; Bao, 2023; Dao et al., 2022)
 2. **Use AI to support the human relationship, not replace it, and label AI content.** Keep a human in every mentoring session and plan transparency for AI-generated content. (Chang et al., 2024; OECD, 2026; Baker McKenzie, 2026; Gibson Dunn, 2026)
 3. **Put consent, data minimisation and a localisation check into the service blueprint and the research plan now.** Cover session recording, vendors and storage location, and ask a lawyer or the supervisor whether the Cybersecurity Law applies. This should feed the open questions in `context/ethics-and-consent.md`. (Jekabsone, 2023; Uniconsent, n.d.; Allen & Gledhill, 2026)
 4. **Treat trust as a design problem and test it in the expert interviews (1.4) instead of assuming it.** Check identity verification, in-platform payment and communication, and how review context is shown. (Wang et al., 2026; Tadelis, 2016)
-5. **Test who pays and how much early, in the survey (1.5), against the free anchor.** (World Bank, 2026; ADPList, 2026)
+5. **Test who pays and how much early, in the survey (1.5), against the free anchor and the free-content habit.** (World Bank, 2026; ADPList, 2026; Nguyen & Tran, 2017)
 
 ## What this cannot tell us
 - It does not tell us what learners and experts need, what they would pay, or whether they would trust a non-credentialed mentor. Those come from the interviews and survey.
@@ -57,9 +57,9 @@ Drawn only from the rows that remain, each backed by a source that was read.
 
 **Removed on 2026-11-01 because the source was not opened. Read the source first, then add the row back:**
 - Youth unemployment and NEET: now on the Political page from news reports of the statistics office (Q4 2025). The release itself is still to open (`GSO_2025_YouthLabour`).
-- Digital economy size and payments detail: `eConomySEA_2025`.
-- Skill change by 2030: `WEF_2025_FutureOfJobs`.
-- Willingness to pay and market size: `KenResearch_2025_VNeLearning`, `VJOL_WTPFeeBasedContent`.
+- Digital economy size: now on the Economic page through a news article (Vietstock, 2025). The e-Conomy SEA report PDF is still to open (`eConomySEA_2025`).
+- Skill change by 2030: `WEF_2025_FutureOfJobs`. The World Economic Forum pages returned an access error (HTTP 403), so no figure could be read. `unknown`.
+- Market size of online education in Vietnam: `KenResearch_2025_VNeLearning`. The willingness-to-pay study (`VJOL_WTPFeeBasedContent`) is now on the Economic page.
 - Freelancers and side income: `VietnamBriefing_2025_GigEconomy`.
 - Digital strategy: Resolution 57 is now on the Political page (about 60% of the English translation read). The text of Decision 131/QD-TTg is still to read.
 - Hierarchy norms in Vietnamese mentoring: `Nguyen_2020_PeerMentoringDiscourse`, `VNMentors_2022_HierarchyNegotiation`.

@@ -91,7 +91,7 @@ Answered by all seven themes together. Its method is the whole process, Discover
 | ID | Level | Question | Planned method (timeline step) | Evidence so far | Status |
 |---|---|---|---|---|---|
 | T7.1 | Major | Which Vietnam conditions (payment, trust, regulation, access) change the model compared with the global baseline? | 1.1 desk research, 1.4 Vietnamese participants, 1.5 survey (Vietnam versus global) | Desk research only: see [PESTEL](pestel/index.md), especially [Political](pestel/political.md), [Legal](pestel/legal.md) and [Technological](pestel/technological.md). The exposé does not mention Vietnam, and `work/scope.md` lists the Vietnam scope as open | partial |
-| T7.2 | Major | What would learners pay and what would experts charge, and how does a free benchmark platform change that? | 1.5 survey, 1.4 interviews | None yet. Related: the best-known peer mentoring platform is free for mentees ([Economic](pestel/economic.md)). No Vietnamese willingness-to-pay data was found | open |
+| T7.2 | Major | What would learners pay and what would experts charge, and how does a free benchmark platform change that? | 1.5 survey, 1.4 interviews | Desk leads only: a 2017 survey of 309 Vietnamese internet users found a free mentality is the strongest drag on attitude to paying for online content, and the best-known peer mentoring platform is free for mentees ([Economic](pestel/economic.md)). Nothing on paying for mentoring itself | partial |
 
 ## Coverage check
 What each piece of work feeds, so nothing is done that answers no question.
