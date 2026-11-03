@@ -5,7 +5,7 @@ stage: "Discover"
 status: "draft"
 summary: "External context for a peer-to-peer mentoring service, at global level plus a Vietnam layer, 2026 to 2028, organised by factor and subgroup."
 takeaways:
-  - "Strongest constraints: data protection and cybersecurity rules for Vietnamese users (Uniconsent, n.d.; Allen & Gledhill, 2026)."
+  - "Strongest constraints: data protection and cybersecurity rules for Vietnamese users (National Assembly of Viet Nam, 2025a; 2025b)."
   - "Design phone-first: connectivity is high, but digital skills and computer ownership are low (National Statistics Office, 2025; World Bank, 2021)."
   - "Keep humans in the loop: AI supports the mentor and does not replace the mentor (Chang et al., 2024; OECD, 2026)."
 supports: []
@@ -38,14 +38,14 @@ Drawn only from the rows that remain, each backed by a source that was read.
 - **AI as helper:** AI that supports preparation, structure and matching (Chang et al., 2024; OECD, 2026) can reduce the effort for non-credentialed experts.
 
 **Threats**
-- **Data protection and localisation:** consent and cross-border rules (Uniconsent, n.d.) and the Cybersecurity Law's local storage and presence duties (Allen & Gledhill, 2026) add design constraints and cost. AI rules (Baker McKenzie, 2026; Gibson Dunn, 2026) add more, and some are still being written.
+- **Data protection and localisation:** consent and cross-border transfer rules (National Assembly of Viet Nam, 2025a) and the Cybersecurity Law's account checks, storage in Vietnam and branch duties for foreign providers (National Assembly of Viet Nam, 2025b) add design constraints and cost. The AI law's disclosure duties (National Assembly of Viet Nam, 2025c; Gibson Dunn, 2026) and tax withholding by platforms (Government of Viet Nam, 2025) add more, and several duties wait for decrees.
 - **Trust:** reputation systems are the main trust tool of platform markets but have known biases (Tadelis, 2016), and first contact is a friction point (Wang et al., 2026). Trust in non-credentialed experts needs design.
 - **Free anchor:** the best-known peer mentoring platform is free for mentees (ADPList, 2026), which sets a price anchor. A 2017 Vietnamese survey found a free mentality is the strongest drag on attitude to paying for online content (Nguyen & Tran, 2017).
 
 ## Implications
 1. **Design phone-first and low-bandwidth, and test with learners who have weaker devices and skills.** (National Statistics Office, 2025; World Bank, 2021; Bao, 2023; Dao et al., 2022)
-2. **Use AI to support the human relationship, not replace it, and label AI content.** Keep a human in every mentoring session and plan transparency for AI-generated content. (Chang et al., 2024; OECD, 2026; Baker McKenzie, 2026; Gibson Dunn, 2026)
-3. **Put consent, data minimisation and a localisation check into the service blueprint and the research plan now.** Cover session recording, vendors and storage location, and ask a lawyer or the supervisor whether the Cybersecurity Law applies. This should feed the open questions in `context/ethics-and-consent.md`. (Jekabsone, 2023; Uniconsent, n.d.; Allen & Gledhill, 2026)
+2. **Use AI to support the human relationship, not replace it, and label AI content.** Keep a human in every mentoring session and plan transparency for AI-generated content. (Chang et al., 2024; OECD, 2026; National Assembly of Viet Nam, 2025c; Gibson Dunn, 2026)
+3. **Put consent, data minimisation and a localisation check into the service blueprint and the research plan now.** Cover session recording, vendors and storage location, and ask a lawyer or the supervisor whether the Cybersecurity Law applies. This should feed the open questions in `context/ethics-and-consent.md`. (Jekabsone, 2023; National Assembly of Viet Nam, 2025a; 2025b)
 4. **Treat trust as a design problem and test it in the expert interviews (1.4) instead of assuming it.** Check identity verification, in-platform payment and communication, and how review context is shown. (Wang et al., 2026; Tadelis, 2016)
 5. **Test who pays and how much early, in the survey (1.5), against the free anchor and the free-content habit.** (World Bank, 2026; ADPList, 2026; Nguyen & Tran, 2017)
 
@@ -72,12 +72,12 @@ Drawn only from the rows that remain, each backed by a source that was read.
 - Review patterns and advisor credibility: `Vassileva_2015_AdvisorCredibility`.
 - Regional AI use: `HAI_2026_AIIndex`.
 - E-mentoring versus face to face: `Cotton_2018_EMentoringIT`.
-- Law on Data, Decree 147/2024, Decree 117/2025, EU Platform Work Directive: `Tilleke_2024_VNDataLaw`, `LuatVietnam_2024_Decree147`, `BakerMcKenzie_2025_VNDecree117`, `EU_2024_PlatformWorkDirective`.
+- Law on Data (`Tilleke_2024_VNDataLaw`) and the EU Platform Work Directive (`EU_2024_PlatformWorkDirective`): still unread, so `unknown`. Decree 117 is now on the Legal page from its English text, and Decree 147 through a KPMG summary.
 - Energy and carbon cost of AI: no source yet.
 
 **Still to verify in the rows that remain:**
 - The National Statistics Office release behind the household internet and smartphone figures.
-- The texts of Law 91/2025/QH15, Law 134/2025/QH15 and Law 116/2025/QH15 and the implementing decrees (cross-border transfer, impact assessment, localisation thresholds, minors, transition period for new services).
+- The implementing decrees: Decree 356/2025/ND-CP for the data law, the Government lists of basic and sensitive data, any decree on storage in Vietnam and on who is in scope of the Cybersecurity Law, and the decrees detailing the AI law. The three laws themselves were read in English translations, not the official Vietnamese texts.
 - Whether the EU AI omnibus was published in the Official Journal.
 - The rest of Resolution 57 and Decision 146 (about 40% of each page was not visible), the decision number of the National AI Strategy, and whether Decision 127 really ended.
 - Whether Circular 29/2024 reaches adult career mentoring: ask a lawyer or the supervisor.

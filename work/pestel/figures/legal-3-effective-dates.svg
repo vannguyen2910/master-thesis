@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-legal-dates-title fig-legal-dates-desc" id="legal-3-effective-dates-root">
+        <title id="fig-legal-dates-title">Timeline of Vietnamese and EU digital rules coming into force</title>
+        <desc id="fig-legal-dates-desc">Timeline: Decree 147 on 25 December 2024, Decree 117 on 1 July 2025, the Data Protection Law on 1 January 2026, the AI Law on 1 March 2026, the Cybersecurity Law on 1 July 2026 and EU AI Act transparency rules on 2 August 2026.</desc>
+        <defs>
+      <style>#legal-3-effective-dates-root { --color-paper:   #f5f5f5;   
+      --color-ink:     #2d3142;   
+      --color-muted:   #4f5d75;   
+      --color-accent:  #bf4520;   
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #legal-3-effective-dates-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #legal-3-effective-dates-root .diagram-container { width: 100%; overflow-x: auto; }
+      #legal-3-effective-dates-root .diagram-container { overflow-x: visible; }</style>
+          <marker id="legal-3-effective-dates-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="legal-3-effective-dates-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="legal-3-effective-dates-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+          <!-- OPTIONAL: dot-pattern background. Uncomment the <pattern> and the second <rect> below if you want the dotted paper look. -->
+          <!--
+          <pattern id="legal-3-effective-dates-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
+          </pattern>
+          -->
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+<text x="40" y="36" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.14em">EVENLY SPACED, NOT TO SCALE</text>
+<line x1="60" y1="232" x2="900" y2="232" stroke="#4f5d75" stroke-width="1.2"/>
+<line x1="100" y1="190" x2="100" y2="226" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="100" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="100" y="140" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">25 Dec 2024</text>
+<text x="100" y="158" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Decree 147</text>
+<text x="100" y="174" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Internet services and</text>
+<text x="100" y="188" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">online information</text>
+<line x1="252" y1="238" x2="252" y2="274" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="252" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="252" y="292" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">1 Jul 2025</text>
+<text x="252" y="310" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Decree 117</text>
+<text x="252" y="326" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Tax withheld by</text>
+<text x="252" y="340" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">platforms</text>
+<line x1="404" y1="190" x2="404" y2="226" stroke="#bf4520" stroke-width="1"/>
+<circle cx="404" cy="232" r="5" fill="#bf4520" stroke="#bf4520" stroke-width="1.5" fill-opacity="0.12"/>
+<text x="404" y="140" fill="#bf4520" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">1 Jan 2026</text>
+<text x="404" y="158" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Data Protection Law</text>
+<text x="404" y="174" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Consent, cross-border</text>
+<text x="404" y="188" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">transfer</text>
+<line x1="556" y1="238" x2="556" y2="274" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="556" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="556" y="292" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">1 Mar 2026</text>
+<text x="556" y="310" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">AI Law</text>
+<text x="556" y="326" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Disclosure of AI;</text>
+<text x="556" y="340" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">marking AI content</text>
+<line x1="708" y1="190" x2="708" y2="226" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="708" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="708" y="140" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">1 Jul 2026</text>
+<text x="708" y="158" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Cybersecurity Law</text>
+<text x="708" y="174" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Account checks, local</text>
+<text x="708" y="188" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">storage</text>
+<line x1="860" y1="238" x2="860" y2="274" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="860" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="860" y="292" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">2 Aug 2026</text>
+<text x="860" y="310" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">EU AI Act</text>
+<text x="860" y="326" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Transparency rules</text>
+<text x="860" y="340" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">(per Gibson Dunn)</text>
+<line x1="40" y1="384" x2="920" y2="384" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="40" y="400" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="392" width="16" height="10" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.1"/>
+<text x="136" y="400" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Rule coming into force</text>
+<rect x="292" y="392" width="16" height="10" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.12"/>
+<text x="316" y="400" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Focal: the data law that applies to the research too</text>
+<text x="40" y="428" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Sources: Government of Viet Nam (2025); National Assembly of Viet Nam (2025a, 2025b, 2025c); KPMG (2025); Gibson Dunn (2026).</text>
+      </svg>
