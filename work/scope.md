@@ -24,6 +24,7 @@ Mục tiêu một dòng: giúp chuyên gia chia sẻ và kiếm tiền từ chuy
 ## Users and constraints
 - **Mentor:** chuyên gia có kinh nghiệm thực tế, không có bằng cấp sư phạm, chưa biết đóng gói offer.
 - **Mentee:** người học, nhiều người còn mới vào nghề và chưa có case study riêng.
+- **Phạm vi thị trường (quyết định D1, 2026-11-03):** đề tài scope global theo domain; Vietnam là lens cho nghiên cứu và cho service dự định chạy. Tuyển người ở Vietnam khi có thể nhưng không hứa kết quả riêng cho Vietnam.
 - **Constraints:** mẫu nhỏ và purposive qua 4 domain; recruitment ngoài domain design có rủi ro lịch; thời gian không đủ để quan sát mối quan hệ kết thúc, nên match quality so với thời lượng chỉ nghiên cứu qua kể lại hồi cứu (xem `work/thesis-expose.md` §9).
 
 ## What I already believe
@@ -41,4 +42,4 @@ Mục tiêu một dòng: giúp chuyên gia chia sẻ và kiếm tiền từ chuy
 ## Open questions for the next conversation
 - Domain nào cho lần tiếp cận đầu tiên?
 - Metric thành công nào và baseline lấy từ đâu?
-- Phạm vi thị trường: giữ global với lớp Vietnam, hay thu hẹp?
+- ~~Phạm vi thị trường: giữ global với lớp Vietnam, hay thu hẹp?~~ Đã quyết định: global, Vietnam là lens (xem `insights/decisions/D1.md`). Còn cần supervisor xác nhận.

@@ -20,7 +20,7 @@ supports: []
 
 ## Scope
 - **Product:** a peer-to-peer mentoring service that matches independent experts (no formal educator credentials) with learners across domains.
-- **Market and layers:** global level first, with a Vietnam layer for each factor. Tags in the Factor column: `[Global]`, `[Vietnam]`, `[EU]` (SRH and GDPR apply to the research itself).
+- **Market and layers:** global level first, with a Vietnam layer for each factor. Decided on 2026-11-03: the thesis is scoped globally and Vietnam is the lens (decision D1). Tags in the Factor column: `[Global]`, `[Vietnam]`, `[EU]` (SRH and GDPR apply to the research itself).
 - **Time horizon:** 2026 to 2028 (about 24 months).
 - **Decisions this serves:** (1) thesis positioning in the exposé: why now, why Vietnam, which constraints matter; (2) service concept choices: matching, trust, pricing, data handling.
 
