@@ -99,6 +99,7 @@ What each piece of work feeds, so nothing is done that answers no question.
 | Output | Feeds | Note |
 |---|---|---|
 | Desk research, PESTEL (1.1) | Main, T7.1, T5.1, T2.1 | Context and constraints: why now, Vietnam, regulation. The Technological page leads to T5.1 and T2.1 |
+| Stakeholder map (1.1) | T1.1, T2.1, T3.4, T7.1, T7.2, Main | Who needs what, from the PESTEL sources; mentors' and mentees' needs stay `assumed` until interviews. See [stakeholder map](stakeholder-map.md) |
 | Competitor analysis (1.3) | T3.4, T2.1, RQ1, Main | Matching approaches, trust mechanisms, the gap statement |
 | Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each |
 | Survey (1.5) | T1.1, T2.1, T3.1, T7.1, T7.2, RQ1 to RQ3, RQ6 to RQ8 | Group comparison across domains and Vietnam versus global |
