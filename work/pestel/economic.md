@@ -14,7 +14,7 @@ order: 2
 ## Summary
 The economy supports paid online learning, but price is the main open question. Five points matter.
 
-**Growth.** The World Bank forecast 6.8% growth for 2026 in May after 8% in 2025 (World Bank, 2026). News reports of its October update say it raised the 2026 forecast to 7.4% and put inflation at 4.2%, with a warning that dependence on AI-related manufacturing could become a vulnerability (Minh Vu, 2026; The Star, 2026).
+**Growth.** The World Bank forecast 6.8% growth for 2026 in May after 8% in 2025 (World Bank, 2026a). News reports of its October update say it raised the 2026 forecast to 7.4% and put inflation at 4.2%, with a warning that dependence on AI-related manufacturing could become a vulnerability (Minh Vu, 2026; The Star, 2026).
 
 **Incomes.** In the 2024 household survey, income per person was VND 5.4 million a month. It was VND 6.9 million in cities and 4.5 million in rural areas, so city income is more than 1.5 times rural income. Education spending was VND 9.5 million per student a year, up 36.3% from 2022 (Than, 2025).
 
@@ -33,7 +33,7 @@ Growth is strong and was revised up in October, but the World Bank names externa
 
 | Factor | Impact on the product | Level |
 |---|---|---|
-| `[Vietnam]` Strong growth: 8% in 2025, World Bank forecast 6.8% for 2026 (May 2026). Risks named: global softness, oil shock, domestic vulnerabilities. (World Bank, 2026) | Rising incomes support paid learning and mentoring, but shocks may make learners price-sensitive | Medium |
+| `[Vietnam]` Strong growth: 8% in 2025, World Bank forecast 6.8% for 2026 (May 2026). Risks named: global softness, oil shock, domestic vulnerabilities. (World Bank, 2026a) | Rising incomes support paid learning and mentoring, but shocks may make learners price-sensitive | Medium |
 | `[Vietnam]` The World Bank's October 2026 East Asia and Pacific update, as reported, raised Vietnam's 2026 forecast to 7.4% (up 1.1 points, the largest upward revision in Asia-Pacific), driven by manufacturing and exports of high-tech and AI-related goods, with inflation averaging 4.2% on fuel, housing and utility costs. It warns that dependence on AI-related manufacturing and trade could become a vulnerability if global AI activity slows. Third-quarter 2026 growth was 9.95% according to the National Statistics Office, via Xinhua. The World Bank page itself was not reached (Minh Vu, 2026; The Star, 2026) | Strong growth and incomes support paid learning, while 4.2% inflation and external dependence may keep learners price-sensitive (`inferred`) | Medium |
 
 ### Incomes and household spending
@@ -91,11 +91,11 @@ Cut from the PDF in `work/literature/`. The World Bank copyright page allows rep
 
 ![Line chart of real retail sales growth and real average monthly income growth, year on year, from Q1 2023 to Q1 2026](figures/from-sources/wb-2026-update-fig19-retail-sales-and-income.png)
 
-*Figure 4. Real retail sales and real average monthly income, year-on-year growth, Q1-23 to Q1-26. From World Bank (2026), Viet Nam Economic Update May 2026, Figure 19, with data from the NSO and World Bank calculations. Cropped from the PDF page.*
+*Figure 4. Real retail sales and real average monthly income, year-on-year growth, Q1-23 to Q1-26. From World Bank (2026b), Viet Nam Economic Update May 2026, Figure 19, with data from the NSO and World Bank calculations. Cropped from the PDF page.*
 
 ![Bar chart of private consumption growth and its contribution to GDP growth, 2017 to 2020, 2021 to 2022, 2023, 2024, 2025 and Q1 2026](figures/from-sources/wb-2026-update-fig18-private-consumption.png)
 
-*Figure 5. Private consumption, growth rate and contribution to GDP growth, 2017-20 to Q1-26. From World Bank (2026), Viet Nam Economic Update May 2026, Figure 18, with data from the NSO and World Bank calculations. Cropped from the PDF page.*
+*Figure 5. Private consumption, growth rate and contribution to GDP growth, 2017-20 to Q1-26. From World Bank (2026b), Viet Nam Economic Update May 2026, Figure 18, with data from the NSO and World Bank calculations. Cropped from the PDF page.*
 
 ## References
 APA 7, copied from `work/literature/index.md`. Tier A is peer-reviewed, B official, C industry, D news. Check the status before citing a figure in the paper.
@@ -110,4 +110,5 @@ APA 7, copied from `work/literature/index.md`. Tier A is peer-reviewed, B offici
 - The Star. (2026, October 7). *World Bank forecasts Vietnam's GDP growth at 7.4% in 2026*. The Star (Malaysia). https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/07/world-bank-forecasts-vietnam039s-gdp-growth-at-74-in-2026 *Tier D · Read · `TheStar_2026_WB74`*
 - Viet Nam News. (2026a, January 9). *Youth joblessness remains stubborn despite labour gains*. https://vietnamnews.vn/society/1763397/youth-joblessness-remains-stubborn-despite-labour-gains.html *Tier D · Read · `VNS_2026_YouthJobless`*
 - Vietstock. (2025, November 26). *Vietnam's digital economy to touch $39 billion in 2025*. https://en.vietstock.vn/2025/11/vietnams-digital-economy-to-touch-39-billion-in-2025-38-625181.htm `[credits VIR and the report; segment figures add to USD 40 billion]` *Tier D · Read · `Vietstock_2025_eConomy`*
-- World Bank. (2026, May 15). *Viet Nam's economy remains resilient, but sustained reforms are key to navigating heightened uncertainty* [Press release]. https://www.worldbank.org/en/news/press-release/2026/05/15/viet-nam-s-economy-remains-resilient-but-sustained-reforms-are-key-to-navigating-heightened-uncertainty-wb *Tier B · Read (press release only; the October update through news only) · `WB_2026_VNEconomicUpdate`*
+- World Bank. (2026a, May 15). *Viet Nam's economy remains resilient, but sustained reforms are key to navigating heightened uncertainty* [Press release]. https://www.worldbank.org/en/news/press-release/2026/05/15/viet-nam-s-economy-remains-resilient-but-sustained-reforms-are-key-to-navigating-heightened-uncertainty-wb *Tier B · Read (press release only; the October update through news only) · `WB_2026_VNEconomicUpdate`*
+- World Bank. (2026b, May). *Viet Nam economic update, May 2026: Sustaining reforms, navigating uncertainty*. World Bank Group. https://documents1.worldbank.org/curated/en/099740005122628080/pdf/IDU-2ee874ce-e0c0-462b-9571-99e553ef83c9.pdf `[title taken from the cover; verify]` *Tier B · Read (Figures 18 and 19 and the licence page) · `WB_2026_VNEconomicUpdateReport`*

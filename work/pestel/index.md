@@ -47,7 +47,7 @@ Drawn only from the rows that remain, each backed by a source that was read.
 2. **Use AI to support the human relationship, not replace it, and label AI content.** Keep a human in every mentoring session and plan transparency for AI-generated content. (Chang et al., 2024; OECD, 2026; National Assembly of Viet Nam, 2025c; Gibson Dunn, 2026)
 3. **Put consent, data minimisation and a localisation check into the service blueprint and the research plan now.** Cover session recording, vendors and storage location, and ask a lawyer or the supervisor whether the Cybersecurity Law applies. This should feed the open questions in `context/ethics-and-consent.md`. (Jekabsone, 2023; National Assembly of Viet Nam, 2025a; 2025b)
 4. **Treat trust as a design problem and test it in the expert interviews (1.4) instead of assuming it.** Check identity verification, in-platform payment and communication, and how review context is shown. (Wang et al., 2026; Tadelis, 2016)
-5. **Test who pays and how much early, in the survey (1.5), against the free anchor and the free-content habit.** (World Bank, 2026; ADPList, 2026; Nguyen & Tran, 2017)
+5. **Test who pays and how much early, in the survey (1.5), against the free anchor and the free-content habit.** (World Bank, 2026a; ADPList, 2026; Nguyen & Tran, 2017)
 
 ## What this cannot tell us
 - It does not tell us what learners and experts need, what they would pay, or whether they would trust a non-credentialed mentor. Those come from the interviews and survey.
@@ -73,7 +73,7 @@ Drawn only from the rows that remain, each backed by a source that was read.
 - Regional AI use: `HAI_2026_AIIndex`.
 - E-mentoring versus face to face: `Cotton_2018_EMentoringIT`.
 - Law on Data (`Tilleke_2024_VNDataLaw`) and the EU Platform Work Directive (`EU_2024_PlatformWorkDirective`): still unread, so `unknown`. Decree 117 is now on the Legal page from its English text, and Decree 147 through a KPMG summary.
-- Energy and carbon cost of AI: no source yet.
+- Energy and carbon cost of AI: `unknown`. The IEA report is behind a bot check and was not read, and I did not bypass it. Vietnam's data centre capacity is now on the Environmental page.
 
 **Still to verify in the rows that remain:**
 - The National Statistics Office release behind the household internet and smartphone figures.
