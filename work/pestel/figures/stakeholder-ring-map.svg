@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 764" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-ring-title fig-ring-desc" id="stakeholder-ring-map-root">
+        <title id="fig-ring-title">Ring map of stakeholders around the mentoring service</title>
+        <desc id="fig-ring-desc">Concentric rings around the mentoring service: mentors, mentees and the supervisor to manage closely; regulators, ethics, participants, families and schools to keep satisfied or informed; competitors, payment providers, vendors, channels, national ID and employers to monitor.</desc>
+        <defs>
+      <style>#stakeholder-ring-map-root { --color-paper:   #f5f5f5;   
+      --color-ink:     #2d3142;   
+      --color-muted:   #4f5d75;   
+      --color-accent:  #bf4520;   
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #stakeholder-ring-map-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #stakeholder-ring-map-root .diagram-container { width: 100%; overflow-x: auto; }
+      #stakeholder-ring-map-root .diagram-container { overflow-x: visible; }</style>
+          <marker id="stakeholder-ring-map-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="stakeholder-ring-map-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="stakeholder-ring-map-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+          <!-- OPTIONAL: dot-pattern background. Uncomment the <pattern> and the second <rect> below if you want the dotted paper look. -->
+          <!--
+          <pattern id="stakeholder-ring-map-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
+          </pattern>
+          -->
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+<circle cx="480" cy="348" r="332" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.015" stroke-opacity="0.25"/>
+<circle cx="480" cy="348" r="236" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.35"/>
+<circle cx="480" cy="348" r="140" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.05" stroke-opacity="0.5"/>
+<circle cx="480" cy="348" r="48" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="480" y="346" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Mentoring</text>
+<text x="480" y="361" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">service</text>
+<rect x="440" y="240" width="84" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="440" y="240" width="84" height="28" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="482.0" y="258.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Mentors</text>
+<rect x="440" y="428" width="84" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="440" y="428" width="84" height="28" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="482.0" y="446.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Mentees</text>
+<rect x="532" y="336" width="84" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="532" y="336" width="84" height="28" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="574.0" y="354.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Supervisor</text>
+<rect x="300" y="200" width="92" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="300" y="200" width="92" height="28" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.3"/>
+<text x="346.0" y="218.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Regulators</text>
+<rect x="568" y="200" width="92" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="568" y="200" width="92" height="28" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.3"/>
+<text x="614.0" y="218.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">SRH ethics</text>
+<rect x="564" y="468" width="96" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="564" y="468" width="96" height="28" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.3"/>
+<text x="612.0" y="486.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Participants</text>
+<rect x="324" y="476" width="84" height="40" rx="6" fill="#f5f5f5"/>
+<rect x="324" y="476" width="84" height="40" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.3"/>
+<text x="366.0" y="493.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Families</text>
+<text x="366.0" y="507.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">and peers</text>
+<rect x="248" y="328" width="84" height="40" rx="6" fill="#f5f5f5"/>
+<rect x="248" y="328" width="84" height="40" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.3"/>
+<text x="290.0" y="345.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Schools and</text>
+<text x="290.0" y="359.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">careers</text>
+<rect x="288" y="84" width="104" height="40" rx="6" fill="#f5f5f5"/>
+<rect x="288" y="84" width="104" height="40" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.2"/>
+<text x="340.0" y="101.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Competing</text>
+<text x="340.0" y="115.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">platforms</text>
+<rect x="428" y="44" width="104" height="40" rx="6" fill="#f5f5f5"/>
+<rect x="428" y="44" width="104" height="40" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.2"/>
+<text x="480.0" y="61.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Payment</text>
+<text x="480.0" y="75.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">providers</text>
+<rect x="568" y="84" width="104" height="40" rx="6" fill="#f5f5f5"/>
+<rect x="568" y="84" width="104" height="40" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.2"/>
+<text x="620.0" y="101.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Video, cloud</text>
+<text x="620.0" y="115.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">and AI vendors</text>
+<rect x="568" y="572" width="104" height="40" rx="6" fill="#f5f5f5"/>
+<rect x="568" y="572" width="104" height="40" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.2"/>
+<text x="620.0" y="589.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Zalo and</text>
+<text x="620.0" y="603.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Facebook</text>
+<rect x="428" y="616" width="104" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="428" y="616" width="104" height="28" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.2"/>
+<text x="480.0" y="634.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">VNeID</text>
+<rect x="288" y="580" width="104" height="28" rx="6" fill="#f5f5f5"/>
+<rect x="288" y="580" width="104" height="28" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.2"/>
+<text x="340.0" y="598.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Employers</text>
+<text x="386" y="346" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">MANAGE</text>
+<text x="386" y="358" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">CLOSELY</text>
+<text x="668" y="346" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">KEEP SATISFIED</text>
+<text x="668" y="358" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">OR INFORMED</text>
+<text x="196" y="352" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">MONITOR</text>
+<line x1="40" y1="692" x2="920" y2="692" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="40" y="708" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="700" width="16" height="10" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.12"/>
+<text x="136" y="708" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">The service and its operator</text>
+<rect x="348" y="700" width="16" height="10" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="372" y="708" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Stakeholder, placed by priority</text>
+<text x="40" y="740" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Source: work/stakeholder-map.md. Rings are my rating of influence and interest, inferred, and not yet checked with the owner.</text>
+      </svg>

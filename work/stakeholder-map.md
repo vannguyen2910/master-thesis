@@ -45,7 +45,11 @@ At the start, or whenever a decision keeps stalling.
 | Researcher (you) | Owner of the thesis and the planned service | High | High | Deadline 28 March 2027; small purposive sample; wants to run the service in Vietnam (decision D1) | Decide the order of 1.2, 1.3 and 1.4 |
 
 ## Grid
-- **Manage closely** (high influence, high interest): mentors, platform operator, supervisor, researcher.
+![Ring map: the mentoring service at the centre, mentors, mentees and supervisor in the inner ring, regulators, SRH ethics, participants, families and peers, and schools and careers in the middle ring, and platforms, payment, vendors, channels, ID and employers in the outer ring](pestel/figures/stakeholder-ring-map.svg)
+
+*Rings are my rating of influence and interest (inferred, not yet checked with the owner). The platform operator and researcher are the service itself, shown at the centre.*
+
+- **Manage closely** (high influence, high interest): mentors, mentees, platform operator, supervisor, researcher.
 - **Keep satisfied** (high influence, low interest): regulators, SRH ethics.
 - **Keep informed** (lower influence, higher interest): mentees' families and peers, schools and career services, participants.
 - **Monitor:** competing platforms, payment providers, vendors, channels, ID infrastructure, employers.
