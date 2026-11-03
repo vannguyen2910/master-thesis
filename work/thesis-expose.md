@@ -62,6 +62,8 @@ This thesis has two objectives:
 1. **Design and evaluate a service concept** that lets independent experts across varied domains package and share their knowledge through mentoring, capturing monetary value as well as non-monetary value such as reputation, recognition, and community, without needing formal teaching qualifications.
 2. **Enable learners to find the right-fit mentor** against their own expectations, on the premise that a stronger match should, as a downstream outcome, sustain a longer and more effective mentoring relationship than the short, ad hoc engagements common today.
 
+AI is used across the mentoring journey itself (packaging, matching, onboarding), not only as a market trend that justifies the idea, so the concept also examines where AI reduces friction and where it could undermine trust.
+
 ---
 
 ## 4. Key Research Questions
@@ -80,12 +82,15 @@ This thesis has two objectives:
 6. What distinct mentee profiles exist across the studied domains, and what attributes, motivation, experience level, expectations, and budget, define each?
 7. What distinct mentor profiles exist across the studied domains, and what attributes, expertise level, teaching/coaching style, availability, and pricing approach, define each?
 8. Beyond direct income, what motivates professionals to package and share their expertise, passion, community-building, reputation, recognition, or job-market and career-security concerns, and how do these motivations shape what they want from the service?
+9. Where across the journey (matching, onboarding, content packaging, ongoing support) can AI meaningfully reduce friction, and where might it undermine trust instead?
 
 ---
 
 ## 5. Scope
 
 This study covers expertise broadly rather than staying inside one field, because the central question, whether one matching and enablement model can work across very different kinds of expertise, only gets answered credibly with contrast built into the research. Rather than trying to cover "any skill" at once, the study uses a small number of contrasting domains as comparative cases: coding (a hard skill with established platforms), a language (a hard skill where pricing and trust norms are already standardised through platforms like Preply), design (a hybrid, creative skill still mostly informal and unpaid via platforms like ADPList), and a soft skill such as leadership or career coaching (the most intangible of the four, and the hardest to package into teachable units).
+
+Which domain to approach first is still open and will be decided once the discovery interviews show where recruitment and contrast are strongest.
 
 This is a deliberate choice, not a shortcut. A small, purposive, cross-domain sample stress-tests whether a single service model holds up or needs to flex by domain, which a large survey covering every possible field couldn't do as well. Recruitment leans on the researcher's own network (ADPList, an internal mentoring practice, the design community) for the design domain, and on outreach through the relevant peer platforms and referrals for coding, language, and soft-skill coaching.
 

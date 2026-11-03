@@ -46,6 +46,45 @@ supports: []
 
 ## Entries
 
+### 2026-10-12 · Setup · Moving problem, objectives and key questions into the workspace files
+- **Tags:** #setup #global #vietnam
+- **Goal of this session:** Put the owner's raw notes (problem, objectives, why now, key questions) into the related files
+- **What I did:** Filled `context/product-and-users.md`, `context/open-questions.md`, `work/scope.md` and `work/assumptions-map.md`. Added to `work/thesis-expose.md`: AI-across-the-journey sentence in §3, RQ9 in §4, an open-domain sentence in §5
+- **Sources / data used:** Owner's notes in chat; `work/thesis-expose.md`. No new external sources
+- **Findings:** Most of the notes were already in the exposé. Three ideas were new: AI across the whole journey, the open choice of first domain, and AI as a trust risk
+- **Decisions and why:** All pain points and beliefs are marked `assumed` because no interview data exists yet. No O/H items created: opportunities need evidence
+- **Problems / open questions:** First domain not chosen; no success metric or baseline; agreement status "not available"
+- **Next step:** Plan the interview guide and recruitment per domain; verify "Not verified yet" items in the PESTEL file
+- **Time spent:**
+
+---
+
+### 2026-10-12 · 1.1 Desk research · PESTEL, second round (new insights beyond the library)
+- **Tags:** #pestel #economic #social #technological #legal #vietnam #global #decision
+- **Goal of this session:** Find new insights outside the existing library: willingness to pay, trust, cultural barrier, payments, regulation, market benchmarks
+- **What I did:** Claude ran 19 web searches and opened 6 pages; added 15 rows to `work/pestel/index.md` and 19 sources to the library. Renumbered the Ref column
+- **Sources / data used:** See `literature/index.md` rows added in this round (SBV, ADPList, MPS, Allen & Gledhill and others)
+- **Findings:** (1) Free benchmark platform and "free mentality" make pricing the main economic risk; (2) online fraud and weak star ratings make trust the main design risk; (3) the Cybersecurity Law (1 Jul 2026) may require local data storage and a local presence; (4) hierarchy is real but negotiable; (5) QR payments and Zalo are the local rails; (6) mentoring effectiveness evidence is positive but small
+- **Decisions and why:** Added subgroups for market benchmarks, trust and online safety, tax and payments, online platform duties. Kept B-tier claims flagged where only news reports were read
+- **Problems / open questions:** No Vietnam-specific willingness-to-pay data for mentoring; several pages were not reachable; Springer page for Vassileva 2015 blocked; law texts not read
+- **Next step:** Verify the "Not verified yet" list, then ask the supervisor or a lawyer about the Cybersecurity Law scope
+- **Time spent:**
+
+---
+
+### 2026-10-12 · 1.1 Desk research · PESTEL, all six factors (first full draft)
+- **Tags:** #pestel #political #economic #social #technological #environmental #legal #vietnam #global #decision
+- **Goal of this session:** Fill the PESTEL template for all six factors, global level plus a Vietnam layer, 2026 to 2028, to serve thesis positioning and service concept choices
+- **What I did:** Copied the PESTEL template into `work/_templates/`. Claude ran web searches and opened 11 pages (World Bank, law-firm and news pages) and drafted `work/pestel/index.md`. Reused the existing Technological notes. Added 12 sources to the library
+- **Sources / data used:** See `literature/index.md` rows dated 2026-10-12, plus the existing Technological notes
+- **Findings:** Strongest demand signals are youth labour-market stress in Vietnam and AI-driven skill change; strongest constraints are the Vietnam PDPL (in force 1 Jan 2026), the Vietnam AI law (in force 1 Mar 2026), the EU rules, and trust in non-credentialed experts. Most Vietnam figures came through news or law-firm summaries
+- **Decisions and why:** Scope = global + Vietnam layer, English, Tier A/B for claims, Tier C only flagged. Environmental kept short because it has low impact on the decision
+- **Problems / open questions:** No Tier A source yet for the cultural factor (hierarchy and peer mentoring in Vietnam). Law texts and official statistics releases not read. Unclear whether the EU AI omnibus was published
+- **Next step:** Verify the items listed under "Not verified yet" in the PESTEL file, then build the stakeholder map and system map (1.1)
+- **Time spent:**
+
+---
+
 ### 2026-10-11 · 1.1 Desk research · PESTEL, Technological: replacement sources for tech-data
 - **Tags:** #pestel #technological #tech-data #legal
 - **Goal of this session:** Replace the dropped Tandirerung source with stronger sources for `#tech-data`

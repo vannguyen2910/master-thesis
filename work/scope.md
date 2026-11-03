@@ -2,30 +2,43 @@
 type: "scope"
 title: "Scope"
 stage: "Discover"
-status: "planned"
+status: "draft"
 summary: "The business question, the outcome it should move, who you build for, and what you assume."
 supports: []
 ---
 *Giai đoạn Discover. Cùng xác định với PO và business, hoặc viết thành assumptions nếu bạn không liên hệ được họ.*
 
 ## Business question (in their words)
+Đây là đề tài thesis nên chủ dự án tự đặt câu hỏi (nguồn: `work/thesis-expose.md` §4):
+
+> How can a peer-to-peer service be designed to match independent experts with learners based on expectations, and enable effective teaching, without relying on formal educator credentials?
+
+Mục tiêu một dòng: giúp chuyên gia chia sẻ và kiếm tiền từ chuyên môn qua mentoring và teaching mà không cần trở thành educator chuyên nghiệp.
 
 ## Outcome and success metric
-- Outcome:
-- Metric và baseline:
-- Xác nhận bởi / ngày:
-- Status: confirmed / assumed
+- Outcome: chuyên gia đóng gói và bán được kiến thức; mentee tìm được mentor đúng kỳ vọng và giữ mối quan hệ dài hạn.
+- Metric và baseline: chưa xác định (unknown)
+- Xác nhận bởi / ngày: chưa có
+- Status: assumed
 
 ## Users and constraints
+- **Mentor:** chuyên gia có kinh nghiệm thực tế, không có bằng cấp sư phạm, chưa biết đóng gói offer.
+- **Mentee:** người học, nhiều người còn mới vào nghề và chưa có case study riêng.
+- **Constraints:** mẫu nhỏ và purposive qua 4 domain; recruitment ngoài domain design có rủi ro lịch; thời gian không đủ để quan sát mối quan hệ kết thúc, nên match quality so với thời lượng chỉ nghiên cứu qua kể lại hồi cứu (xem `work/thesis-expose.md` §9).
 
 ## What I already believe
-*Ba đến năm nhận định. Bạn sẽ kiểm tra chúng trong Discover.*
-1.
-2.
-3.
+*Ba đến năm nhận định. Bạn sẽ kiểm tra chúng trong Discover. Tất cả là **assumed**, chưa có evidence từ nguồn đã ẩn danh.*
+1. Vấn đề là matching và enablement, không phải thiếu nguồn cung: nhiều chuyên gia có năng lực nhưng chưa được kiếm tiền, trong khi mentee khó tiếp cận mentor. (assumed)
+2. Mentoring ngắn hạn là triệu chứng của việc kỳ vọng, level và format không khớp ngay từ đầu; match đúng sẽ giữ mối quan hệ dài hơn. (assumed)
+3. Động lực của mentor vượt ra ngoài tiền: passion, community, reputation, recognition, an toàn nghề nghiệp. (assumed)
+4. AI có thể bỏ phần lớn công sức đóng gói kiến thức, nên chuyên gia không cần trở thành educator. (assumed)
+5. Tiêu chí chọn mentor có thể khác giữa hard skill và soft skill. (assumed)
 
 ## Agreement status
-**agreed / pending / not available**
-Ai đã được hỏi, khi nào, và họ nói gì:
+**not available**
+Đề tài do chủ dự án tự đề xuất; supervisor chưa xác nhận (xem `work/thesis-expose.md`, "to be confirmed").
 
 ## Open questions for the next conversation
+- Domain nào cho lần tiếp cận đầu tiên?
+- Metric thành công nào và baseline lấy từ đâu?
+- Phạm vi thị trường: giữ global với lớp Vietnam, hay thu hẹp?
