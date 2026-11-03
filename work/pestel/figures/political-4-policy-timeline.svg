@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-pol-timeline-title fig-pol-timeline-desc" id="political-4-policy-timeline-root">
+        <title id="fig-pol-timeline-title">Timeline of Vietnamese digital, AI and tutoring policies</title>
+        <desc id="fig-pol-timeline-desc">Timeline of six policies: Decision 146 in January 2022, Resolution 57 in December 2024, Circular 29 in force in February 2025, the Digital Literacy Movement in March 2025, and the AI human resources programme and National AI Strategy in August 2026.</desc>
+        <defs>
+      <style>#political-4-policy-timeline-root { --color-paper:   #f5f5f5;   
+      --color-ink:     #2d3142;   
+      --color-muted:   #4f5d75;   
+      --color-accent:  #bf4520;   
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #political-4-policy-timeline-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #political-4-policy-timeline-root .diagram-container { width: 100%; overflow-x: auto; }
+      #political-4-policy-timeline-root .diagram-container { overflow-x: visible; }</style>
+          <marker id="political-4-policy-timeline-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="political-4-policy-timeline-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="political-4-policy-timeline-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+          <!-- OPTIONAL: dot-pattern background. Uncomment the <pattern> and the second <rect> below if you want the dotted paper look. -->
+          <!--
+          <pattern id="political-4-policy-timeline-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
+          </pattern>
+          -->
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+<text x="40" y="36" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.14em">EVENLY SPACED, NOT TO SCALE</text>
+<line x1="60" y1="232" x2="900" y2="232" stroke="#4f5d75" stroke-width="1.2"/>
+<line x1="100" y1="190" x2="100" y2="226" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="100" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="100" y="140" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">28 Jan 2022</text>
+<text x="100" y="158" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Decision 146</text>
+<text x="100" y="174" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Digital skills scheme</text>
+<text x="100" y="188" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">to 2025</text>
+<line x1="252" y1="238" x2="252" y2="274" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="252" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="252" y="292" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">22 Dec 2024</text>
+<text x="252" y="310" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Resolution 57</text>
+<text x="252" y="326" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Science, technology,</text>
+<text x="252" y="340" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">digital transformation</text>
+<line x1="404" y1="190" x2="404" y2="226" stroke="#bf4520" stroke-width="1"/>
+<circle cx="404" cy="232" r="5" fill="#bf4520" stroke="#bf4520" stroke-width="1.5" fill-opacity="0.12"/>
+<text x="404" y="140" fill="#bf4520" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">14 Feb 2025</text>
+<text x="404" y="158" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Circular 29 in force</text>
+<text x="404" y="174" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Extra teaching rules</text>
+<text x="404" y="188" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">(issued 30 Dec 2024)</text>
+<line x1="556" y1="238" x2="556" y2="274" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="556" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="556" y="292" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">26 Mar 2025</text>
+<text x="556" y="310" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Digital Literacy Movement</text>
+<text x="556" y="326" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Online platform</text>
+<text x="556" y="340" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">launched</text>
+<line x1="708" y1="190" x2="708" y2="226" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="708" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="708" y="140" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">11 Aug 2026</text>
+<text x="708" y="158" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Decision 1528</text>
+<text x="708" y="174" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">AI human resources</text>
+<text x="708" y="188" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">programme signed</text>
+<line x1="860" y1="238" x2="860" y2="274" stroke="#4f5d75" stroke-width="1"/>
+<circle cx="860" cy="232" r="5" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1.5"/>
+<text x="860" y="292" fill="#4f5d75" font-size="9" font-weight="600" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">28 Aug 2026</text>
+<text x="860" y="310" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">National AI Strategy</text>
+<text x="860" y="326" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">Replaces Decision 127</text>
+<text x="860" y="340" fill="#5a6580" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">of 2021</text>
+<line x1="40" y1="384" x2="920" y2="384" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="40" y="400" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.14em">LEGEND</text>
+<rect x="112" y="392" width="16" height="10" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.1"/>
+<text x="136" y="400" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Policy or decision</text>
+<rect x="292" y="392" width="16" height="10" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.12"/>
+<text x="316" y="400" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Focal: tutoring rules that may touch the service</text>
+<text x="40" y="428" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Sources: Prime Minister of Viet Nam (2022); Politburo of the Communist Party of Viet Nam (2024); Ministry of Education and Training (2024); Viet Nam News (2025, 2026d); Bạch Dương (2026).</text>
+      </svg>
