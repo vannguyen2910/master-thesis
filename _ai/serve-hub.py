@@ -14,6 +14,7 @@ import os
 import subprocess
 import sys
 import functools
+import urllib.parse
 
 def find_case(start=None):
     """The project folder: the nearest folder, from `start` (default: the current folder) upwards,
@@ -38,6 +39,7 @@ CASE = None
 EXPORTER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build-report.py")
 INDEX = None
 SKIP = {".git", "node_modules", "_raw-private", "_personal"}
+PRIVATE = {".git", "_raw-private", "_personal"}
 
 
 def newest_source():
@@ -60,7 +62,19 @@ def rebuild_if_needed():
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
+    def _private(self):
+        # the project folder holds private data and git history that the report never needs
+        path = urllib.parse.unquote(self.path.split("?")[0])
+        return any(part in PRIVATE for part in path.split("/"))
+
+    def do_HEAD(self):
+        if self._private():
+            return self.send_error(404)
+        super().do_HEAD()
+
     def do_GET(self):
+        if self._private():
+            return self.send_error(404)
         if self.path.split("?")[0] in ("/", "/index.html"):
             rebuild_if_needed()
         super().do_GET()
