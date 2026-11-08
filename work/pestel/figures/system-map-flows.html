@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What moves between the stakeholders</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;   /* white-smoke */
+      --color-ink:     #2d3142;   /* jet-black */
+      --color-muted:   #4f5d75;   /* blue-slate */
+      --color-accent:  #bf4520;   /* burnt-tangerine */
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+    /* The SVG holds its readable width (min-width == the viewBox width, so the
+       type ramp is never silently scaled down). This wrapper lets a narrow
+       screen scroll the diagram instead of the whole page. */
+    .diagram-container { width: 100%; overflow-x: auto; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    svg { width: 100%; min-width: 960px; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Figure · Data flow · System map</p>
+    <h1>What moves between the stakeholders</h1>
+
+    <!-- Replace [diagram-slug] with a unique slug for this diagram before export. -->
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-sys-title fig-sys-desc">
+        <title id="fig-sys-title">System map of the mentoring service</title>
+        <desc id="fig-sys-desc">Value, money, information and trust flows between mentors, mentees, the platform, a payment provider, vendors, authorities and national ID.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+          <!-- OPTIONAL: dot-pattern background. Uncomment the <pattern> and the second <rect> below if you want the dotted paper look. -->
+          <!--
+          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
+          </pattern>
+          -->
+        </defs>
+<rect width="100%" height="100%" fill="#f5f5f5"/>
+<path d="M200 278 H760" fill="none" stroke="#2d3142" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="480" y="270" fill="#2d3142" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">GUIDANCE</text>
+<path d="M130 250 V200 Q130 192 138 192 H410" fill="none" stroke="#2d3142" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="270" y="208" fill="#4f5d75" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.08em">OFFER</text>
+<path d="M550 192 H822 Q830 192 830 200 V250" fill="none" stroke="#2d3142" stroke-width="1.4" marker-end="url(#arrow)"/>
+<text x="690" y="208" fill="#4f5d75" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.08em">MATCH</text>
+<path d="M410 164 H298 Q290 164 290 156 V76 Q290 68 282 68 H180" fill="none" stroke="#2e5aa8" stroke-width="1.4" marker-end="url(#arrow-link)"/>
+<text x="298" y="124" fill="#2e5aa8" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.08em">SESSION DATA</text>
+<path d="M480 150 V96" fill="none" stroke="#2e5aa8" stroke-width="1.4" marker-end="url(#arrow-link)"/>
+<text x="488" y="128" fill="#2e5aa8" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.08em">TAX, DATA</text>
+<path d="M760 68 H678 Q670 68 670 76 V156 Q670 164 662 164 H550" fill="none" stroke="#4f5d75" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#arrow)"/>
+<text x="678" y="124" fill="#4f5d75" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.08em">ID CHECK</text>
+<path d="M830 306 V420 Q830 428 822 428 H550" fill="none" stroke="#bf4520" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+<text x="838" y="370" fill="#bf4520" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.08em">PRICE</text>
+<path d="M410 428 H138 Q130 428 130 420 V306" fill="none" stroke="#bf4520" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+<text x="138" y="370" fill="#bf4520" font-size="9" font-weight="500" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.08em">PAYOUT</text>
+<rect x="60" y="250" width="140" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="60" y="250" width="140" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="130.0" y="275" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Mentors</text>
+<text x="130.0" y="291" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">independent experts</text>
+<rect x="760" y="250" width="140" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="760" y="250" width="140" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="830.0" y="275" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Mentees</text>
+<text x="830.0" y="291" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">learners</text>
+<rect x="410" y="150" width="140" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="410" y="150" width="140" height="56" rx="6" fill="rgba(191,69,32,0.12)" stroke="#bf4520" stroke-width="1"/>
+<text x="480.0" y="175" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Platform</text>
+<text x="480.0" y="191" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">the service</text>
+<rect x="40" y="40" width="140" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="40" y="40" width="140" height="56" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.35)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="110.0" y="65" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Video, cloud, AI</text>
+<text x="110.0" y="81" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">vendors, maybe abroad</text>
+<rect x="410" y="40" width="140" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="410" y="40" width="140" height="56" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.35)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="480.0" y="65" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Authorities</text>
+<text x="480.0" y="81" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">regulators, tax</text>
+<rect x="760" y="40" width="140" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="760" y="40" width="140" height="56" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.35)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="830.0" y="65" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">VNeID</text>
+<text x="830.0" y="81" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">national ID</text>
+<rect x="410" y="400" width="140" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="410" y="400" width="140" height="56" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.35)" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="480.0" y="425" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Payment provider</text>
+<text x="480.0" y="441" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">bank, e-wallet</text>
+<line x1="40" y1="480" x2="920" y2="480" stroke="rgba(45,49,66,0.1)" stroke-width="0.8"/>
+<text x="40" y="502" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.14em">FLOWS</text>
+<line x1="112" y1="498" x2="140" y2="498" stroke="#2d3142" stroke-width="1.4"/>
+<text x="148" y="502" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Value</text>
+<line x1="214" y1="498" x2="242" y2="498" stroke="#bf4520" stroke-width="1.4"/>
+<text x="250" y="502" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Money</text>
+<line x1="316" y1="498" x2="344" y2="498" stroke="#2e5aa8" stroke-width="1.4"/>
+<text x="352" y="502" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Information</text>
+<line x1="454" y1="498" x2="482" y2="498" stroke="#4f5d75" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="490" y="502" fill="#4f5d75" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Trust</text>
+<text x="40" y="530" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Source: work/system-map.md. Every flow is my reading of the PESTEL sources, inferred, and not yet checked.</text>
+<text x="40" y="544" fill="#5a6580" font-size="8" font-weight="400" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="start">Whether the platform holds the money between price and payout is unknown.</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

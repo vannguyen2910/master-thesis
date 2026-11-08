@@ -18,6 +18,10 @@ supports: []
 The stakeholder map says who matters. This page says what moves between them, so the Define step can see where the service creates value and where it can break. It is a map of the planned service, not of a running one.
 
 ## Content
+![System map: mentors guide mentees directly; the platform receives offers from mentors and matches mentees; mentees pay a payment provider that pays mentors out; the platform sends session data to vendors and tax and data to authorities, and receives an ID check from VNeID](pestel/figures/system-map-flows.svg)
+
+*Drawn from the table below. Reach channels (Zalo, Facebook), families and peers, and the trust signals shown to mentees are left out to keep the picture readable.*
+
 
 ### Four flows
 | Flow | From → to | What moves | Depends on | Evidence |
@@ -44,4 +48,4 @@ The stakeholder map says who matters. This page says what moves between them, so
 3. Trust signals are the least-sourced flow, so interviews should spend time there (T2.1).
 
 ## Source and limits
-Built from the stakeholder map and the PESTEL pages; no source was opened for this page. Mentor and mentee needs are the owner's exposé and not external evidence. Rows marked `unknown` are open questions, not findings. A drawn map of these flows is not yet made; it should be drawn after the owner checks the table. No flow here was checked with a real mentor, mentee or lawyer.
+Built from the stakeholder map and the PESTEL pages; no source was opened for this page. Mentor and mentee needs are the owner's exposé and not external evidence. Rows marked `unknown` are open questions, not findings. The diagram shows eight of the flows and leaves out channels, peers and the trust signals to mentees. No flow here was checked with a real mentor, mentee or lawyer.
