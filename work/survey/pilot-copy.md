@@ -62,14 +62,17 @@ supports: []
 - It depends on what I want to learn
 - Neither, I prefer to learn on my own
 
-**Q7. How much time could you give each week to learning with a mentor, including preparation?**
+**Q7. Why would you prefer that? (optional)** *(Optional.)*
+______
+
+**Q8. How much time could you give each week to learning with a mentor, including preparation?**
 - Less than 1 hour
 - 1 to 2 hours
 - 3 to 5 hours
 - More than 5 hours
 - I am not sure
 
-**Q8. What made you first look for a mentor, or what would make you?**
+**Q9. What made you first look for a mentor, or what would make you?**
 - Starting a new job or role
 - Changing career
 - Feeling stuck and needing direction
@@ -79,13 +82,13 @@ supports: []
 - Something else
 
 ### Your experience
-**Q9. Have you had a mentor before?**
+**Q10. Have you had a mentor before?**
 - No, never
 - Yes, an unpaid mentor
 - Yes, a paid mentor
 - Yes, both paid and unpaid
 
-**Q10. How did you find your most recent mentor?** *(Answer only if you have had a mentor.)*
+**Q11. How did you find your most recent mentor?** *(Answer only if you have had a mentor.)*
 - Friends, family or colleagues
 - My employer, school or university
 - LinkedIn or another professional network
@@ -95,7 +98,7 @@ supports: []
 - A search engine
 - Other: ______
 
-**Q11. Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.**
+**Q12. Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.**
 - ADPList
 - MentorCruise
 - Codementor
@@ -109,7 +112,7 @@ supports: []
 - Other website or app, please write the name ______
 - None of these
 
-**Q12. What makes it hard to find a mentor? Select all that apply.**
+**Q13. What makes it hard to find a mentor? Select all that apply.**
 - I do not know where to look
 - I am not sure about the quality of mentors
 - Price
@@ -118,7 +121,7 @@ supports: []
 - Nothing, it is easy
 - Other: ______
 
-**Q13. What is the main thing you want from a mentor?**
+**Q14. What is the main thing you want from a mentor?**
 - Direction for my career
 - Learning a specific skill
 - Feedback on my work
@@ -128,7 +131,7 @@ supports: []
 - Something else
 
 ### Your most recent mentoring
-**Q14. How long did your most recent mentoring last, or has lasted so far?** *(Answer this page only if you have had a mentor.)*
+**Q15. How long did your most recent mentoring last, or has lasted so far?** *(Answer this page only if you have had a mentor.)*
 - One session
 - Less than 1 month
 - 1 to 3 months
@@ -136,11 +139,11 @@ supports: []
 - 7 to 12 months
 - More than a year
 
-**Q15. Is it still going?**
+**Q16. Is it still going?**
 - Yes, it is still going
 - No, it ended
 
-**Q16. Why did it end?** *(Answer only if it ended.)*
+**Q17. Why did it end?** *(Answer only if it ended.)*
 - I reached my goal
 - It was not a good fit
 - Price
@@ -149,32 +152,32 @@ supports: []
 - We lost touch
 - Other: ______
 
-**Q17. How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.**
+**Q18. How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.**
 *Choose one answer in each row.*
 - Finding a mentor
 - Making first contact
 - The first session
 - Carrying on after the first few sessions
 
-**Q18. Which stage was the hardest?**
+**Q19. Which stage was the hardest?**
 - Finding a mentor
 - Making first contact
 - The first session
 - Carrying on after the first few sessions
 - None was hard
 
-**Q19. How much did it help you reach your goal?**
+**Q20. How much did it help you reach your goal?**
 - Not at all
 - A little
 - Somewhat
 - A lot
 - Completely
 
-**Q20. In a sentence or two, tell us about your best or worst experience with a mentor. (optional)** *(Optional.)*
+**Q21. In a sentence or two, tell us about your best or worst experience with a mentor. (optional)** *(Optional.)*
 ______
 
 ### Choosing a mentor
-**Q21. How important is each of these when you choose a mentor? Choose from 1 = Not important to 5 = Very important.**
+**Q22. How important is each of these when you choose a mentor? Choose from 1 = Not important to 5 = Very important.**
 *Choose one answer in each row.*
 - They work in the same job or field
 - Their years of experience
@@ -184,7 +187,7 @@ ______
 - A free trial session
 - The price
 
-**Q22. Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them? Choose from 1 = Not at all to 5 = A lot.**
+**Q23. Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them? Choose from 1 = Not at all to 5 = A lot.**
 *Choose one answer in each row.*
 - Their employer or company is shown
 - Reviews from other learners
@@ -193,25 +196,18 @@ ______
 - A trial session
 - The platform has checked them
 
-**Q23. How would you most like to find a mentor on a new service?**
+**Q24. How would you most like to find a mentor on a new service?**
 - Browse and search profiles myself
 - Answer a short questionnaire and get suggestions
 - Get suggestions from AI
 - Get a recommendation from someone I know
 - A mix of these
 
-**Q24. Would you want artificial intelligence (AI) to help you find a mentor?**
+**Q25. Would you want artificial intelligence (AI) to help you find a mentor?**
 - No
 - Yes, but only if I am told it is AI
 - Yes, whether or not I am told
 - I am not sure
-
-**Q25. How would you prefer to meet with a mentor? Select all that apply.**
-- One-to-one video call
-- Messages or chat
-- Group session
-- In person
-- A mix of these
 
 ### Paying
 **Q26. Would you pay for a mentor?**

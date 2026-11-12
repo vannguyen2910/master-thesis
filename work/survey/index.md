@@ -5,7 +5,7 @@ stage: "Discover"
 status: "draft"
 summary: "Step 1.5: an anonymous worldwide survey of mentees that backs up the mentor and mentee interviews. Plan, questionnaire and, later, results are in this folder."
 takeaways:
-  - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 7 minutes (a guess), 29 questions. Q10 and Q11 feed the competitor list (1.3); the learning-behaviour and journey questions feed personas (2.1) and the journey map (2.3). English questionnaire drafted; a Vietnamese version is not requested for now."
+  - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 7 minutes (a guess), 29 questions. Q11 and Q12 feed the competitor list (1.3); the learning-behaviour and journey questions feed personas (2.1) and the journey map (2.3). English questionnaire drafted; a Vietnamese version is not requested for now."
   - "Mentors are covered by their own interviews (1.4), not by this survey."
   - "Not launched: the ethics confirmation is outstanding and the questionnaire is not yet piloted."
 supports: []
@@ -13,7 +13,7 @@ supports: []
 ---
 *Discover, step 1.5. Work card for the whole survey, created 2026-11-12. Keep every survey file in this folder. Owner decides.*
 
-*Feeds research questions: T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2 and RQ7; T3.3, RQ4, T4.1 and T5.1 as pointers or cuts only. Also feeds personas (2.1) and the journey map (2.3). See [Research questions](../research-questions.md).*
+*Feeds research questions: T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2 and RQ6; T3.3, RQ4, T4.1 and T5.1 as pointers or cuts only. Also feeds personas (2.1) and the journey map (2.3). See [Research questions](../research-questions.md).*
 
 ## When to use
 You need numbers about attitudes or behaviour from many people. Here it backs up the interviews, so it shows what is common in the group that answers and does not claim to represent all mentees.

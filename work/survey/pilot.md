@@ -6,7 +6,7 @@ status: "draft"
 summary: "How to pilot the mentee questionnaire with 3 to 5 people before building it in Qualtrics: who, how, what to check, and a log to record what each person stumbled on."
 takeaways:
   - "Pilot on the text first, one person at a time, thinking aloud; fix the wording, then build in Qualtrics."
-  - "Check four things: time, understanding, answer options that do not fit, and the Q11 competitor list."
+  - "Check four things: time, understanding, answer options that do not fit, and the Q12 competitor list."
   - "Pilot answers are not part of the results."
 order: 3
 supports: []
@@ -22,8 +22,8 @@ Find wording that people misread, options that do not fit them, and the real tim
 3 to 5 people, different from each other:
 | Pilot person | Why |
 |---|---|
-| 1 had a paid or unpaid mentor | Tests Q9 to Q20 for people with experience, including the journey page |
-| 1 never had a mentor | Tests the branch that skips Q10 and Q14 to Q20, and whether Q11 to Q13 still make sense |
+| 1 had a paid or unpaid mentor | Tests Q10 to Q21 for people with experience, including the journey page |
+| 1 never had a mentor | Tests the branch that skips Q11 and Q15 to Q21, and whether Q12 to Q14 still make sense |
 | 1 who is not a native English speaker | Tests plain wording |
 | 1 living in Vietnam or another country than you | Tests the country list, currency and price answers |
 | 1 optional: someone outside your field | Tests whether jargon creeps in |
@@ -38,17 +38,17 @@ Rules: volunteers only, nobody who depends on you (see `context/ethics-and-conse
 5. Write what happened in the log below straight away.
 
 ## Check these four things
-1. **Time.** Target is about 7 minutes; time the path for people who have had a mentor separately, since it is longer. If the median is over 8, cut questions. First candidates: Q25, Q23, Q7, Q5.
+1. **Time.** Target is about 7 minutes; time the path for people who have had a mentor separately, since it is longer. If the median is over 8, cut questions. First candidates: Q24, Q8, Q7, Q5.
 2. **Understanding.** Anyone who answers a question differently from what it means. Rewrite it, then ask the next pilot person.
 3. **Options that do not fit.** Anyone who picks "Other" or says "none of these". Add or reword the option.
-4. **Q11, the competitor list.** Do they recognise the names? Do they name a service you did not list? Does ticking from the list feel like guessing? This decides how much to trust Q8 for the competitor analysis.
+4. **Q12, the competitor list.** Do they recognise the names? Do they name a service you did not list? Does ticking from the list feel like guessing? This decides how much to trust Q9 for the competitor analysis.
 
 Specific points to watch:
 - Q1 and Q27: is the country list and currency entry easy to use?
-- Q10: do people who had a mentor find their route in the list?
-- Q14 to Q20: can people remember their last mentoring well enough? Does the stage matrix (Q17) make sense, and is "Did not reach this stage" clear?
-- Q21 and Q22: do the two matrices feel repetitive, and does "no teaching qualification" read clearly?
-- Q24: does "artificial intelligence (AI)" need an example?
+- Q11: do people who had a mentor find their route in the list?
+- Q15 to Q21: can people remember their last mentoring well enough? Does the stage matrix (Q18) make sense, and is "Did not reach this stage" clear?
+- Q22 and Q23: do the two matrices feel repetitive, and does "no teaching qualification" read clearly?
+- Q25: does "artificial intelligence (AI)" need an example?
 - Q26 to Q28: do people feel pushed to say they would pay?
 
 ## Decide after the pilot

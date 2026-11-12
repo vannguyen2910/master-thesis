@@ -72,8 +72,12 @@ A mix of both
 It depends on what I want to learn
 Neither, I prefer to learn on my own
 
-[[Question:MC:SingleAnswer:Vertical]]
+[[Question:TE:Essay]]
 [[ID:Q7]]
+Why would you prefer that? (optional)
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q8]]
 How much time could you give each week to learning with a mentor, including preparation?
 [[Choices]]
 Less than 1 hour
@@ -83,7 +87,7 @@ More than 5 hours
 I am not sure
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q8]]
+[[ID:Q9]]
 What made you first look for a mentor, or what would make you?
 [[Choices]]
 Starting a new job or role
@@ -97,7 +101,7 @@ Something else
 [[Block:4 Your experience]]
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q9]]
+[[ID:Q10]]
 Have you had a mentor before?
 [[Choices]]
 No, never
@@ -106,7 +110,7 @@ Yes, a paid mentor
 Yes, both paid and unpaid
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q10]]
+[[ID:Q11]]
 How did you find your most recent mentor?
 [[Choices]]
 Friends, family or colleagues
@@ -119,7 +123,7 @@ A search engine
 Other
 
 [[Question:MC:MultipleAnswer:Vertical]]
-[[ID:Q11]]
+[[ID:Q12]]
 Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.
 [[Choices]]
 ADPList
@@ -136,7 +140,7 @@ Other website or app, please write the name
 None of these
 
 [[Question:MC:MultipleAnswer:Vertical]]
-[[ID:Q12]]
+[[ID:Q13]]
 What makes it hard to find a mentor? Select all that apply.
 [[Choices]]
 I do not know where to look
@@ -148,7 +152,7 @@ Nothing, it is easy
 Other
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q13]]
+[[ID:Q14]]
 What is the main thing you want from a mentor?
 [[Choices]]
 Direction for my career
@@ -162,7 +166,7 @@ Something else
 [[Block:5 Your most recent mentoring]]
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q14]]
+[[ID:Q15]]
 How long did your most recent mentoring last, or has lasted so far?
 [[Choices]]
 One session
@@ -173,14 +177,14 @@ Less than 1 month
 More than a year
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q15]]
+[[ID:Q16]]
 Is it still going?
 [[Choices]]
 Yes, it is still going
 No, it ended
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q16]]
+[[ID:Q17]]
 Why did it end?
 [[Choices]]
 I reached my goal
@@ -192,7 +196,7 @@ We lost touch
 Other
 
 [[Question:Matrix:SingleAnswer]]
-[[ID:Q17]]
+[[ID:Q18]]
 How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.
 [[Choices]]
 Finding a mentor
@@ -208,7 +212,7 @@ Carrying on after the first few sessions
 Did not reach this stage
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q18]]
+[[ID:Q19]]
 Which stage was the hardest?
 [[Choices]]
 Finding a mentor
@@ -218,7 +222,7 @@ Carrying on after the first few sessions
 None was hard
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q19]]
+[[ID:Q20]]
 How much did it help you reach your goal?
 [[Choices]]
 Not at all
@@ -228,13 +232,13 @@ A lot
 Completely
 
 [[Question:TE:Essay]]
-[[ID:Q20]]
+[[ID:Q21]]
 In a sentence or two, tell us about your best or worst experience with a mentor. (optional)
 
 [[Block:6 Choosing a mentor]]
 
 [[Question:Matrix:SingleAnswer]]
-[[ID:Q21]]
+[[ID:Q22]]
 How important is each of these when you choose a mentor? Choose from 1 = Not important to 5 = Very important.
 [[Choices]]
 They work in the same job or field
@@ -252,7 +256,7 @@ The price
 5 Very important
 
 [[Question:Matrix:SingleAnswer]]
-[[ID:Q22]]
+[[ID:Q23]]
 Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them? Choose from 1 = Not at all to 5 = A lot.
 [[Choices]]
 Their employer or company is shown
@@ -269,7 +273,7 @@ The platform has checked them
 5 A lot
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q23]]
+[[ID:Q24]]
 How would you most like to find a mentor on a new service?
 [[Choices]]
 Browse and search profiles myself
@@ -279,23 +283,13 @@ Get a recommendation from someone I know
 A mix of these
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q24]]
+[[ID:Q25]]
 Would you want artificial intelligence (AI) to help you find a mentor?
 [[Choices]]
 No
 Yes, but only if I am told it is AI
 Yes, whether or not I am told
 I am not sure
-
-[[Question:MC:MultipleAnswer:Vertical]]
-[[ID:Q25]]
-How would you prefer to meet with a mentor? Select all that apply.
-[[Choices]]
-One-to-one video call
-Messages or chat
-Group session
-In person
-A mix of these
 
 [[Block:7 Paying]]
 
