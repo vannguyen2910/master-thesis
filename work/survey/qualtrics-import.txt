@@ -1,0 +1,217 @@
+[[AdvancedFormat]]
+
+[[Block:1 Consent]]
+
+[[Question:Text]]
+[[ID:Consent]]
+Mentoring survey. This anonymous survey is part of a master thesis at SRH Fernhochschule about mentoring services. It takes about 5 to 6 minutes. You do not need to have had a mentor: we want to hear from anyone who has had one, would like one, or has looked for one. Taking part is voluntary and you can stop at any time. No name or email is collected in this survey. Your answers are used only for this thesis and are reported in groups, never one by one. Contact: YOUR EMAIL HERE.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Agree]]
+Do you agree to take part?
+[[Choices]]
+I am 18 or older, I have read this information and I agree to take part.
+I do not agree, or I am under 18.
+
+[[Block:2 About you]]
+
+[[Question:MC:Dropdown]]
+[[ID:Q1]]
+Which country do you live in?
+[[Choices]]
+REPLACE WITH COUNTRY LIST
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q2]]
+Which best describes you now?
+[[Choices]]
+Student
+Early in my career (under 3 years of work)
+Experienced (3 or more years of work)
+Changing career
+Other
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q3]]
+What is your age?
+[[Choices]]
+18 to 24
+25 to 34
+35 to 44
+45 or older
+Prefer not to say
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q4]]
+Which topic would you most want a mentor for?
+[[Choices]]
+Coding or technology
+A language
+Design
+Leadership or soft skills
+Something else
+
+[[Block:3 Your experience]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q5]]
+Have you had a mentor before?
+[[Choices]]
+No, never
+Yes, an unpaid mentor
+Yes, a paid mentor
+Yes, both paid and unpaid
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q6]]
+How did you find your most recent mentor?
+[[Choices]]
+Friends, family or colleagues
+My employer, school or university
+LinkedIn or another professional network
+A mentoring platform or website
+An online course
+Social media or an online community group
+A search engine
+Other
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:Q7]]
+Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.
+[[Choices]]
+ADPList
+MentorCruise
+Codementor
+Preply
+italki
+Superpeer
+Clarity.fm
+LinkedIn
+A university or employer mentoring programme
+A Facebook, Zalo, Discord, Reddit or similar community group
+Other website or app, please write the name
+None of these
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:Q8]]
+What makes it hard to find a mentor? Select all that apply.
+[[Choices]]
+I do not know where to look
+I am not sure about the quality of mentors
+Price
+Lack of time
+It feels awkward to ask
+Nothing, it is easy
+Other
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q9]]
+What is the main thing you want from a mentor?
+[[Choices]]
+Direction for my career
+Learning a specific skill
+Feedback on my work
+Preparing for interviews or a job change
+Confidence and motivation
+Introductions and a network
+Something else
+
+[[Block:4 Choosing a mentor]]
+
+[[Question:Matrix:SingleAnswer]]
+[[ID:Q10]]
+How important is each of these when you choose a mentor?
+[[Choices]]
+They work in the same job or field
+Their years of experience
+Their teaching or coaching style
+They have a similar background to mine
+Reviews from other people
+A free trial session
+The price
+[[Answers]]
+1 Not important
+2
+3
+4
+5 Very important
+
+[[Question:Matrix:SingleAnswer]]
+[[ID:Q11]]
+Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them?
+[[Choices]]
+Their employer or company is shown
+Reviews from other learners
+Examples of their work or a portfolio
+Their identity is verified
+A trial session
+The platform has checked them
+[[Answers]]
+1 Not at all
+2
+3
+4
+5 A lot
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q12]]
+How would you most like to find a mentor on a new service?
+[[Choices]]
+Browse and search profiles myself
+Answer a short questionnaire and get suggestions
+Get suggestions from AI
+Get a recommendation from someone I know
+A mix of these
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q13]]
+Would you want artificial intelligence (AI) to help you find a mentor?
+[[Choices]]
+No
+Yes, but only if I am told it is AI
+Yes, whether or not I am told
+I am not sure
+
+[[Block:5 Paying]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q14]]
+Would you pay for a mentor?
+[[Choices]]
+No, I would not pay
+Only if there were no free option
+Yes
+
+[[Question:TE:Form]]
+[[ID:Q15]]
+What is the most you would pay for one hour with a mentor?
+[[Choices]]
+Amount
+Currency
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q16]]
+If a free mentoring option were available (for example ADPList), what would you do?
+[[Choices]]
+I would pay the same
+I would pay less
+I would not pay
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:Q17]]
+Who else would influence your decision to pay? Select all that apply.
+[[Choices]]
+Family
+Friends or colleagues
+My employer
+Nobody, it is my own decision
+
+[[Question:TE:Essay]]
+[[ID:Q18]]
+What is the one thing that would make you try a new mentoring service? (optional)
+
+[[Block:6 Thank you]]
+
+[[Question:Text]]
+[[ID:Thanks]]
+Thank you for taking part. Would you like to take part in a 30-minute interview, or get a summary of the results? Please use this separate form: ADD LINK. It is not linked to your survey answers.
