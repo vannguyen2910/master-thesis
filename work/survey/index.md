@@ -31,7 +31,7 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Questionnaire (English) | Draft, untested | [Questionnaire](questionnaire.md) |
 | Ethics confirmation (no review needed) | Open: owner says not needed, no written source yet | Plan, open items |
 | Qualtrics setup (personal free account) | Not built. Anonymised responses, data location unknown | Plan, open items |
-| Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | Plan, timeline |
+| Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | [Pilot](pilot.md) |
 | Launch and close | Not started, proposed 19 Nov to early Dec | Plan, timeline |
 | Cleaning and analysis | Not started | Output below |
 
