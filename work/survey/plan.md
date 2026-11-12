@@ -45,13 +45,14 @@ The paste-ready English text, with answer options and display rules, is in [ques
 | Q7 | Why they prefer that (optional text) | Persona voice; reasons for mentoring versus a class |
 | Q8 | Time per week they could give | Learning behaviour; persona |
 | Q9 | What made them first look for a mentor | Journey trigger; T3.2 |
-| Q10 | Had a mentor before: never, unpaid, paid, both | RQ1, RQ6 cut; decides who sees Q11 and Q15 to Q21 |
+| Q10 | Had a mentor before: unpaid, paid, both, looked but did not find one, or never looked | RQ1, RQ6 cut; decides which of the three paths (below) a person follows |
 | Q11 | How they found their most recent mentor | RQ1; competitor list; journey touchpoint |
 | Q12 | Which platforms or services they used or looked at | RQ1, T3.4; competitor list; journey touchpoint |
-| Q13 | What makes it hard to find a mentor | RQ1; journey pain point |
-| Q14 | Main thing wanted from a mentor | T3.2, RQ6; persona goal |
-| Q15 | How long their most recent mentoring lasted | Pointer for T3.3 and RQ4; journey |
-| Q16, Q17 | Whether it is still going, and why it ended | Journey; pointer for RQ4 |
+| Q13 | What makes it hard to find a mentor (people who have had a mentor or looked) | RQ1; journey pain point |
+| Q14 | Why they have not looked for a mentor (people who never looked) | RQ1; persona for non-adopters |
+| Q15 | Main thing wanted from a mentor | T3.2, RQ6; persona goal |
+| Q16 | How long their most recent mentoring lasted | Pointer for T3.3 and RQ4; journey |
+| Q17 | Whether it is still going, and if it ended, why | Journey; pointer for RQ4 |
 | Q18 | Feeling at four stages: finding, first contact, first session, carrying on (1 to 5) | Journey emotion |
 | Q19 | The hardest stage | Journey pain point |
 | Q20 | How much it helped them reach their goal | Journey outcome |
@@ -64,7 +65,14 @@ The paste-ready English text, with answer options and display rules, is in [ques
 | Q29 | One thing that would make them try a new service (optional) | T2.1, T3.1 |
 | End | A link to a separate form for an interview invitation and the results summary | Recruitment for 1.4 |
 
-Q15 to Q21 are one page shown only to people who have had a mentor (Q10). Q17 shows only if it ended. Q27 and Q28 show only if they would pay.
+### Three paths
+Q10 sends each person down one of three paths, so the survey fits people with and without a mentor.
+| Path | Who | They answer | They skip | Questions seen (of 29) |
+|---|---|---|---|---|
+| A | Has had a mentor (any "Yes") | Q1 to Q13, Q15 to Q26, Q29, and Q27 and Q28 if they would pay | Q14 | up to 28 |
+| B | Looked for a mentor but did not find one | Q1 to Q10, Q12, Q13, Q15, Q22 to Q26, Q29, and Q27 and Q28 if they would pay | Q11, Q14, Q16 to Q21 | up to 21 |
+| C | Has never looked for a mentor | Q1 to Q10, Q12, Q14, Q15, Q22 to Q26, Q29, and Q27 and Q28 if they would pay | Q11, Q13, Q16 to Q21 | up to 21 |
+Everyone answers Q1 to Q10, Q12, Q15, Q22 to Q26 and Q29. Q27 and Q28 show only if they would pay. The journey page (Q16 to Q21) is for path A only. Path B has no journey data except Q13; path C has Q14. Describe paths B and C separately in the personas and the map, because their answers about trust and price (Q23, Q26 to Q28) are imagined, not based on experience.
 
 ## From the survey to personas (2.1) and the journey map (2.3)
 This is what the survey can and cannot give those steps. Both steps also need the interviews.
@@ -72,10 +80,10 @@ This is what the survey can and cannot give those steps. Both steps also need th
 **Personas.** The card asks for dimensions that differ most between users (goal, context, skill), 2 to 4 personas, every statement traced to a source.
 | Persona dimension | Survey items |
 |---|---|
-| Goal | Q14, Q9 |
+| Goal | Q15, Q9 |
 | Context | Q1 to Q4 |
 | Learning behaviour | Q5, Q6, Q7, Q8 |
-| Experience with mentoring | Q10, Q15 to Q17, Q20 |
+| Experience with mentoring | Q10, Q16 to Q18, Q20 |
 | Trust and matching | Q22, Q23, Q24, Q25 |
 | Budget | Q26, Q27 |
 Suggested approach (my proposal): group people by two or three of these (for example goal and experience), look at what is common in each group, and write the persona from that plus the interviews. With around 100 answers, do not use statistical clustering. A group of fewer than about 10 people is a pointer for the interviews, not a persona. Each persona statement must cite the item and the count, for example "13 of 41 chose Q14 'Direction for my career'".
@@ -86,35 +94,35 @@ Suggested approach (my proposal): group people by two or three of these (for exa
 | Trigger | Q9 |
 | Find | Q11, Q12, Q13 |
 | First contact and first session | Q18, Q19 |
-| Carry on or end | Q15, Q16, Q17, Q18 |
+| Carry on or end | Q16, Q17, Q18 |
 | Outcome | Q20 |
 | Action and touchpoint | Q11, Q12 |
 | Feeling | Q18 (counts by stage) |
 | Pain point | Q13, Q19, Q17 |
 | Thinking | Q21 and interviews only; the survey does not capture thoughts |
-Only people who have had a mentor answer Q15 to Q21, so the map shows their recalled journey. It will say nothing about people who never found a mentor, apart from Q13. Describe that group separately.
+Only people on path A answer Q16 to Q21, so the map shows their recalled journey. Path B adds Q13 (what made it hard) and path C adds Q14 (why they never looked). Describe those groups separately.
 
 ## Review against the research questions (2026-11-12, updated for version 2)
 | Research question | Covered by the survey? | Note |
 |---|---|---|
 | T2.1 Trust signals | Yes: Q23, Q29 | Interviews go deeper |
 | T3.1 Criteria for the right mentor | Mentee side: Q22, Q29 | The mentor side is interviews only |
-| T3.2 Expectations to align at the start | Partly: Q9, Q14 | Goal and trigger only. Level, format and availability are not asked, apart from Q8 |
-| T3.3, RQ4 Fit and duration | Pointer only: Q15 to Q17 | Recalled duration and reasons for ending. The exposé puts these in retrospective interviews; the survey does not measure fit against duration |
+| T3.2 Expectations to align at the start | Partly: Q9, Q15 | Goal and trigger only. Level, format and availability are not asked, apart from Q8 |
+| T3.3, RQ4 Fit and duration | Pointer only: Q16, Q17 | Recalled duration and reasons for ending. The exposé puts these in retrospective interviews; the survey does not measure fit against duration |
 | T3.4 Matching approach | Partly: Q12, Q24 | Preference, not performance |
 | T4.1 Domain generality | Cut only: Q4 | Not a test of the model |
 | T5.1 AI in the journey | Cut only: Q25 | One item |
 | T7.1 Vietnam conditions | Weak: Q1 only | Depends on how many Vietnamese people answer |
 | T7.2 What learners would pay | Yes: Q26 to Q28 | Stated willingness, not behaviour |
-| RQ1 Pain points and workarounds | Mentee side: Q10 to Q13, Q19 | Mentor side is interviews |
+| RQ1 Pain points and workarounds | Mentee side: Q10 to Q14, Q19 | Mentor side is interviews |
 | RQ2 Criteria across hard and soft skill | Yes: Q4 with Q22 | Counts only at small n |
-| RQ6 Mentee profiles | Yes, better: Q2 to Q9, Q14, Q27 | Motivation (Q9, Q14), experience (Q10), expectations (Q14, Q22), budget (Q27) |
+| RQ6 Mentee profiles | Yes, better: Q2 to Q9, Q15, Q27 | Motivation (Q9, Q15), experience (Q10), expectations (Q15, Q22), budget (Q27) |
 | T1.1, RQ3, RQ7, RQ8 (mentor questions) | No | Mentors have their own interviews |
 
-Changes in version 2: a learning-behaviour page (Q5 to Q8, including mentoring versus a class in Q6 and why in Q7) and the Q9 trigger; a journey page for people who have had a mentor (Q15 to Q21). To stay at Qualtrics' 30-question limit (consent counted) I dropped "who else influences the decision to pay" and "how would you prefer to meet a mentor", and merged the consent text into the agree question.
+Changes in version 2: a learning-behaviour page (Q5 to Q8, including mentoring versus a class in Q6 and why in Q7) and the Q9 trigger; a journey page for people who have had a mentor (Q16 to Q21), and in version 2.1 a three-way branch on Q10 with a "why have you not looked" question (Q14) for people who never looked.  and "why did it end?" became one question (Q17) to pay for Q14. To stay at Qualtrics' 30-question limit (consent counted) I dropped "who else influences the decision to pay" and "how would you prefer to meet a mentor", and merged the consent text into the agree question.
 
 ## Using the survey for the competitor analysis (1.3)
-- **Q12 ticks** show which of the platforms you already know are used or at least known by this sample.
+- **Q12 ticks** (everyone answers Q12, so it also counts people who have never had a mentor) show which of the platforms you already know are used or at least known by this sample.
 - **Q12 "Other, write the name" and Q11 "Other"** are how you find competitors you have not listed, including local ones. Read every written name.
 - **Q11** shows which routes actually lead to a mentor, which may include routes that are not platforms (employers, communities). Those count as competitors for the same job.
 - **Rule for the shortlist (proposal, not a standard):** research every platform named by at least 3 respondents, plus the ones you listed that nobody named only if you still want them for comparison. Until responses are in, the list stays the seven in your exposé.

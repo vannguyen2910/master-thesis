@@ -104,10 +104,11 @@ Something else
 [[ID:Q10]]
 Have you had a mentor before?
 [[Choices]]
-No, never
 Yes, an unpaid mentor
 Yes, a paid mentor
 Yes, both paid and unpaid
+No, I looked for one but did not find one
+No, I have never looked for one
 
 [[Question:MC:SingleAnswer:Vertical]]
 [[ID:Q11]]
@@ -151,8 +152,20 @@ It feels awkward to ask
 Nothing, it is easy
 Other
 
-[[Question:MC:SingleAnswer:Vertical]]
+[[Question:MC:MultipleAnswer:Vertical]]
 [[ID:Q14]]
+Why have you not looked for a mentor? Select all that apply.
+[[Choices]]
+I have not needed one
+I do not know where to start
+I am not sure it would help me
+Price
+Lack of time
+It feels awkward to ask
+Other
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q15]]
 What is the main thing you want from a mentor?
 [[Choices]]
 Direction for my career
@@ -166,7 +179,7 @@ Something else
 [[Block:5 Your most recent mentoring]]
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q15]]
+[[ID:Q16]]
 How long did your most recent mentoring last, or has lasted so far?
 [[Choices]]
 One session
@@ -177,23 +190,17 @@ Less than 1 month
 More than a year
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q16]]
-Is it still going?
-[[Choices]]
-Yes, it is still going
-No, it ended
-
-[[Question:MC:SingleAnswer:Vertical]]
 [[ID:Q17]]
-Why did it end?
+Is it still going, and if it ended, why?
 [[Choices]]
-I reached my goal
-It was not a good fit
-Price
-Lack of time
-The mentor was not available
-We lost touch
-Other
+It is still going
+It ended: I reached my goal
+It ended: it was not a good fit
+It ended: price
+It ended: lack of time
+It ended: the mentor was not available
+It ended: we lost touch
+It ended: other reason
 
 [[Question:Matrix:SingleAnswer]]
 [[ID:Q18]]

@@ -92,13 +92,14 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Something else: [short text]
 
 ### Page 4. Your experience
-**Q10. Have you had a mentor before?** [Single choice; required] *(RQ1, RQ6 cut, journey branch)*
-- No, never
+**Q10. Have you had a mentor before?** [Single choice; required] *(RQ1, RQ6 cut, persona, journey branch (splits the survey into three paths))*
 - Yes, an unpaid mentor
 - Yes, a paid mentor
 - Yes, both paid and unpaid
+- No, I looked for one but did not find one
+- No, I have never looked for one
 
-**Q11. How did you find your most recent mentor?** [Single choice; required; shown only if Q10 is not "No, never"] *(RQ1, competitor list, journey touchpoint)*
+**Q11. How did you find your most recent mentor?** [Single choice; required; shown only if Q10 is any "Yes" choice] *(RQ1, competitor list, journey touchpoint)*
 - Friends, family or colleagues
 - My employer, school or university
 - LinkedIn or another professional network
@@ -122,7 +123,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Other website or app, please write the name
 - None of these
 
-**Q13. What makes it hard to find a mentor? Select all that apply.** [Multi choice; required] *(RQ1, journey pain point)*
+**Q13. What makes it hard to find a mentor? Select all that apply.** [Multi choice; required; shown only if Q10 is any "Yes" choice or "No, I looked for one but did not find one"] *(RQ1, journey pain point)*
 - I do not know where to look
 - I am not sure about the quality of mentors
 - Price
@@ -131,7 +132,16 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Nothing, it is easy
 - Other: [short text]
 
-**Q14. What is the main thing you want from a mentor?** [Single choice; required] *(T3.2, RQ6, persona goal)*
+**Q14. Why have you not looked for a mentor? Select all that apply.** [Multi choice; required; shown only if Q10 is "No, I have never looked for one"] *(RQ1, persona (non-adopters))*
+- I have not needed one
+- I do not know where to start
+- I am not sure it would help me
+- Price
+- Lack of time
+- It feels awkward to ask
+- Other: [short text]
+
+**Q15. What is the main thing you want from a mentor?** [Single choice; required] *(T3.2, RQ6, persona goal)*
 - Direction for my career
 - Learning a specific skill
 - Feedback on my work
@@ -141,8 +151,8 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Something else: [short text]
 
 ### Page 5. Your most recent mentoring
-[Show this whole page only if Q10 is not "No, never". Q17 only if Q16 is "No, it ended".]
-**Q15. How long did your most recent mentoring last, or has lasted so far?** [Single choice; required] *(RQ4 pointer, T3.3 pointer, journey)*
+[Show this whole page only if Q10 is "Yes, an unpaid mentor", "Yes, a paid mentor" or "Yes, both paid and unpaid".]
+**Q16. How long did your most recent mentoring last, or has lasted so far?** [Single choice; required] *(RQ4 pointer, T3.3 pointer, journey)*
 - One session
 - Less than 1 month
 - 1 to 3 months
@@ -150,18 +160,15 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - 7 to 12 months
 - More than a year
 
-**Q16. Is it still going?** [Single choice; required] *(Journey)*
-- Yes, it is still going
-- No, it ended
-
-**Q17. Why did it end?** [Single choice; required; shown only if Q16 is "No, it ended"] *(Journey, RQ4 pointer)*
-- I reached my goal
-- It was not a good fit
-- Price
-- Lack of time
-- The mentor was not available
-- We lost touch
-- Other: [short text]
+**Q17. Is it still going, and if it ended, why?** [Single choice; required] *(Journey, RQ4 pointer)*
+- It is still going
+- It ended: I reached my goal
+- It ended: it was not a good fit
+- It ended: price
+- It ended: lack of time
+- It ended: the mentor was not available
+- It ended: we lost touch
+- It ended: other reason: [short text]
 
 **Q18. How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.** [Matrix, one row each; required] *(Journey emotion)*
 Rows:
@@ -247,9 +254,9 @@ Scale: 1 Not at all / 2 / 3 / 4 / 5 A lot
 
 ## Source and limits
 - Items and answer options are my design, not a validated scale. Whether people understand them is untested; pilot with 3 to 5 people and time it.
-- Count for Qualtrics' free limit of 30 questions: 29 questions plus the consent question is 30, so there is no spare. Adding anything means removing something. The thank-you page is an End of Survey message, not a question.
+- Count for Qualtrics' free limit of 30 questions: 29 questions plus the consent question is 30, so there is no spare. Each person sees only one of three paths, set by Q10 (see the plan): about 28 questions on path A, about 21 on paths B and C. Adding anything means removing something. The thank-you page is an End of Survey message, not a question.
 - Q27 is open so no price bands are guessed. Expect many currencies; convert only for a table, and say which rates you used.
 - Q12 lists names, which can prompt people to tick services they only half know. The "Other" field is how you find competitors you have not listed. Treat ticks as awareness or use, not market share. The names are the competitors in your exposé and timeline; I did not research whether they are the right ones.
-- Q15 to Q21 rely on memory of the last mentoring, so feelings and reasons are recalled, not observed.
+- Q16 to Q21 rely on memory of the last mentoring, so feelings and reasons are recalled, not observed.
 - Stated willingness to pay (Q26 to Q28) is not behaviour.
 - The consent wording follows `context/ethics-and-consent.md` section 5.2, changed to about 7 minutes. Retention period, data location and whether ethics review is needed are not confirmed.

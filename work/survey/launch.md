@@ -23,8 +23,9 @@ Find wording that people misread, options that do not fit them, and the real tim
 3 to 5 people, different from each other:
 | Pilot person | Why |
 |---|---|
-| 1 had a paid or unpaid mentor | Tests Q10 to Q21 for people with experience, including the journey page |
-| 1 never had a mentor | Tests the branch that skips Q11 and Q15 to Q21, and whether Q12 to Q14 still make sense |
+| 1 has had a mentor (path A) | Tests Q10 to Q21, including the journey page |
+| 1 looked for a mentor but did not find one (path B) | Tests the path with Q13 and no journey page |
+| 1 has never looked for a mentor (path C) | Tests Q14 and whether the imagined questions on trust and price still make sense |
 | 1 who is not a native English speaker | Tests plain wording |
 | 1 living in Vietnam or another country than you | Tests the country list, currency and price answers |
 | 1 optional: someone outside your field | Tests whether jargon creeps in |
@@ -47,7 +48,7 @@ Rules: volunteers only, nobody who depends on you (see `context/ethics-and-conse
 Specific points to watch:
 - Q1 and Q27: is the country list and currency entry easy to use?
 - Q11: do people who had a mentor find their route in the list?
-- Q15 to Q21: can people remember their last mentoring well enough? Does the stage matrix (Q18) make sense, and is "Did not reach this stage" clear?
+- Q16 to Q21: can people remember their last mentoring well enough? Does the stage matrix (Q18) make sense, and is "Did not reach this stage" clear?
 - Q22 and Q23: do the two matrices feel repetitive, and does "no teaching qualification" read clearly?
 - Q25: does "artificial intelligence (AI)" need an example?
 - Q26 to Q28: do people feel pushed to say they would pay?
@@ -68,7 +69,7 @@ Specific points to watch:
 
 ## Part 2. Pilot copy to send
 ### Instructions for the pilot person (send with the copy)
-> Thank you for helping me test a short survey. I am testing the questions, not you. Please read each question aloud, say what you think it is asking, then answer it. If something is unclear or none of the answers fits, say so. I will time it. I will not record your name, and your answers will not be used in the results. If you have never had a mentor, skip the page called "Your most recent mentoring".
+> Thank you for helping me test a short survey. I am testing the questions, not you. Please read each question aloud, say what you think it is asking, then answer it. If something is unclear or none of the answers fits, say so. I will time it. I will not record your name, and your answers will not be used in the results. Some questions only apply to some people; they are marked, so skip the ones that do not apply to you.
 
 ### The survey
 #### Consent
@@ -141,10 +142,11 @@ ______
 
 #### Your experience
 **Q10. Have you had a mentor before?**
-- No, never
 - Yes, an unpaid mentor
 - Yes, a paid mentor
 - Yes, both paid and unpaid
+- No, I looked for one but did not find one
+- No, I have never looked for one
 
 **Q11. How did you find your most recent mentor?** *(Answer only if you have had a mentor.)*
 - Friends, family or colleagues
@@ -170,7 +172,7 @@ ______
 - Other website or app, please write the name ______
 - None of these
 
-**Q13. What makes it hard to find a mentor? Select all that apply.**
+**Q13. What makes it hard to find a mentor? Select all that apply.** *(Answer only if you have had a mentor or have looked for one.)*
 - I do not know where to look
 - I am not sure about the quality of mentors
 - Price
@@ -179,7 +181,16 @@ ______
 - Nothing, it is easy
 - Other: ______
 
-**Q14. What is the main thing you want from a mentor?**
+**Q14. Why have you not looked for a mentor? Select all that apply.** *(Answer only if you have never looked for a mentor.)*
+- I have not needed one
+- I do not know where to start
+- I am not sure it would help me
+- Price
+- Lack of time
+- It feels awkward to ask
+- Other: ______
+
+**Q15. What is the main thing you want from a mentor?**
 - Direction for my career
 - Learning a specific skill
 - Feedback on my work
@@ -189,7 +200,7 @@ ______
 - Something else: ______
 
 #### Your most recent mentoring
-**Q15. How long did your most recent mentoring last, or has lasted so far?** *(Answer this page only if you have had a mentor.)*
+**Q16. How long did your most recent mentoring last, or has lasted so far?** *(Answer this page only if you have had a mentor.)*
 - One session
 - Less than 1 month
 - 1 to 3 months
@@ -197,18 +208,15 @@ ______
 - 7 to 12 months
 - More than a year
 
-**Q16. Is it still going?**
-- Yes, it is still going
-- No, it ended
-
-**Q17. Why did it end?** *(Answer only if it ended.)*
-- I reached my goal
-- It was not a good fit
-- Price
-- Lack of time
-- The mentor was not available
-- We lost touch
-- Other: ______
+**Q17. Is it still going, and if it ended, why?**
+- It is still going
+- It ended: I reached my goal
+- It ended: it was not a good fit
+- It ended: price
+- It ended: lack of time
+- It ended: the mentor was not available
+- It ended: we lost touch
+- It ended: other reason: ______
 
 **Q18. How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.**
 *Choose one answer in each row.*
@@ -288,6 +296,7 @@ ______
 #### Last page
 > Thank you for taking part. [The interview and results link is not part of the pilot.]
 
+
 ## Part 3. Qualtrics setup
 ### 1. Import the questions
 File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualtrics' Advanced Format, which is needed for the dropdown, the text boxes and the matrix.
@@ -301,7 +310,7 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 |---|---|---|
 | Q1 country list | Q1 choices, "Add from predefined list", Countries | The import file has a placeholder; Qualtrics has its own country list |
 | Contact email in the consent text | First question | Placeholder `YOUR EMAIL HERE` |
-| "Other" text boxes | Q2, Q4, Q5, Q9, Q11, Q13, Q14, Q17 (the "Other" or "Something else" choice) and the "Other website or app" choice in Q12: select the choice, enable "Text entry" | Import adds only the label |
+| "Other" text boxes | Q2, Q4, Q5, Q9, Q11, Q13, Q14, Q15, Q17 (the "Other", "Something else" or "other reason" choice) and the "Other website or app" choice in Q12: select the choice, enable "Text entry" | Import adds only the label |
 | Required answers | Every question except Q7, Q21 and Q29 | Not set by the import |
 | Q27 amount | Q27, set the Amount field to accept numbers only | Not set by the import |
 | Matrix scales | Q18, Q22, Q23: check the labels show in order, and that "Did not reach this stage" shows on Q18 | Import of matrix scales is the least certain part |
@@ -309,10 +318,12 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 
 ### 3. Logic
 1. **Consent:** Survey Flow, add an End of Survey element after the first block with the condition "Do you agree to take part?" is "I do not agree, or I am under 18."
-2. **Q11:** Display Logic, show only if Q10 is not "No, never".
-3. **Page "Your most recent mentoring" (Q15 to Q21):** block Display Logic, show only if Q10 is not "No, never".
-4. **Q17:** Display Logic, show only if Q16 is "No, it ended".
-5. **Q27 and Q28:** Display Logic, show only if Q26 is not "No, I would not pay".
+2. **Q11:** Display Logic, show only if Q10 is "Yes, an unpaid mentor", "Yes, a paid mentor" or "Yes, both paid and unpaid".
+3. **Page "Your most recent mentoring" (Q16 to Q21):** block Display Logic, same condition as Q11.
+4. **Q13:** Display Logic, show if Q10 is any "Yes" choice or "No, I looked for one but did not find one".
+5. **Q14:** Display Logic, show only if Q10 is "No, I have never looked for one".
+6. **Q27 and Q28:** Display Logic, show only if Q26 is not "No, I would not pay".
+There is no logic on Q17 any more: "still going" and "why it ended" are one question.
 
 ### 4. Anonymous responses
 1. Survey options, Security (the name may differ), turn on anonymised responses so IP address and location are not stored.
@@ -321,7 +332,7 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 
 ### 5. Check and publish
 1. Preview the survey in English and on a phone. Take it yourself and time it.
-2. Check the logic: answer "No, never" at Q10, "Yes, it is still going" at Q16, "No, I would not pay" at Q26, and "I do not agree" at the consent.
+2. Check the logic: walk all three paths. Answer "Yes, a paid mentor" at Q10 (you should see Q11, Q13 and Q16 to Q21 but not Q14); then "No, I looked for one but did not find one" (Q13 but not Q11, Q14 or Q16 to Q21); then "No, I have never looked for one" (Q14 but not Q11, Q13 or Q16 to Q21). Also answer "No, I would not pay" at Q26 (Q27 and Q28 hidden) and "I do not agree" at the consent (the survey ends).
 3. Do not publish until the pilot is done (see Part 1) and the ethics confirmation is in writing.
 4. When ready: Distributions, Anonymous link, copy the link. Free accounts have no email distribution (Qualtrics free-account help), so share the link in your channels.
 5. After launch: check responses after one day, and write the final n and the channels in the research log.
