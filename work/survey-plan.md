@@ -31,7 +31,7 @@ Put numbers beside what the mentee interviews (1.4) will say, so the thesis can 
 | Languages | English and Vietnamese |
 | Ethics | Owner says no review is needed for an anonymous survey. The source is not recorded: see Open items |
 
-## Questionnaire (draft, 18 items)
+## Questionnaire (draft, 18 items; the paste-ready English text is in [survey-questionnaire](survey-questionnaire.md), where items 17 and 18 are a link on the thank-you page)
 Order is easy to hard, with price last. "Serves" names the research question each item answers (Hard rule 11). Answer scales are my proposal.
 
 | # | Item | Type | Serves |
@@ -49,7 +49,7 @@ Order is easy to hard, with price last. "Serves" names the research question eac
 | 10 | How much would each make you trust a mentor who has no teaching qualification? Employer shown / reviews / work examples or portfolio / verified identity / trial session / platform vetting (1 to 5 each) | Matrix | T2.1 |
 | 11 | Would you want AI to help find a mentor? Not at all to very much; and a tick for "only if I am told it is AI" | Scale plus tick | T5.1 (cut only) |
 | 12 | Would you pay for mentoring? Never / only if no free option / yes | Single choice | T7.2 |
-| 13 | If yes: how much for one hour? Bands in local currency, with bands in a few common currencies chosen from the countries that answer (to be set after interviews, not guessed) | Single choice | T7.2 |
+| 13 | If yes: what is the most you would pay for one hour? Open amount and currency, so no price bands are guessed | Number plus currency | T7.2 |
 | 14 | How does a free option (such as ADPList) change what you would pay? Same / less / would not pay | Single choice | T7.2 |
 | 15 | Who else would influence your decision to pay? (family, friends, employer, none) | Multi choice | T7.2 |
 | 16 | What one thing would make you try a new mentoring service? | Optional text | T2.1, T3.1 |
@@ -76,7 +76,7 @@ Counts and percentages per item, always with n. If the final n is well below 100
 3. **Consent text:** the draft is in `context/ethics-and-consent.md` section 5.2 and says about 8 minutes. Update to about 5 and provide a Vietnamese version.
 4. **Qualtrics settings:** turn on anonymised responses so IP addresses are not stored. Whether a free account offers anonymised responses, a Vietnamese and English version of one survey, and display logic is `unknown`; check in the account before building. Where Qualtrics stores the data for a free account (GDPR) is `unknown`; check and say it in the consent text.
 5. **Reaching 100 without singling out Vietnam:** a worldwide pool takes more channels than three. Which ones beyond your network, ADPList, Zalo and Facebook groups and SRH, for example LinkedIn, is your decision; I did not research channels. A sample that is mostly from one country will limit what you can say about "global".
-6. **Price bands (item 13):** unknown until interviews or a pilot give a realistic range. Do not copy bands from another market.
+6. **Price answers (item 13):** asked as an open amount and currency. Expect many currencies; converting to one needs a stated rate.
 7. **Vietnamese translation:** I can draft it, and you must check it.
 8. **Mentor side:** mentors get their own user interviews, so T1.1, RQ3, RQ7 and RQ8 rest on interviews only. Say so in the Methods chapter.
 
