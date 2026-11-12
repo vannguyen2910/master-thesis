@@ -5,9 +5,9 @@ stage: "Discover"
 status: "draft"
 summary: "Plan for the mentee survey (step 1.5): what it must answer, who answers, the questionnaire items mapped to research questions, tool, ethics, timing and what the results can and cannot claim."
 takeaways:
-  - "Mentees only, about 5 minutes, English and Vietnamese, in Qualtrics, anonymous; it backs up the interviews and does not stand on its own."
-  - "Mentor questions (T1.1, RQ1, RQ3, RQ7, RQ8) are not covered; interviews carry them."
-  - "Launch is blocked on one thing: confirm in writing that no ethics review is needed for an anonymous survey."
+  - "Mentees only, target 20 responses, about 5 minutes, English and Vietnamese, in Qualtrics, anonymous; it backs up the interviews and does not stand on its own."
+  - "Mentor questions (T1.1, RQ1, RQ3, RQ7, RQ8) are covered by mentor interviews, not by a survey."
+  - "Two things to settle before launch: confirm in writing that no ethics review is needed, and confirm that a target of 20 is acceptable to SRH, which asks for 100+."
 supports: []
 ---
 *Discover, step 1.5. AI draft on 2026-11-12 from the owner's answers in chat and from `work/research-questions.md`, `work/thesis-expose.md`, `context/ethics-and-consent.md` and `work/research-timeline.md`. The questionnaire items are my design, not findings. The owner decides.*
@@ -21,12 +21,12 @@ Put numbers beside what the mentee interviews (1.4) will say, so the thesis can 
 | Topic | Decision |
 |---|---|
 | Role | Back up the interviews. Not a second main method |
-| Respondents | Mentees only. Mentor questions stay with interviews |
+| Respondents | Mentees only. Mentors are covered by their own user interviews (1.4) |
 | Topics | What they look for in a mentor; trust without credentials; willingness to pay; current habits and pain points |
 | Group cuts | Country (Vietnam vs elsewhere), domain wanted, career stage and age band, past mentoring experience |
 | Reach | Own network and ADPList, Vietnamese communities (Zalo, Facebook groups), SRH students and alumni |
 | Length | About 5 minutes, no incentive |
-| Sample | As many as reachable; report the final n and its limits |
+| Sample | Target 20 mentee responses (owner, 2026-11-12). Report the final n and its limits. This is below the 100+ in the SRH briefing: see Open items |
 | Tool | Qualtrics through SRH |
 | Languages | English and Vietnamese |
 | Ethics | Owner says no review is needed for an anonymous survey. The source is not recorded: see Open items |
@@ -59,7 +59,7 @@ Order is easy to hard, with price last. "Serves" names the research question eac
 Item 17 and 18 use a separate form so that survey answers stay anonymous.
 
 ## How to analyse
-Counts and percentages per item, shown with n each time. Cuts by country, domain wanted and past experience are descriptive: no significance tests unless a cut has at least about 30 per group, which is my rule of thumb and `assumed`. Free-text answers are coded by hand and kept as quotes with an ID.
+Counts and percentages per item, shown with n each time. With about 20 answers, report counts only (for example 14 of 20), not percentages as headlines, and no significance tests. Cuts by country, domain or past experience will have a handful of people each, so show them as a table of counts and as pointers for the interviews, not as comparisons. A threshold of about 30 per group before testing is my rule of thumb and `assumed`. Free-text answers are coded by hand and kept as quotes with an ID.
 
 ## Timeline (my proposal; the plan says 9 to 29 November, which is already running)
 | Date | Task |
@@ -71,15 +71,16 @@ Counts and percentages per item, shown with n each time. Cuts by country, domain
 | 4 to 10 Dec | Clean, analyse, fill `work/survey-results.md`, log in `work/research-log.md` |
 
 ## Open items
-1. **Ethics:** the draft in `context/ethics-and-consent.md` still asks the supervisor whether a formal review is needed, and the timeline shows 0.5 as waiting. You said no review is needed. Please get that in writing from the supervisor or the course director and tell me who and when, so I can record it. Until then, launch is not cleared.
-2. **Consent text:** the draft is in `context/ethics-and-consent.md` section 5.2 and says about 8 minutes. Update to about 5 and provide a Vietnamese version.
-3. **Qualtrics settings:** turn on anonymised responses so IP addresses are not stored. Whether the SRH licence allows external respondents is `unknown`; check.
-4. **Price bands (item 13):** unknown until interviews or a pilot give a realistic range. Do not copy bands from another market.
-5. **Vietnamese translation:** I can draft it, and you must check it.
-6. **Mentor side:** with no mentor survey, T1.1, RQ3, RQ7 and RQ8 rest on interviews only. Say so in the Methods chapter.
+1. **Sample size:** the SRH briefing, as noted in `context/ethics-and-consent.md`, names surveys with 100+ respondents as typical, and the timeline was set to 100+. A target of 20 is below that. Confirm with the supervisor that 20 is acceptable for a survey that backs up interviews, and ask how it should be written up. I have not seen the briefing itself, so what it requires exactly is `unknown`. With 20 the survey is a small pulse check: it can show what is common in this group, not compare groups.
+2. **Ethics:** the draft in `context/ethics-and-consent.md` still asks the supervisor whether a formal review is needed, and the timeline shows 0.5 as waiting. You said no review is needed. Please get that in writing from the supervisor or the course director and tell me who and when, so I can record it. Until then, launch is not cleared.
+3. **Consent text:** the draft is in `context/ethics-and-consent.md` section 5.2 and says about 8 minutes. Update to about 5 and provide a Vietnamese version.
+4. **Qualtrics settings:** turn on anonymised responses so IP addresses are not stored. Whether the SRH licence allows external respondents is `unknown`; check.
+5. **Price bands (item 13):** unknown until interviews or a pilot give a realistic range. Do not copy bands from another market.
+6. **Vietnamese translation:** I can draft it, and you must check it.
+7. **Mentor side:** mentors get their own user interviews, so T1.1, RQ3, RQ7 and RQ8 rest on interviews only. Say so in the Methods chapter.
 
 ## Source and limits
 - Built from the owner's answers and the files named above; no external source was opened for this plan. The questionnaire has not been tested.
-- The sample is purposive and self-selected through your network, ADPList, Zalo and Facebook groups and SRH, so it will lean towards people already interested in mentoring, young and online. Results cannot be generalised to all mentees, and the Vietnam vs global comparison will be uneven if few Vietnamese people reply.
+- The sample is purposive and self-selected through your network, ADPList, Zalo and Facebook groups and SRH, so it will lean towards people already interested in mentoring, young and online. With about 20 answers, results describe this group only. The Vietnam vs global comparison is not possible unless many more people reply, and a handful of Vietnamese respondents can only be shown as counts.
 - Stated willingness to pay is not behaviour. Treat item 12 to 14 as an upper bound on interest.
 - A 2017 study of 309 Vietnamese internet users found a free mentality was the strongest drag on attitude to paying for online content (Nguyen & Tran, 2017; see [Economic](pestel/economic.md)). I used it only to decide to ask item 14, not to predict an answer.

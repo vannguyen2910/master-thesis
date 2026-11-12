@@ -103,7 +103,7 @@ What each piece of work feeds, so nothing is done that answers no question.
 | System map (1.1) | T1.1, T2.1, T3.4, T7.1, T7.2, Main | Value, money, information and trust flows between the stakeholders, drawn from the PESTEL sources; every mentor-mentee link stays `assumed` until interviews. See [system map](system-map.md) |
 | Competitor analysis (1.3) | T3.4, T2.1, RQ1, Main | Matching approaches, trust mechanisms, the gap statement |
 | Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each |
-| Survey (1.5) | T1.1, T2.1, T3.1, T7.1, T7.2, RQ1 to RQ3, RQ6 to RQ8 | Group comparison across domains and Vietnam versus global. Mentees only, so mentor questions stay with interviews. See [survey plan](survey-plan.md) |
+| Survey (1.5) | T1.1, T2.1, T3.1, T7.1, T7.2, RQ1 to RQ3, RQ6 to RQ8 | Mentees only, target 20: counts and pointers, not group comparison. Mentors are covered by interviews. See [survey plan](survey-plan.md) |
 | Personas, JTBD, journey map, 5 Whys (2.1 to 2.4) | T1.1, T1.2, T3.2, RQ3, RQ6 to RQ8 | Synthesis of 1.4 and 1.5 |
 | Blueprint, flows, wireframes (3.1 to 3.4) | Main, T3.4, T4.1, T5.1 | Where AI sits and which matching approach is designed |
 | Prototype and user testing (4.1 to 4.3) | T6.1, T2.1, T3.4, T4.1, T5.1, RQ5 | Tests the concept, trust signals and AI roles |
