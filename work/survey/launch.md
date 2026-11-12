@@ -317,6 +317,7 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 | Thank-you message | Survey Flow, End of Survey, custom message | Text in the questionnaire; add the link to the separate interview form once it exists |
 
 ### 3. Logic
+*Status on 2026-11-12 in the draft Qualtrics project "Thesis 1.5 Mentee survey v2, 2026-11": step 1 (consent exit) and step 3 (the journey block, done as a Survey Flow branch on Q10) are built. Steps 2, 4, 5 and 6 are not.*
 1. **Consent:** Survey Flow, add an End of Survey element after the first block with the condition "Do you agree to take part?" is "I do not agree, or I am under 18."
 2. **Q11:** Display Logic, show only if Q10 is "Yes, an unpaid mentor", "Yes, a paid mentor" or "Yes, both paid and unpaid".
 3. **Page "Your most recent mentoring" (Q16 to Q21):** block Display Logic, same condition as Q11.
