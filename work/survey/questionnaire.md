@@ -3,9 +3,9 @@ type: "generic"
 title: "Questionnaire (English)"
 stage: "Discover"
 status: "draft"
-summary: "The English mentee survey, ready to paste into Qualtrics: consent, 28 questions with answer options and display rules, and the thank-you message. Version 2 adds learning behaviour and a journey section for personas and the journey map."
+summary: "The English mentee survey, ready to paste into Qualtrics: consent, 29 questions with answer options and display rules, and the thank-you message. Version 2 adds learning behaviour and a journey section for personas and the journey map."
 takeaways:
-  - "28 questions plus consent, about 7 minutes (a guess until the pilot); 9 minutes or more on the path for people who have had a mentor."
+  - "29 questions plus consent, about 7 minutes (a guess until the pilot); 9 minutes or more on the path for people who have had a mentor."
   - "Version 2 collects what personas (2.1) and the journey map (2.3) need: learning behaviour, trigger, how they found a mentor, how long it lasted and why it ended, feelings by stage, and the hardest stage."
   - "Price is asked as an open amount, so no price bands are guessed. Not piloted yet."
 order: 2
@@ -66,14 +66,21 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - AI tools
 - Other
 
-**Q6. How much time could you give each week to learning with a mentor, including preparation?** [Single choice; required] *(Learning behaviour, persona)*
+**Q6. When you want to learn something new, which would you prefer?** [Single choice; required] *(Mentoring vs class, persona, context for the Main question)*
+- One-to-one mentoring from an experienced person
+- A class or course for a group, with general knowledge for everyone
+- A mix of both
+- It depends on what I want to learn
+- Neither, I prefer to learn on my own
+
+**Q7. How much time could you give each week to learning with a mentor, including preparation?** [Single choice; required] *(Learning behaviour, persona)*
 - Less than 1 hour
 - 1 to 2 hours
 - 3 to 5 hours
 - More than 5 hours
 - I am not sure
 
-**Q7. What made you first look for a mentor, or what would make you?** [Single choice; required] *(Journey trigger, T3.2)*
+**Q8. What made you first look for a mentor, or what would make you?** [Single choice; required] *(Journey trigger, T3.2)*
 - Starting a new job or role
 - Changing career
 - Feeling stuck and needing direction
@@ -83,13 +90,13 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Something else
 
 ### Page 4. Your experience
-**Q8. Have you had a mentor before?** [Single choice; required] *(RQ1, RQ6 cut, journey branch)*
+**Q9. Have you had a mentor before?** [Single choice; required] *(RQ1, RQ6 cut, journey branch)*
 - No, never
 - Yes, an unpaid mentor
 - Yes, a paid mentor
 - Yes, both paid and unpaid
 
-**Q9. How did you find your most recent mentor?** [Single choice; required; shown only if Q8 is not "No, never"] *(RQ1, competitor list, journey touchpoint)*
+**Q10. How did you find your most recent mentor?** [Single choice; required; shown only if Q9 is not "No, never"] *(RQ1, competitor list, journey touchpoint)*
 - Friends, family or colleagues
 - My employer, school or university
 - LinkedIn or another professional network
@@ -99,7 +106,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - A search engine
 - Other: [short text]
 
-**Q10. Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.** [Multi choice; required] *(RQ1, T3.4, competitor list, journey touchpoint)*
+**Q11. Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.** [Multi choice; required] *(RQ1, T3.4, competitor list, journey touchpoint)*
 - ADPList
 - MentorCruise
 - Codementor
@@ -113,7 +120,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Other website or app, please write the name
 - None of these
 
-**Q11. What makes it hard to find a mentor? Select all that apply.** [Multi choice; required] *(RQ1, journey pain point)*
+**Q12. What makes it hard to find a mentor? Select all that apply.** [Multi choice; required] *(RQ1, journey pain point)*
 - I do not know where to look
 - I am not sure about the quality of mentors
 - Price
@@ -122,7 +129,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Nothing, it is easy
 - Other: [short text]
 
-**Q12. What is the main thing you want from a mentor?** [Single choice; required] *(T3.2, RQ6, persona goal)*
+**Q13. What is the main thing you want from a mentor?** [Single choice; required] *(T3.2, RQ6, persona goal)*
 - Direction for my career
 - Learning a specific skill
 - Feedback on my work
@@ -132,8 +139,8 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Something else
 
 ### Page 5. Your most recent mentoring
-[Show this whole page only if Q8 is not "No, never". Q15 only if Q14 is "No, it ended".]
-**Q13. How long did your most recent mentoring last, or has lasted so far?** [Single choice; required] *(RQ4 pointer, T3.3 pointer, journey)*
+[Show this whole page only if Q9 is not "No, never". Q16 only if Q15 is "No, it ended".]
+**Q14. How long did your most recent mentoring last, or has lasted so far?** [Single choice; required] *(RQ4 pointer, T3.3 pointer, journey)*
 - One session
 - Less than 1 month
 - 1 to 3 months
@@ -141,11 +148,11 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - 7 to 12 months
 - More than a year
 
-**Q14. Is it still going?** [Single choice; required] *(Journey)*
+**Q15. Is it still going?** [Single choice; required] *(Journey)*
 - Yes, it is still going
 - No, it ended
 
-**Q15. Why did it end?** [Single choice; required; shown only if Q14 is "No, it ended"] *(Journey, RQ4 pointer)*
+**Q16. Why did it end?** [Single choice; required; shown only if Q15 is "No, it ended"] *(Journey, RQ4 pointer)*
 - I reached my goal
 - It was not a good fit
 - Price
@@ -154,7 +161,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - We lost touch
 - Other: [short text]
 
-**Q16. How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.** [Matrix, one row each; required] *(Journey emotion)*
+**Q17. How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.** [Matrix, one row each; required] *(Journey emotion)*
 Rows:
 - Finding a mentor
 - Making first contact
@@ -162,24 +169,24 @@ Rows:
 - Carrying on after the first few sessions
 Scale: 1 Very negative / 2 / 3 / 4 / 5 Very positive / Did not reach this stage
 
-**Q17. Which stage was the hardest?** [Single choice; required] *(Journey pain point)*
+**Q18. Which stage was the hardest?** [Single choice; required] *(Journey pain point)*
 - Finding a mentor
 - Making first contact
 - The first session
 - Carrying on after the first few sessions
 - None was hard
 
-**Q18. How much did it help you reach your goal?** [Single choice; required] *(Journey outcome)*
+**Q19. How much did it help you reach your goal?** [Single choice; required] *(Journey outcome)*
 - Not at all
 - A little
 - Somewhat
 - A lot
 - Completely
 
-**Q19. In a sentence or two, tell us about your best or worst experience with a mentor. (optional)** [Text box; optional] *(Journey voice, quotes)*
+**Q20. In a sentence or two, tell us about your best or worst experience with a mentor. (optional)** [Text box; optional] *(Journey voice, quotes)*
 
 ### Page 6. Choosing a mentor
-**Q20. How important is each of these when you choose a mentor? Choose from 1 = Not important to 5 = Very important.** [Matrix, one row each; required] *(T3.1, RQ2, persona)*
+**Q21. How important is each of these when you choose a mentor? Choose from 1 = Not important to 5 = Very important.** [Matrix, one row each; required] *(T3.1, RQ2, persona)*
 Rows:
 - They work in the same job or field
 - Their years of experience
@@ -190,7 +197,7 @@ Rows:
 - The price
 Scale: 1 Not important / 2 / 3 / 4 / 5 Very important
 
-**Q21. Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them? Choose from 1 = Not at all to 5 = A lot.** [Matrix, one row each; required] *(T2.1, persona)*
+**Q22. Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them? Choose from 1 = Not at all to 5 = A lot.** [Matrix, one row each; required] *(T2.1, persona)*
 Rows:
 - Their employer or company is shown
 - Reviews from other learners
@@ -200,20 +207,20 @@ Rows:
 - The platform has checked them
 Scale: 1 Not at all / 2 / 3 / 4 / 5 A lot
 
-**Q22. How would you most like to find a mentor on a new service?** [Single choice; required] *(T3.4)*
+**Q23. How would you most like to find a mentor on a new service?** [Single choice; required] *(T3.4)*
 - Browse and search profiles myself
 - Answer a short questionnaire and get suggestions
 - Get suggestions from AI
 - Get a recommendation from someone I know
 - A mix of these
 
-**Q23. Would you want artificial intelligence (AI) to help you find a mentor?** [Single choice; required] *(T5.1 cut only, persona)*
+**Q24. Would you want artificial intelligence (AI) to help you find a mentor?** [Single choice; required] *(T5.1 cut only, persona)*
 - No
 - Yes, but only if I am told it is AI
 - Yes, whether or not I am told
 - I am not sure
 
-**Q24. How would you prefer to meet with a mentor? Select all that apply.** [Multi choice; required] *(Learning behaviour, persona)*
+**Q25. How would you prefer to meet with a mentor? Select all that apply.** [Multi choice; required] *(Learning behaviour, persona)*
 - One-to-one video call
 - Messages or chat
 - Group session
@@ -221,22 +228,22 @@ Scale: 1 Not at all / 2 / 3 / 4 / 5 A lot
 - A mix of these
 
 ### Page 7. Paying
-[Q26 and Q27 only if Q25 is not "No, I would not pay".]
-**Q25. Would you pay for a mentor?** [Single choice; required] *(T7.2, persona)*
+[Q27 and Q28 only if Q26 is not "No, I would not pay".]
+**Q26. Would you pay for a mentor?** [Single choice; required] *(T7.2, persona)*
 - No, I would not pay
 - Only if there were no free option
 - Yes
 
-**Q26. What is the most you would pay for one hour with a mentor?** [Two fields: amount (number) and currency; required; shown only if Q25 is not "No, I would not pay"] *(T7.2, persona)*
+**Q27. What is the most you would pay for one hour with a mentor?** [Two fields: amount (number) and currency; required; shown only if Q26 is not "No, I would not pay"] *(T7.2, persona)*
 - Field: Amount
 - Field: Currency
 
-**Q27. If a free mentoring option were available (for example ADPList), what would you do?** [Single choice; required; shown only if Q25 is not "No, I would not pay"] *(T7.2)*
+**Q28. If a free mentoring option were available (for example ADPList), what would you do?** [Single choice; required; shown only if Q26 is not "No, I would not pay"] *(T7.2)*
 - I would pay the same
 - I would pay less
 - I would not pay
 
-**Q28. What is the one thing that would make you try a new mentoring service? (optional)** [Text box; optional] *(T2.1, T3.1)*
+**Q29. What is the one thing that would make you try a new mentoring service? (optional)** [Text box; optional] *(T2.1, T3.1)*
 
 ### Last page. Thank you (set as the End of Survey message)
 > Thank you for taking part.
@@ -245,9 +252,9 @@ Scale: 1 Not at all / 2 / 3 / 4 / 5 A lot
 
 ## Source and limits
 - Items and answer options are my design, not a validated scale. Whether people understand them is untested; pilot with 3 to 5 people and time it.
-- Count for Qualtrics' free limit of 30 questions: 28 questions including the consent question, so there are 2 spare. The thank-you page is an End of Survey message, not a question.
-- Q26 is open so no price bands are guessed. Expect many currencies; convert only for a table, and say which rates you used.
-- Q10 lists names, which can prompt people to tick services they only half know. The "Other" field is how you find competitors you have not listed. Treat ticks as awareness or use, not market share. The names are the competitors in your exposé and timeline; I did not research whether they are the right ones.
-- Q13 to Q19 rely on memory of the last mentoring, so feelings and reasons are recalled, not observed.
-- Stated willingness to pay (Q25 to Q27) is not behaviour.
+- Count for Qualtrics' free limit of 30 questions: 29 questions plus the consent question is 30, so there is no spare. Adding anything means removing something. The thank-you page is an End of Survey message, not a question.
+- Q27 is open so no price bands are guessed. Expect many currencies; convert only for a table, and say which rates you used.
+- Q11 lists names, which can prompt people to tick services they only half know. The "Other" field is how you find competitors you have not listed. Treat ticks as awareness or use, not market share. The names are the competitors in your exposé and timeline; I did not research whether they are the right ones.
+- Q14 to Q20 rely on memory of the last mentoring, so feelings and reasons are recalled, not observed.
+- Stated willingness to pay (Q26 to Q28) is not behaviour.
 - The consent wording follows `context/ethics-and-consent.md` section 5.2, changed to about 7 minutes. Retention period, data location and whether ethics review is needed are not confirmed.
