@@ -39,7 +39,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Early in my career (under 3 years of work)
 - Experienced (3 or more years of work)
 - Changing career
-- Other
+- Other: [short text]
 
 **Q3. What is your age?** [Single choice; required] *(RQ6 cut, persona)*
 - 18 to 24
@@ -53,7 +53,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - A language
 - Design
 - Leadership or soft skills
-- Something else
+- Something else: [short text]
 
 ### Page 3. How you learn
 **Q5. How do you usually learn a new skill? Select all that apply.** [Multi choice; required] *(Learning behaviour, persona)*
@@ -64,7 +64,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Asking someone more experienced
 - A formal class or degree
 - AI tools
-- Other
+- Other: [short text]
 
 **Q6. When you want to learn something new, which would you prefer?** [Single choice; required] *(Mentoring vs class, persona, context for the Main question)*
 - One-to-one mentoring from an experienced person
@@ -89,7 +89,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Wanting to learn a specific skill
 - Preparing for a promotion, interview or exam
 - Someone suggested it
-- Something else
+- Something else: [short text]
 
 ### Page 4. Your experience
 **Q10. Have you had a mentor before?** [Single choice; required] *(RQ1, RQ6 cut, journey branch)*
@@ -138,7 +138,7 @@ The mentee survey that backs up the interviews. It is open to anyone worldwide a
 - Preparing for interviews or a job change
 - Confidence and motivation
 - Introductions and a network
-- Something else
+- Something else: [short text]
 
 ### Page 5. Your most recent mentoring
 [Show this whole page only if Q10 is not "No, never". Q17 only if Q16 is "No, it ended".]

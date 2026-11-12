@@ -28,7 +28,7 @@ supports: []
 - Early in my career (under 3 years of work)
 - Experienced (3 or more years of work)
 - Changing career
-- Other
+- Other: ______
 
 **Q3. What is your age?**
 - 18 to 24
@@ -42,7 +42,7 @@ supports: []
 - A language
 - Design
 - Leadership or soft skills
-- Something else
+- Something else: ______
 
 ### How you learn
 **Q5. How do you usually learn a new skill? Select all that apply.**
@@ -53,7 +53,7 @@ supports: []
 - Asking someone more experienced
 - A formal class or degree
 - AI tools
-- Other
+- Other: ______
 
 **Q6. When you want to learn something new, which would you prefer?**
 - One-to-one mentoring from an experienced person
@@ -79,7 +79,7 @@ ______
 - Wanting to learn a specific skill
 - Preparing for a promotion, interview or exam
 - Someone suggested it
-- Something else
+- Something else: ______
 
 ### Your experience
 **Q10. Have you had a mentor before?**
@@ -128,7 +128,7 @@ ______
 - Preparing for interviews or a job change
 - Confidence and motivation
 - Introductions and a network
-- Something else
+- Something else: ______
 
 ### Your most recent mentoring
 **Q15. How long did your most recent mentoring last, or has lasted so far?** *(Answer this page only if you have had a mentor.)*

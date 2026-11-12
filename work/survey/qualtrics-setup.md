@@ -21,7 +21,7 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 |---|---|---|
 | Q1 country list | Q1 choices, "Add from predefined list", Countries | The import file has a placeholder; Qualtrics has its own country list |
 | Contact email in the consent text | First question | Placeholder `YOUR EMAIL HERE` |
-| "Other" text boxes | Q11, Q12, Q13, Q17: select the choice, enable "Text entry" | Import adds only the label |
+| "Other" text boxes | Q2, Q4, Q5, Q9, Q11, Q13, Q14, Q17 (the "Other" or "Something else" choice) and the "Other website or app" choice in Q12: select the choice, enable "Text entry" | Import adds only the label |
 | Required answers | Every question except Q7, Q21 and Q29 | Not set by the import |
 | Q27 amount | Q27, set the Amount field to accept numbers only | Not set by the import |
 | Matrix scales | Q18, Q22, Q23: check the labels show in order, and that "Did not reach this stage" shows on Q18 | Import of matrix scales is the least certain part |

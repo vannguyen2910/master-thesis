@@ -1519,21 +1519,21 @@ this thesis. Contact: &lt;your email&gt;.
 <h3>About you</h3>
 <p><strong>Q1. Which country do you live in?</strong> <em>(A list of all countries, in alphabetical order.)</em></p>
 <p><strong>Q2. Which best describes you now?</strong></p>
-<ul><li>Student</li><li>Early in my career (under 3 years of work)</li><li>Experienced (3 or more years of work)</li><li>Changing career</li><li>Other</li></ul>
+<ul><li>Student</li><li>Early in my career (under 3 years of work)</li><li>Experienced (3 or more years of work)</li><li>Changing career</li><li>Other: ______</li></ul>
 <p><strong>Q3. What is your age?</strong></p>
 <ul><li>18 to 24</li><li>25 to 34</li><li>35 to 44</li><li>45 or older</li><li>Prefer not to say</li></ul>
 <p><strong>Q4. Which topic would you most want a mentor for?</strong></p>
-<ul><li>Coding or technology</li><li>A language</li><li>Design</li><li>Leadership or soft skills</li><li>Something else</li></ul>
+<ul><li>Coding or technology</li><li>A language</li><li>Design</li><li>Leadership or soft skills</li><li>Something else: ______</li></ul>
 <h3>How you learn</h3>
 <p><strong>Q5. How do you usually learn a new skill? Select all that apply.</strong></p>
-<ul><li>Online courses or videos</li><li>Books or articles</li><li>Practising on my own projects</li><li>Learning with friends or a study group</li><li>Asking someone more experienced</li><li>A formal class or degree</li><li>AI tools</li><li>Other</li></ul>
+<ul><li>Online courses or videos</li><li>Books or articles</li><li>Practising on my own projects</li><li>Learning with friends or a study group</li><li>Asking someone more experienced</li><li>A formal class or degree</li><li>AI tools</li><li>Other: ______</li></ul>
 <p><strong>Q6. When you want to learn something new, which would you prefer?</strong></p>
 <ul><li>One-to-one mentoring from an experienced person</li><li>A class or course for a group, with general knowledge for everyone</li><li>A mix of both</li><li>It depends on what I want to learn</li><li>Neither, I prefer to learn on my own</li></ul>
 <p><strong>Q7. Why would you prefer that? (optional)</strong> <em>(Optional.)</em> ______</p>
 <p><strong>Q8. How much time could you give each week to learning with a mentor, including preparation?</strong></p>
 <ul><li>Less than 1 hour</li><li>1 to 2 hours</li><li>3 to 5 hours</li><li>More than 5 hours</li><li>I am not sure</li></ul>
 <p><strong>Q9. What made you first look for a mentor, or what would make you?</strong></p>
-<ul><li>Starting a new job or role</li><li>Changing career</li><li>Feeling stuck and needing direction</li><li>Wanting to learn a specific skill</li><li>Preparing for a promotion, interview or exam</li><li>Someone suggested it</li><li>Something else</li></ul>
+<ul><li>Starting a new job or role</li><li>Changing career</li><li>Feeling stuck and needing direction</li><li>Wanting to learn a specific skill</li><li>Preparing for a promotion, interview or exam</li><li>Someone suggested it</li><li>Something else: ______</li></ul>
 <h3>Your experience</h3>
 <p><strong>Q10. Have you had a mentor before?</strong></p>
 <ul><li>No, never</li><li>Yes, an unpaid mentor</li><li>Yes, a paid mentor</li><li>Yes, both paid and unpaid</li></ul>
@@ -1544,7 +1544,7 @@ this thesis. Contact: &lt;your email&gt;.
 <p><strong>Q13. What makes it hard to find a mentor? Select all that apply.</strong></p>
 <ul><li>I do not know where to look</li><li>I am not sure about the quality of mentors</li><li>Price</li><li>Lack of time</li><li>It feels awkward to ask</li><li>Nothing, it is easy</li><li>Other: ______</li></ul>
 <p><strong>Q14. What is the main thing you want from a mentor?</strong></p>
-<ul><li>Direction for my career</li><li>Learning a specific skill</li><li>Feedback on my work</li><li>Preparing for interviews or a job change</li><li>Confidence and motivation</li><li>Introductions and a network</li><li>Something else</li></ul>
+<ul><li>Direction for my career</li><li>Learning a specific skill</li><li>Feedback on my work</li><li>Preparing for interviews or a job change</li><li>Confidence and motivation</li><li>Introductions and a network</li><li>Something else: ______</li></ul>
 <h3>Your most recent mentoring</h3>
 <p><strong>Q15. How long did your most recent mentoring last, or has lasted so far?</strong> <em>(Answer this page only if you have had a mentor.)</em></p>
 <ul><li>One session</li><li>Less than 1 month</li><li>1 to 3 months</li><li>4 to 6 months</li><li>7 to 12 months</li><li>More than a year</li></ul>
@@ -1612,7 +1612,7 @@ this thesis. Contact: &lt;your email&gt;.
 <p>File: <a href="work/survey/qualtrics-import.txt" target="_blank" rel="noopener">qualtrics-import.txt</a> in this folder. It uses Qualtrics' Advanced Format, which is needed for the dropdown, the text boxes and the matrix.</p>
 <ol><li>In Qualtrics create a new survey: Create a new project, Survey, From scratch, name it "Mentee survey".</li><li>In the Survey tab open Tools, Import/Export, Import survey, choose the <code>.txt</code> file, Import. If it fails, the importer names the line to fix.</li><li>The page says a UTF-16 file will not upload. This file is plain ASCII, so it should be fine.</li><li>If the whole import fails, import a small part first (the first block and one question) and add the rest in pieces. That tells you which tag Qualtrics rejects.</li></ol>
 <h2>2. Fix by hand after import</h2>
-<div class="table-wrap"><table class="bal" style="min-width:316px"><colgroup><col style="width:25.5%"><col style="width:37.9%"><col style="width:36.6%"></colgroup><thead><tr><th scope="col">What</th><th scope="col">Where</th><th scope="col">Why</th></tr></thead><tbody><tr><td>Q1 country list</td><td>Q1 choices, "Add from predefined list", Countries</td><td>The import file has a placeholder; Qualtrics has its own country list</td></tr><tr><td>Contact email in the consent text</td><td>First question</td><td>Placeholder <code>YOUR EMAIL HERE</code></td></tr><tr><td>"Other" text boxes</td><td>Q11, Q12, Q13, Q17: select the choice, enable "Text entry"</td><td>Import adds only the label</td></tr><tr><td>Required answers</td><td>Every question except Q7, Q21 and Q29</td><td>Not set by the import</td></tr><tr><td>Q27 amount</td><td>Q27, set the Amount field to accept numbers only</td><td>Not set by the import</td></tr><tr><td>Matrix scales</td><td>Q18, Q22, Q23: check the labels show in order, and that "Did not reach this stage" shows on Q18</td><td>Import of matrix scales is the least certain part</td></tr><tr><td>Thank-you message</td><td>Survey Flow, End of Survey, custom message</td><td>Text in the questionnaire; add the link to the separate interview form once it exists</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="bal" style="min-width:316px"><colgroup><col style="width:24.7%"><col style="width:40.1%"><col style="width:35.2%"></colgroup><thead><tr><th scope="col">What</th><th scope="col">Where</th><th scope="col">Why</th></tr></thead><tbody><tr><td>Q1 country list</td><td>Q1 choices, "Add from predefined list", Countries</td><td>The import file has a placeholder; Qualtrics has its own country list</td></tr><tr><td>Contact email in the consent text</td><td>First question</td><td>Placeholder <code>YOUR EMAIL HERE</code></td></tr><tr><td>"Other" text boxes</td><td>Q2, Q4, Q5, Q9, Q11, Q13, Q14, Q17 (the "Other" or "Something else" choice) and the "Other website or app" choice in Q12: select the choice, enable "Text entry"</td><td>Import adds only the label</td></tr><tr><td>Required answers</td><td>Every question except Q7, Q21 and Q29</td><td>Not set by the import</td></tr><tr><td>Q27 amount</td><td>Q27, set the Amount field to accept numbers only</td><td>Not set by the import</td></tr><tr><td>Matrix scales</td><td>Q18, Q22, Q23: check the labels show in order, and that "Did not reach this stage" shows on Q18</td><td>Import of matrix scales is the least certain part</td></tr><tr><td>Thank-you message</td><td>Survey Flow, End of Survey, custom message</td><td>Text in the questionnaire; add the link to the separate interview form once it exists</td></tr></tbody></table></div>
 <h2>3. Logic</h2>
 <ol><li><strong>Consent:</strong> Survey Flow, add an End of Survey element after the first block with the condition "Do you agree to take part?" is "I do not agree, or I am under 18."</li><li><strong>Q11:</strong> Display Logic, show only if Q10 is not "No, never".</li><li><strong>Page "Your most recent mentoring" (Q15 to Q21):</strong> block Display Logic, show only if Q10 is not "No, never".</li><li><strong>Q17:</strong> Display Logic, show only if Q16 is "No, it ended".</li><li><strong>Q27 and Q28:</strong> Display Logic, show only if Q26 is not "No, I would not pay".</li></ol>
 <h2>4. Anonymous responses</h2>
@@ -1634,21 +1634,21 @@ this thesis. Contact: &lt;your email&gt;.
 <h3>Page 2. About you</h3>
 <p><strong>Q1. Which country do you live in?</strong> [Dropdown, full country list in alphabetical order for everyone; required] <em>(T7.1 cut)</em></p>
 <p><strong>Q2. Which best describes you now?</strong> [Single choice; required] <em>(RQ6 cut, persona)</em></p>
-<ul><li>Student</li><li>Early in my career (under 3 years of work)</li><li>Experienced (3 or more years of work)</li><li>Changing career</li><li>Other</li></ul>
+<ul><li>Student</li><li>Early in my career (under 3 years of work)</li><li>Experienced (3 or more years of work)</li><li>Changing career</li><li>Other: [short text]</li></ul>
 <p><strong>Q3. What is your age?</strong> [Single choice; required] <em>(RQ6 cut, persona)</em></p>
 <ul><li>18 to 24</li><li>25 to 34</li><li>35 to 44</li><li>45 or older</li><li>Prefer not to say</li></ul>
 <p><strong>Q4. Which topic would you most want a mentor for?</strong> [Single choice; required] <em>(T4.1, RQ6 cut, persona)</em></p>
-<ul><li>Coding or technology</li><li>A language</li><li>Design</li><li>Leadership or soft skills</li><li>Something else</li></ul>
+<ul><li>Coding or technology</li><li>A language</li><li>Design</li><li>Leadership or soft skills</li><li>Something else: [short text]</li></ul>
 <h3>Page 3. How you learn</h3>
 <p><strong>Q5. How do you usually learn a new skill? Select all that apply.</strong> [Multi choice; required] <em>(Learning behaviour, persona)</em></p>
-<ul><li>Online courses or videos</li><li>Books or articles</li><li>Practising on my own projects</li><li>Learning with friends or a study group</li><li>Asking someone more experienced</li><li>A formal class or degree</li><li>AI tools</li><li>Other</li></ul>
+<ul><li>Online courses or videos</li><li>Books or articles</li><li>Practising on my own projects</li><li>Learning with friends or a study group</li><li>Asking someone more experienced</li><li>A formal class or degree</li><li>AI tools</li><li>Other: [short text]</li></ul>
 <p><strong>Q6. When you want to learn something new, which would you prefer?</strong> [Single choice; required] <em>(Mentoring vs class, persona, context for the Main question)</em></p>
 <ul><li>One-to-one mentoring from an experienced person</li><li>A class or course for a group, with general knowledge for everyone</li><li>A mix of both</li><li>It depends on what I want to learn</li><li>Neither, I prefer to learn on my own</li></ul>
 <p><strong>Q7. Why would you prefer that? (optional)</strong> [Text box; optional] <em>(Mentoring vs class, reasons, persona voice)</em></p>
 <p><strong>Q8. How much time could you give each week to learning with a mentor, including preparation?</strong> [Single choice; required] <em>(Learning behaviour, persona)</em></p>
 <ul><li>Less than 1 hour</li><li>1 to 2 hours</li><li>3 to 5 hours</li><li>More than 5 hours</li><li>I am not sure</li></ul>
 <p><strong>Q9. What made you first look for a mentor, or what would make you?</strong> [Single choice; required] <em>(Journey trigger, T3.2)</em></p>
-<ul><li>Starting a new job or role</li><li>Changing career</li><li>Feeling stuck and needing direction</li><li>Wanting to learn a specific skill</li><li>Preparing for a promotion, interview or exam</li><li>Someone suggested it</li><li>Something else</li></ul>
+<ul><li>Starting a new job or role</li><li>Changing career</li><li>Feeling stuck and needing direction</li><li>Wanting to learn a specific skill</li><li>Preparing for a promotion, interview or exam</li><li>Someone suggested it</li><li>Something else: [short text]</li></ul>
 <h3>Page 4. Your experience</h3>
 <p><strong>Q10. Have you had a mentor before?</strong> [Single choice; required] <em>(RQ1, RQ6 cut, journey branch)</em></p>
 <ul><li>No, never</li><li>Yes, an unpaid mentor</li><li>Yes, a paid mentor</li><li>Yes, both paid and unpaid</li></ul>
@@ -1659,7 +1659,7 @@ this thesis. Contact: &lt;your email&gt;.
 <p><strong>Q13. What makes it hard to find a mentor? Select all that apply.</strong> [Multi choice; required] <em>(RQ1, journey pain point)</em></p>
 <ul><li>I do not know where to look</li><li>I am not sure about the quality of mentors</li><li>Price</li><li>Lack of time</li><li>It feels awkward to ask</li><li>Nothing, it is easy</li><li>Other: [short text]</li></ul>
 <p><strong>Q14. What is the main thing you want from a mentor?</strong> [Single choice; required] <em>(T3.2, RQ6, persona goal)</em></p>
-<ul><li>Direction for my career</li><li>Learning a specific skill</li><li>Feedback on my work</li><li>Preparing for interviews or a job change</li><li>Confidence and motivation</li><li>Introductions and a network</li><li>Something else</li></ul>
+<ul><li>Direction for my career</li><li>Learning a specific skill</li><li>Feedback on my work</li><li>Preparing for interviews or a job change</li><li>Confidence and motivation</li><li>Introductions and a network</li><li>Something else: [short text]</li></ul>
 <h3>Page 5. Your most recent mentoring</h3>
 <p>[Show this whole page only if Q10 is not "No, never". Q17 only if Q16 is "No, it ended".] <strong>Q15. How long did your most recent mentoring last, or has lasted so far?</strong> [Single choice; required] <em>(RQ4 pointer, T3.3 pointer, journey)</em></p>
 <ul><li>One session</li><li>Less than 1 month</li><li>1 to 3 months</li><li>4 to 6 months</li><li>7 to 12 months</li><li>More than a year</li></ul>
