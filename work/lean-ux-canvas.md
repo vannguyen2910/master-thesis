@@ -67,7 +67,7 @@ No metric has a baseline yet, and the survey plan can give only recalled duratio
 | Mentee | Customer, who pays | A learner, many new to the profession and without a case of their own. Today mostly asks for career advice, interview tips and portfolio review | owner and exposé |
 | Mentor, the independent expert | User and supplier, who is paid | An expert with real experience and no teaching qualification, who has not packaged what they know. Would need to prepare more | exposé and owner |
 
-Domains for the thesis, from the exposé: coding, a language, design and leadership. Not yet confirmed by the owner as the final four. Both users stand as separate rows: the owner did not choose an order.
+Domains for the thesis, from the exposé: coding, a language, design and leadership. Not confirmed as the final four, and no domain is chosen to come first: the owner wants that from the research ([D3](../insights/decisions/D3.md)). Both users stand as separate rows: the owner did not choose an order.
 
 ### 4. User outcomes and benefits
 Written as the user might say it. All are `assumed` until the interviews.
@@ -92,10 +92,12 @@ Ranked by my judgement of importance and how little is known; the owner can re-r
 | 6 | The two sides' definitions of a good match agree | Both interview groups (T3.1) |
 
 ## Open questions for the owner
-- Are courses in scope, or is the thesis about mentoring only? "Mentorship service or courses" blurs the line between mentoring and a class. Survey Q6 asks mentees which they prefer, which will help decide.
-- Which of the three outcomes counts most, and what would a first target look like (for example how many experts earning, or how long a relationship)?
-- Confirm the four domains and which one comes first.
-- Any of your own observations from mentoring or ADPList that you can write down briefly, so I can cite them as the owner's account?
+Tracked as decisions so they are not forgotten. None is decided; each says when to revisit.
+- **Courses in scope?** Open: [D2](../insights/decisions/D2.md). Revisit when survey Q6 and Q7 and the interviews are read.
+- **Which domain first, and are the four confirmed?** Open: [D3](../insights/decisions/D3.md). The owner wants the answer from the research (survey Q4, first interviews).
+- **Pricing and monetisation, including the subscription idea?** Open: [D4](../insights/decisions/D4.md). Revisit in the pricing work, after survey Q26 to Q28.
+- **Which of the three outcomes counts most, and what is a first target?** Not asked as a decision yet; it needs the interviews first.
+- **Your own observations from mentoring or ADPList?** Still welcome, as short notes I can cite as the owner's account.
 
 ## Source and limits
 Built from the owner's chat answers on 2026-11-12 and the files named at the top. The ADPList topics come from one source (ADPList, 2026) with US data only. The owner's statements about what mentees ask for and what is missing are observations, not data. No interview or survey has been run, so no line here has been tested. The measures in section 2 are my proposals.

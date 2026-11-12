@@ -40,6 +40,8 @@ Mục tiêu một dòng: giúp chuyên gia chia sẻ và kiếm tiền từ chuy
 Đề tài do chủ dự án tự đề xuất; supervisor chưa xác nhận (xem `work/thesis-expose.md`, "to be confirmed").
 
 ## Open questions for the next conversation
-- Domain nào cho lần tiếp cận đầu tiên?
+- Domain nào cho lần tiếp cận đầu tiên? Chủ dự án muốn quyết từ kết quả nghiên cứu (survey Q4, phỏng vấn đầu). Theo dõi ở [D3](../insights/decisions/D3.md).
+- Courses có nằm trong phạm vi không, hay chỉ mentoring? Chưa quyết; chờ survey Q6, Q7 và phỏng vấn. Theo dõi ở [D2](../insights/decisions/D2.md).
+- Mô hình giá và monetisation (ý tưởng subscription). Chưa quyết; theo dõi ở [D4](../insights/decisions/D4.md).
 - Metric thành công nào và baseline lấy từ đâu?
 - ~~Phạm vi thị trường: giữ global với lớp Vietnam, hay thu hẹp?~~ Đã quyết định: global, Vietnam là lens (xem `insights/decisions/D1.md`). Còn cần supervisor xác nhận.

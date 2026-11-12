@@ -87,7 +87,7 @@ Draft: [Lean UX Canvas](lean-ux-canvas.md).
 - [x] Fill in the business problem, the business outcomes, the users and their benefits (boxes 1 to 4, drafted 2026-11-12, all lines assumed)
 - [ ] List the assumptions and turn the riskiest ones into testable hypotheses (a ranked list of six assumptions is drafted; hypotheses and boxes 5 to 8 are not)
 - **Output:** One filled canvas, a list of hypotheses to validate in 1.4, 1.5 and Delivery
-- **Notes:** Started 2026-11-12, behind the 26 Oct – 1 Nov plan. Open: which outcome counts most, whether courses are in scope, and the owner's own observations.
+- **Notes:** Started 2026-11-12, behind the 26 Oct – 1 Nov plan. Open decisions to revisit after the survey and interviews: courses in scope ([D2](../insights/decisions/D2.md)), domain first ([D3](../insights/decisions/D3.md)), pricing model ([D4](../insights/decisions/D4.md)). Also open: which outcome counts most, and the owner's own observations.
 
 ### 1.3 Competitor analysis
 - [ ] Pick 6 to 8 competitors: ADPList, Preply, iTalki, Codementor, MentorCruise, Superpeer, Clarity.fm, plus Vietnam-local players
