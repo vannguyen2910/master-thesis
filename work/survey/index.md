@@ -1,0 +1,51 @@
+---
+type: "survey-results"
+title: "Mentee survey"
+stage: "Discover"
+status: "draft"
+summary: "Step 1.5: an anonymous worldwide survey of mentees that backs up the mentor and mentee interviews. Plan, questionnaire and, later, results are in this folder."
+takeaways:
+  - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 5 minutes. English questionnaire drafted; a Vietnamese version is not requested for now."
+  - "Mentors are covered by their own interviews (1.4), not by this survey."
+  - "Not launched: the ethics confirmation is outstanding and the questionnaire is not yet piloted."
+supports: []
+# source: "../../work/survey/index.md"
+---
+*Discover, step 1.5. Work card for the whole survey, created 2026-11-12. Keep every survey file in this folder. Owner decides.*
+
+*Feeds research questions: T2.1, T3.1, T7.1, T7.2, RQ1, RQ2 and RQ6; T4.1 and T5.1 as cuts only. See [Research questions](../research-questions.md).*
+
+## When to use
+You need numbers about attitudes or behaviour from many people. Here it backs up the interviews, so it shows what is common in the group that answers and does not claim to represent all mentees.
+
+## How
+1. Write the question each survey item answers: done in the [plan](plan.md).
+2. Build and pilot the [questionnaire](questionnaire.md) with 3 to 5 people.
+3. Launch by anonymous link, record sample size and who responded.
+4. Summarise each item with the number, not just the average, and state the limits.
+
+## Status
+| Step | State | Where |
+|---|---|---|
+| Plan | Draft | [Survey plan](plan.md) |
+| Questionnaire (English) | Draft, untested | [Questionnaire](questionnaire.md) |
+| Ethics confirmation (no review needed) | Open: owner says not needed, no written source yet | Plan, open items |
+| Qualtrics setup (personal free account) | Not built. Anonymised responses, data location unknown | Plan, open items |
+| Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | Plan, timeline |
+| Launch and close | Not started, proposed 19 Nov to early Dec | Plan, timeline |
+| Cleaning and analysis | Not started | Output below |
+
+## Output
+Fill this when responses are in. One row per question, with the number of responses and the percentage, kept with the final n.
+
+| Question | Answer (n, %) | What it suggests | Limit |
+|---|---|---|---|
+|  |  |  |  |
+
+Total responses (n): `unknown`. Countries and regions answering: `unknown`.
+
+## Source and limits
+Plan and questionnaire are my drafts from the owner's answers, with no external source for the questions. Results are not available yet, and nothing here is a finding.
+
+## Ask the AI tool
+> Summarize this anonymised survey export per question with counts and percentages. List the limits (sample, bias). Do not draw conclusions the data cannot support.

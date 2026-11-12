@@ -106,7 +106,7 @@ supports: []
 ### 1.5 Survey (quantitative)
 - [ ] Define the research questions and the target group (mentors and mentees, global plus Vietnam)
 - [ ] Draft the questionnaire and pilot it with 3 to 5 people
-- [ ] Choose the sample-size target (SRH thesis information, p. 23: in most cases 100+ respondents, typical and not a stated minimum; owner's aim is 100+ as a soft target, see [survey plan](survey-plan.md)) and the distribution channels
+- [ ] Choose the sample-size target (SRH thesis information, p. 23: in most cases 100+ respondents, typical and not a stated minimum; owner's aim is 100+ as a soft target, see [survey plan](survey/plan.md)) and the distribution channels
 - [ ] Collect, clean and analyse (descriptive statistics, group comparison, Vietnam versus global)
 - **Output:** Questionnaire, dataset, charts, summary of findings
 - **Notes:**

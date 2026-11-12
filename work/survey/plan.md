@@ -1,6 +1,7 @@
 ---
 type: "generic"
 title: "Survey plan"
+order: 1
 stage: "Discover"
 status: "draft"
 summary: "Plan for the mentee survey (step 1.5): what it must answer, who answers, the questionnaire items mapped to research questions, tool, ethics, timing and what the results can and cannot claim."
@@ -12,7 +13,7 @@ supports: []
 ---
 *Discover, step 1.5. AI draft on 2026-11-12 from the owner's answers in chat and from `work/research-questions.md`, `work/thesis-expose.md`, `context/ethics-and-consent.md` and `work/research-timeline.md`. The questionnaire items are my design, not findings. The owner decides.*
 
-*Feeds research questions: T2.1, T3.1, T7.1, T7.2, RQ1, RQ2 and RQ6, with T4.1 and T5.1 only as comparison cuts. See [Research questions](research-questions.md).*
+*Feeds research questions: T2.1, T3.1, T7.1, T7.2, RQ1, RQ2 and RQ6, with T4.1 and T5.1 only as comparison cuts. See [Research questions](../research-questions.md).*
 
 ## Purpose
 Put numbers beside what the mentee interviews (1.4) will say, so the thesis can show which findings are common and which are rare in a wider group. It is exploratory and descriptive. Its sample will not be random, so it cannot claim to represent mentees in general (see Limits).
@@ -31,7 +32,7 @@ Put numbers beside what the mentee interviews (1.4) will say, so the thesis can 
 | Languages | English and Vietnamese |
 | Ethics | Owner says no review is needed for an anonymous survey. The source is not recorded: see Open items |
 
-## Questionnaire (draft, 18 items; the paste-ready English text is in [survey-questionnaire](survey-questionnaire.md), where items 17 and 18 are a link on the thank-you page)
+## Questionnaire (draft, 18 items; the paste-ready English text is in [questionnaire](questionnaire.md), where items 17 and 18 are a link on the thank-you page)
 Order is easy to hard, with price last. "Serves" names the research question each item answers (Hard rule 11). Answer scales are my proposal.
 
 | # | Item | Type | Serves |
@@ -68,7 +69,7 @@ Counts and percentages per item, always with n. If the final n is well below 100
 | 16 to 18 Nov | Pilot with 3 to 5 people (include 2 Vietnamese speakers); fix wording and timing |
 | 19 Nov | Launch in the three channels |
 | 3 Dec | Close. This runs 4 days past the planned 29 Nov; extend or cut as you prefer |
-| 4 to 10 Dec | Clean, analyse, fill `work/survey-results.md`, log in `work/research-log.md` |
+| 4 to 10 Dec | Clean, analyse, fill `work/survey/index.md`, log in `work/research-log.md` |
 
 ## Open items
 1. **Sample size:** the SRH thesis information (p. 23 of `work/thesis-brief/general-information-master-thesis.pdf`) says "in most cases" surveys of 100+ respondents "and/or" 5+ expert interviews. That is typical, not a rule, and I have seen no binding minimum. The 100+ aim is soft. Decide in advance what you will write if you reach fewer, for example 40, and ask the supervisor if that is acceptable next to the interviews. The earlier note in `context/ethics-and-consent.md` and the timeline entry of 2026-10-08 over-read this line as a requirement.
@@ -84,4 +85,4 @@ Counts and percentages per item, always with n. If the final n is well below 100
 - Built from the owner's answers and the files named above; no external source was opened for this plan. The questionnaire has not been tested.
 - The sample is purposive and self-selected through your network, ADPList, Zalo and Facebook groups and SRH, so it will lean towards people already interested in mentoring, young and online, and probably towards the countries your network reaches. Even at 100+, results cannot be generalised to all mentees, and a worldwide pool still will not represent every country.
 - Stated willingness to pay is not behaviour. Treat item 12 to 14 as an upper bound on interest.
-- A 2017 study of 309 Vietnamese internet users found a free mentality was the strongest drag on attitude to paying for online content (Nguyen & Tran, 2017; see [Economic](pestel/economic.md)). I used it only to decide to ask item 14, not to predict an answer.
+- A 2017 study of 309 Vietnamese internet users found a free mentality was the strongest drag on attitude to paying for online content (Nguyen & Tran, 2017; see [Economic](../pestel/economic.md)). I used it only to decide to ask item 14, not to predict an answer.

@@ -1,6 +1,7 @@
 ---
 type: "generic"
-title: "Survey questionnaire (English)"
+title: "Questionnaire (English)"
+order: 2
 stage: "Discover"
 status: "draft"
 summary: "The English mentee survey, ready to paste into Qualtrics: consent page, 17 questions with answer options and display rules, and the thank-you page."
@@ -10,9 +11,9 @@ takeaways:
   - "Not piloted yet; wording and timing are untested."
 supports: []
 ---
-*Discover, step 1.5. AI draft on 2026-11-12 from [survey plan](survey-plan.md). Copy the text between the lines into Qualtrics. Square brackets are things you fill in or settings, not text for respondents. Each question names the research question it serves, for your reference only: remove those tags before building. Not piloted. Owner decides.*
+*Discover, step 1.5. AI draft on 2026-11-12 from [survey plan](plan.md). Copy the text between the lines into Qualtrics. Square brackets are things you fill in or settings, not text for respondents. Each question names the research question it serves, for your reference only: remove those tags before building. Not piloted. Owner decides.*
 
-*Feeds research questions: T2.1, T3.1, T7.1, T7.2, RQ1, RQ2 and RQ6; T4.1 and T5.1 as cuts only. See [Research questions](research-questions.md).*
+*Feeds research questions: T2.1, T3.1, T7.1, T7.2, RQ1, RQ2 and RQ6; T4.1 and T5.1 as cuts only. See [Research questions](../research-questions.md).*
 
 ## Purpose
 The mentee survey that backs up the interviews. It is open to anyone worldwide and is anonymous.
