@@ -27,7 +27,7 @@ Put numbers beside what the mentee interviews (1.4) will say, so the thesis can 
 | Topics | What they look for in a mentor; trust without credentials; willingness to pay; current habits and pain points |
 | Group cuts | Country (asked of everyone, any country; Vietnam is not singled out), domain wanted, career stage and age band, past mentoring experience |
 | Reach | Own network and ADPList, Vietnamese communities (Zalo, Facebook groups), SRH students and alumni. The survey is presented as open to anyone anywhere, without saying Vietnam matters |
-| Length | About 7 minutes by my guess, 28 questions, after version 2 added learning behaviour and a journey page. This is longer than the 5 minutes you chose earlier. No incentive. Check the time in the pilot, and cut if the median is over 8 minutes |
+| Length | About 7 minutes by my guess, 28 questions, after version 2 added learning behaviour and a journey page. This is longer than the 5 minutes you chose earlier. No incentive. Owner decided on 2026-11-12 to keep all 28 questions and check the time in the pilot; cut if the median is over 8 minutes |
 | Sample | Aim for 100+ mentee responses from anywhere in the world. A soft target, not a stop rule (owner, 2026-11-12). Report the final n and its limits. SRH names 100+ as typical ("in most cases", "and/or" interviews), not as a requirement: see Open items |
 | Tool | Qualtrics, owner's personal free account (not an SRH licence; none was found, 2026-11-12). Limits per Qualtrics help: 3 active surveys, 30 questions per survey, 500 responses (help centre says per user, other Qualtrics pages say per survey), no email distribution, so share by anonymous link |
 | Languages | English questionnaire first; a Vietnamese version is not requested for now |
