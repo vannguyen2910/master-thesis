@@ -97,7 +97,7 @@ supports: []
 
 ### 1.4 Expert interviews (qualitative)
 - [ ] Write the interview guide, with questions linked to the hypotheses from 1.2
-- [ ] Recruit 6 to 10 participants (SRH briefing: 5+ interviews) (mentors from different domains, some mentees, ideally some from Vietnam). **Start recruiting by 26 Oct.**
+- [ ] Recruit 6 to 10 participants (SRH thesis information, p. 23: in most cases 5+ interviews, typical and not a stated minimum) (mentors from different domains, some mentees, ideally some from Vietnam). **Start recruiting by 26 Oct.**
 - [ ] Get consent, run, record and transcribe the interviews
 - [ ] Code the transcripts and cluster the themes (affinity map)
 - **Output:** Guide, transcripts, coded themes, key quotes
@@ -106,7 +106,7 @@ supports: []
 ### 1.5 Survey (quantitative)
 - [ ] Define the research questions and the target group (mentors and mentees, global plus Vietnam)
 - [ ] Draft the questionnaire and pilot it with 3 to 5 people
-- [ ] Choose the sample-size target (SRH briefing: 100+ respondents; suggest aiming for 100 to 150) and the distribution channels
+- [ ] Choose the sample-size target (SRH thesis information, p. 23: in most cases 100+ respondents, typical and not a stated minimum; owner's aim is 100+ as a soft target, see [survey plan](survey-plan.md)) and the distribution channels
 - [ ] Collect, clean and analyse (descriptive statistics, group comparison, Vietnam versus global)
 - **Output:** Questionnaire, dataset, charts, summary of findings
 - **Notes:**

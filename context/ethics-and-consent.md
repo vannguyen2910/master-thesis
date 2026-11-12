@@ -15,7 +15,7 @@ From the SRH "Preparing for your Master Thesis" briefing (in `work/thesis-brief/
 
 - Ethics must be built into the **planning phase**, not added at the end.
 - Seven principles: informed consent, prevention of harm, maximising benefits, justice (fairness), data protection and confidentiality, accountability and transparency, scientific integrity.
-- Typical empirical work: **surveys with 100+ respondents** and/or **5+ expert interviews**. (Your timeline was updated to match: survey target 100+.)
+- Typical empirical work, "in most cases" (general information on the master thesis, p. 23): **surveys with 100+ respondents** and/or **5+ expert interviews**. This is typical, not a stated minimum, and it is "and/or". The owner aims for 100+ as a soft target. `[verify]` with the supervisor what is acceptable if fewer respond.
 - The oral colloquium is **recorded by the university**. This is separate from your research recordings.
 
 **Open question for the supervisor:** Does SRH require a formal ethics review or approval form for the thesis, or is a described ethics approach in the Methods chapter enough? `[verify]`
