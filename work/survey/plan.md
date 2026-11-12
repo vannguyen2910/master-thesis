@@ -111,7 +111,7 @@ Only people who have had a mentor answer Q15 to Q21, so the map shows their reca
 | RQ6 Mentee profiles | Yes, better: Q2 to Q9, Q14, Q27 | Motivation (Q9, Q14), experience (Q10), expectations (Q14, Q22), budget (Q27) |
 | T1.1, RQ3, RQ7, RQ8 (mentor questions) | No | Mentors have their own interviews |
 
-Changes in version 2: a learning-behaviour page (Q5 to Q8, including mentoring versus a class) and the Q9 trigger; a journey page for people who have had a mentor (Q15 to Q21); QMEET meeting preference. To stay at Qualtrics' 30-question limit (consent counted) I dropped "who else influences the decision to pay" and, later, "how would you prefer to meet a mentor", and merged the consent text into the agree question. Q6 and Q7 (mentoring versus a class, and why) were added at the owner's request.
+Changes in version 2: a learning-behaviour page (Q5 to Q8, including mentoring versus a class in Q6 and why in Q7) and the Q9 trigger; a journey page for people who have had a mentor (Q15 to Q21). To stay at Qualtrics' 30-question limit (consent counted) I dropped "who else influences the decision to pay" and "how would you prefer to meet a mentor", and merged the consent text into the agree question.
 
 ## Using the survey for the competitor analysis (1.3)
 - **Q12 ticks** show which of the platforms you already know are used or at least known by this sample.
