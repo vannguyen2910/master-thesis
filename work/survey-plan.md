@@ -27,7 +27,7 @@ Put numbers beside what the mentee interviews (1.4) will say, so the thesis can 
 | Reach | Own network and ADPList, Vietnamese communities (Zalo, Facebook groups), SRH students and alumni. The survey is presented as open to anyone anywhere, without saying Vietnam matters |
 | Length | About 5 minutes, no incentive |
 | Sample | Aim for 100+ mentee responses from anywhere in the world. A soft target, not a stop rule (owner, 2026-11-12). Report the final n and its limits. SRH names 100+ as typical ("in most cases", "and/or" interviews), not as a requirement: see Open items |
-| Tool | Qualtrics through SRH |
+| Tool | Qualtrics, owner's personal free account (not an SRH licence; none was found, 2026-11-12). Limits per Qualtrics help: 3 active surveys, 30 questions per survey, 500 responses (help centre says per user, other Qualtrics pages say per survey), no email distribution, so share by anonymous link |
 | Languages | English and Vietnamese |
 | Ethics | Owner says no review is needed for an anonymous survey. The source is not recorded: see Open items |
 
@@ -74,7 +74,7 @@ Counts and percentages per item, always with n. If the final n is well below 100
 1. **Sample size:** the SRH thesis information (p. 23 of `work/thesis-brief/general-information-master-thesis.pdf`) says "in most cases" surveys of 100+ respondents "and/or" 5+ expert interviews. That is typical, not a rule, and I have seen no binding minimum. The 100+ aim is soft. Decide in advance what you will write if you reach fewer, for example 40, and ask the supervisor if that is acceptable next to the interviews. The earlier note in `context/ethics-and-consent.md` and the timeline entry of 2026-10-08 over-read this line as a requirement.
 2. **Ethics:** the draft in `context/ethics-and-consent.md` still asks the supervisor whether a formal review is needed, and the timeline shows 0.5 as waiting. You said no review is needed. Please get that in writing from the supervisor or the course director and tell me who and when, so I can record it. Until then, launch is not cleared.
 3. **Consent text:** the draft is in `context/ethics-and-consent.md` section 5.2 and says about 8 minutes. Update to about 5 and provide a Vietnamese version.
-4. **Qualtrics settings:** turn on anonymised responses so IP addresses are not stored. Whether the SRH licence allows external respondents is `unknown`; check.
+4. **Qualtrics settings:** turn on anonymised responses so IP addresses are not stored. Whether a free account offers anonymised responses, a Vietnamese and English version of one survey, and display logic is `unknown`; check in the account before building. Where Qualtrics stores the data for a free account (GDPR) is `unknown`; check and say it in the consent text.
 5. **Reaching 100 without singling out Vietnam:** a worldwide pool takes more channels than three. Which ones beyond your network, ADPList, Zalo and Facebook groups and SRH, for example LinkedIn, is your decision; I did not research channels. A sample that is mostly from one country will limit what you can say about "global".
 6. **Price bands (item 13):** unknown until interviews or a pilot give a realistic range. Do not copy bands from another market.
 7. **Vietnamese translation:** I can draft it, and you must check it.
