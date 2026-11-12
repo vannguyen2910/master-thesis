@@ -1,0 +1,330 @@
+---
+type: "generic"
+title: "Pilot and launch"
+stage: "Discover"
+status: "draft"
+summary: "How to pilot the questionnaire with 3 to 5 people, the clean copy to send them, and the steps to build and publish it in Qualtrics."
+takeaways:
+  - "Pilot on the text first, one person at a time, thinking aloud; fix the wording, then build in Qualtrics."
+  - "Check time, understanding, answer options that do not fit, and the Q12 competitor list."
+  - "Do not publish until the pilot is done and the ethics confirmation is in writing."
+order: 3
+supports: []
+---
+*Discover, step 1.5. AI draft, 2026-11-12. Part 1 is my proposal with no external source. Part 3 follows the Qualtrics help page on importing surveys ([Import and export surveys](https://www.qualtrics.com/support/survey-platform/survey-module/survey-tools/import-and-export-surveys/)); its menu names are from memory and the import file ([qualtrics-import.txt](qualtrics-import.txt)) has not been tried. I cannot log in to your Qualtrics account, so you do those steps. The pilot copy in part 2 is generated from [questionnaire](questionnaire.md); if you change the questionnaire, ask me to regenerate it.*
+
+*Feeds research questions: none directly. It checks that the [questionnaire](questionnaire.md) will answer the ones in the [plan](plan.md).*
+
+## Part 1. Pilot
+### Purpose
+Find wording that people misread, options that do not fit them, and the real time it takes, before you send the survey to 100+ people. After launch you cannot change the questions without making the answers hard to compare.
+
+### Who
+3 to 5 people, different from each other:
+| Pilot person | Why |
+|---|---|
+| 1 had a paid or unpaid mentor | Tests Q10 to Q21 for people with experience, including the journey page |
+| 1 never had a mentor | Tests the branch that skips Q11 and Q15 to Q21, and whether Q12 to Q14 still make sense |
+| 1 who is not a native English speaker | Tests plain wording |
+| 1 living in Vietnam or another country than you | Tests the country list, currency and price answers |
+| 1 optional: someone outside your field | Tests whether jargon creeps in |
+
+Rules: volunteers only, nobody who depends on you (see `context/ethics-and-consent.md`), and tell them it is a test of the questions, not of them. Do not record names with their answers. Pilot answers are not counted in the results.
+
+### How (about 20 minutes each)
+1. Put the questionnaire text in a shared document or on paper, without the research-question tags. Qualtrics is not built yet, so this tests wording and order, not the tool. Test the tool in a second short round once it is built.
+2. Ask them to read each question aloud and say what they think it asks, then answer it. Do not explain. Note where they pause, reread or ask.
+3. Time the whole thing with a clock, from the consent page to the last question.
+4. Ask three closing questions: What was unclear? Was any question hard to answer honestly? Is anything missing that you expected?
+5. Write what happened in the log below straight away.
+
+### Check these four things
+1. **Time.** Target is about 7 minutes; time the path for people who have had a mentor separately, since it is longer. If the median is over 8, cut questions. First candidates: Q24, Q8, Q7, Q5.
+2. **Understanding.** Anyone who answers a question differently from what it means. Rewrite it, then ask the next pilot person.
+3. **Options that do not fit.** Anyone who picks "Other" or says "none of these". Add or reword the option.
+4. **Q12, the competitor list.** Do they recognise the names? Do they name a service you did not list? Does ticking from the list feel like guessing? This decides how much to trust Q9 for the competitor analysis.
+
+Specific points to watch:
+- Q1 and Q27: is the country list and currency entry easy to use?
+- Q11: do people who had a mentor find their route in the list?
+- Q15 to Q21: can people remember their last mentoring well enough? Does the stage matrix (Q18) make sense, and is "Did not reach this stage" clear?
+- Q22 and Q23: do the two matrices feel repetitive, and does "no teaching qualification" read clearly?
+- Q25: does "artificial intelligence (AI)" need an example?
+- Q26 to Q28: do people feel pushed to say they would pay?
+
+### Decide after the pilot
+| Result | Action |
+|---|---|
+| A question was misread by 2 or more people | Rewrite it and ask one more person |
+| One person had trouble with a question | Note it; change only if the fix is cheap |
+| Median time over 8 minutes (or over 10 for people who have had a mentor) | Cut questions before launch |
+| A good new option appears more than once | Add it to the list |
+| Everything is clear and under 8 minutes | Build in Qualtrics and test the link yourself |
+
+### Log
+| Date | Pilot person (type only) | Time | Questions that caused trouble | What they said | Change made |
+|---|---|---|---|---|---|
+|  |  |  |  |  |  |
+
+## Part 2. Pilot copy to send
+### Instructions for the pilot person (send with the copy)
+> Thank you for helping me test a short survey. I am testing the questions, not you. Please read each question aloud, say what you think it is asking, then answer it. If something is unclear or none of the answers fits, say so. I will time it. I will not record your name, and your answers will not be used in the results. If you have never had a mentor, skip the page called "Your most recent mentoring".
+
+### The survey
+#### Consent
+> **Finding a mentor: a short survey**
+>
+> This anonymous survey is part of a master thesis at SRH Fernhochschule about mentoring services. It takes about 7 minutes. You do not need to have had a mentor: we want to hear from anyone who has had one, would like one, or has looked for one. Taking part is voluntary and you can stop at any time. No name or email is collected in this survey. Your answers are used only for this thesis and are reported in groups, never one by one. Contact: [your email here].
+>
+> ☐ I am 18 or older, I have read this information and I agree to take part.
+
+#### About you
+**Q1. Which country do you live in?** *(A list of all countries, in alphabetical order.)*
+
+**Q2. Which best describes you now?**
+- Student
+- Early in my career (under 3 years of work)
+- Experienced (3 or more years of work)
+- Changing career
+- Other: ______
+
+**Q3. What is your age?**
+- 18 to 24
+- 25 to 34
+- 35 to 44
+- 45 or older
+- Prefer not to say
+
+**Q4. Which topic would you most want a mentor for?**
+- Coding or technology
+- A language
+- Design
+- Leadership or soft skills
+- Something else: ______
+
+#### How you learn
+**Q5. How do you usually learn a new skill? Select all that apply.**
+- Online courses or videos
+- Books or articles
+- Practising on my own projects
+- Learning with friends or a study group
+- Asking someone more experienced
+- A formal class or degree
+- AI tools
+- Other: ______
+
+**Q6. When you want to learn something new, which would you prefer?**
+- One-to-one mentoring from an experienced person
+- A class or course for a group, with general knowledge for everyone
+- A mix of both
+- It depends on what I want to learn
+- Neither, I prefer to learn on my own
+
+**Q7. Why would you prefer that? (optional)** *(Optional.)*
+______
+
+**Q8. How much time could you give each week to learning with a mentor, including preparation?**
+- Less than 1 hour
+- 1 to 2 hours
+- 3 to 5 hours
+- More than 5 hours
+- I am not sure
+
+**Q9. What made you first look for a mentor, or what would make you?**
+- Starting a new job or role
+- Changing career
+- Feeling stuck and needing direction
+- Wanting to learn a specific skill
+- Preparing for a promotion, interview or exam
+- Someone suggested it
+- Something else: ______
+
+#### Your experience
+**Q10. Have you had a mentor before?**
+- No, never
+- Yes, an unpaid mentor
+- Yes, a paid mentor
+- Yes, both paid and unpaid
+
+**Q11. How did you find your most recent mentor?** *(Answer only if you have had a mentor.)*
+- Friends, family or colleagues
+- My employer, school or university
+- LinkedIn or another professional network
+- A mentoring platform or website
+- An online course
+- Social media or an online community group
+- A search engine
+- Other: ______
+
+**Q12. Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.**
+- ADPList
+- MentorCruise
+- Codementor
+- Preply
+- italki
+- Superpeer
+- Clarity.fm
+- LinkedIn
+- A university or employer mentoring programme
+- A Facebook, Zalo, Discord, Reddit or similar community group
+- Other website or app, please write the name ______
+- None of these
+
+**Q13. What makes it hard to find a mentor? Select all that apply.**
+- I do not know where to look
+- I am not sure about the quality of mentors
+- Price
+- Lack of time
+- It feels awkward to ask
+- Nothing, it is easy
+- Other: ______
+
+**Q14. What is the main thing you want from a mentor?**
+- Direction for my career
+- Learning a specific skill
+- Feedback on my work
+- Preparing for interviews or a job change
+- Confidence and motivation
+- Introductions and a network
+- Something else: ______
+
+#### Your most recent mentoring
+**Q15. How long did your most recent mentoring last, or has lasted so far?** *(Answer this page only if you have had a mentor.)*
+- One session
+- Less than 1 month
+- 1 to 3 months
+- 4 to 6 months
+- 7 to 12 months
+- More than a year
+
+**Q16. Is it still going?**
+- Yes, it is still going
+- No, it ended
+
+**Q17. Why did it end?** *(Answer only if it ended.)*
+- I reached my goal
+- It was not a good fit
+- Price
+- Lack of time
+- The mentor was not available
+- We lost touch
+- Other: ______
+
+**Q18. How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.**
+*Choose one answer in each row.*
+- Finding a mentor
+- Making first contact
+- The first session
+- Carrying on after the first few sessions
+
+**Q19. Which stage was the hardest?**
+- Finding a mentor
+- Making first contact
+- The first session
+- Carrying on after the first few sessions
+- None was hard
+
+**Q20. How much did it help you reach your goal?**
+- Not at all
+- A little
+- Somewhat
+- A lot
+- Completely
+
+**Q21. In a sentence or two, tell us about your best or worst experience with a mentor. (optional)** *(Optional.)*
+______
+
+#### Choosing a mentor
+**Q22. How important is each of these when you choose a mentor? Choose from 1 = Not important to 5 = Very important.**
+*Choose one answer in each row.*
+- They work in the same job or field
+- Their years of experience
+- Their teaching or coaching style
+- They have a similar background to mine
+- Reviews from other people
+- A free trial session
+- The price
+
+**Q23. Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them? Choose from 1 = Not at all to 5 = A lot.**
+*Choose one answer in each row.*
+- Their employer or company is shown
+- Reviews from other learners
+- Examples of their work or a portfolio
+- Their identity is verified
+- A trial session
+- The platform has checked them
+
+**Q24. How would you most like to find a mentor on a new service?**
+- Browse and search profiles myself
+- Answer a short questionnaire and get suggestions
+- Get suggestions from AI
+- Get a recommendation from someone I know
+- A mix of these
+
+**Q25. Would you want artificial intelligence (AI) to help you find a mentor?**
+- No
+- Yes, but only if I am told it is AI
+- Yes, whether or not I am told
+- I am not sure
+
+#### Paying
+**Q26. Would you pay for a mentor?**
+- No, I would not pay
+- Only if there were no free option
+- Yes
+
+**Q27. What is the most you would pay for one hour with a mentor?** *(Write an amount and the currency. Answer Q27 and Q28 only if you did not choose "No, I would not pay".)*
+- Amount: ______
+- Currency: ______
+
+**Q28. If a free mentoring option were available (for example ADPList), what would you do?**
+- I would pay the same
+- I would pay less
+- I would not pay
+
+**Q29. What is the one thing that would make you try a new mentoring service? (optional)** *(Optional.)*
+______
+
+#### Last page
+> Thank you for taking part. [The interview and results link is not part of the pilot.]
+
+## Part 3. Qualtrics setup
+### 1. Import the questions
+File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualtrics' Advanced Format, which is needed for the dropdown, the text boxes and the matrix.
+1. In Qualtrics create a new survey: Create a new project, Survey, From scratch, name it "Mentee survey".
+2. In the Survey tab open Tools, Import/Export, Import survey, choose the `.txt` file, Import. If it fails, the importer names the line to fix.
+3. The page says a UTF-16 file will not upload. This file is plain ASCII, so it should be fine.
+4. If the whole import fails, import a small part first (the first block and one question) and add the rest in pieces. That tells you which tag Qualtrics rejects.
+
+### 2. Fix by hand after import
+| What | Where | Why |
+|---|---|---|
+| Q1 country list | Q1 choices, "Add from predefined list", Countries | The import file has a placeholder; Qualtrics has its own country list |
+| Contact email in the consent text | First question | Placeholder `YOUR EMAIL HERE` |
+| "Other" text boxes | Q2, Q4, Q5, Q9, Q11, Q13, Q14, Q17 (the "Other" or "Something else" choice) and the "Other website or app" choice in Q12: select the choice, enable "Text entry" | Import adds only the label |
+| Required answers | Every question except Q7, Q21 and Q29 | Not set by the import |
+| Q27 amount | Q27, set the Amount field to accept numbers only | Not set by the import |
+| Matrix scales | Q18, Q22, Q23: check the labels show in order, and that "Did not reach this stage" shows on Q18 | Import of matrix scales is the least certain part |
+| Thank-you message | Survey Flow, End of Survey, custom message | Text in the questionnaire; add the link to the separate interview form once it exists |
+
+### 3. Logic
+1. **Consent:** Survey Flow, add an End of Survey element after the first block with the condition "Do you agree to take part?" is "I do not agree, or I am under 18."
+2. **Q11:** Display Logic, show only if Q10 is not "No, never".
+3. **Page "Your most recent mentoring" (Q15 to Q21):** block Display Logic, show only if Q10 is not "No, never".
+4. **Q17:** Display Logic, show only if Q16 is "No, it ended".
+5. **Q27 and Q28:** Display Logic, show only if Q26 is not "No, I would not pay".
+
+### 4. Anonymous responses
+1. Survey options, Security (the name may differ), turn on anonymised responses so IP address and location are not stored.
+2. Whether a free account offers this setting is `unknown`. If it does not, tell respondents in the consent text that Qualtrics may store IP addresses, and say where. Where Qualtrics stores the data for a free account is also `unknown`.
+3. Do not add any question or setting that collects a name or an email in this survey.
+
+### 5. Check and publish
+1. Preview the survey in English and on a phone. Take it yourself and time it.
+2. Check the logic: answer "No, never" at Q10, "Yes, it is still going" at Q16, "No, I would not pay" at Q26, and "I do not agree" at the consent.
+3. Do not publish until the pilot is done (see Part 1) and the ethics confirmation is in writing.
+4. When ready: Distributions, Anonymous link, copy the link. Free accounts have no email distribution (Qualtrics free-account help), so share the link in your channels.
+5. After launch: check responses after one day, and write the final n and the channels in the research log.
+
+## Source and limits
+The pilot guide is a proposal from the plan and questionnaire. With 3 to 5 people you will find obvious problems, not every problem, and friends may be more patient than strangers. The pilot does not test whether the survey reaches 100+ people. The Qualtrics steps use syntax from the page above; the page shows no example for single-line text or for every tag used, and the menu paths are unverified.

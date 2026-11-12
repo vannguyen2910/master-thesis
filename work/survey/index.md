@@ -28,10 +28,10 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Step | State | Where |
 |---|---|---|
 | Plan | Draft | [Survey plan](plan.md) |
-| Questionnaire (English), version 2 | Draft, untested | [Questionnaire](questionnaire.md), [Pilot copy](pilot-copy.md), [Qualtrics import file](qualtrics-import.txt), [Qualtrics setup](qualtrics-setup.md) |
+| Questionnaire (English), version 2 | Draft, untested | [Questionnaire](questionnaire.md), [Qualtrics import file](qualtrics-import.txt) |
 | Ethics confirmation (no review needed) | Open: owner says not needed, no written source yet | Plan, open items |
-| Qualtrics setup (personal free account) | Not built. Anonymised responses, data location unknown | Plan, open items |
-| Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | [Pilot](pilot.md) |
+| Qualtrics setup (personal free account) | Not built. Anonymised responses, data location unknown | [Pilot and launch](launch.md), part 3 |
+| Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | [Pilot and launch](launch.md) |
 | Launch and close | Not started, proposed 19 Nov to early Dec | Plan, timeline |
 | Cleaning and analysis | Not started | Output below |
 
