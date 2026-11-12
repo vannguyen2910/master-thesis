@@ -30,7 +30,7 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Plan | Draft | [Survey plan](plan.md) |
 | Questionnaire (English), version 2 | Draft, untested | [Questionnaire](questionnaire.md), [Qualtrics import file](qualtrics-import.txt) |
 | Ethics confirmation (no review needed) | Open: owner says not needed, no written source yet | Plan, open items |
-| Qualtrics setup (personal free account) | Partly built on 2026-11-12 as the draft project "Thesis 1.5 Mentee survey v2, 2026-11": import done (7 blocks, 29 questions), consent exit and the journey-block branch done. Still by hand: Q11, Q13, Q14, Q27 and Q28 display logic, country list, contact email, text boxes on "Other" choices, required answers, number-only amount, anonymised responses, end message. Not published. An older "Mentee survey" project from an earlier import is still in the account | [Pilot and launch](launch.md), part 3 |
+| Qualtrics setup (personal free account) | Mostly built on 2026-11-12 in the draft project "Thesis 1.5 Mentee survey v2, 2026-11": import, consent exit, journey-block branch, display logic on Q11, Q13, Q14, Q27 and Q28, country list in Q1, display name, and Anonymize responses are done. Still by hand: contact email in the consent text, text boxes on the "Other" choices, required answers, number-only amount in Q27, end-of-survey message, then a preview of all three paths. Not published. An older "Mentee survey" project from an earlier import is still in the account | [Pilot and launch](launch.md), part 3 |
 | Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | [Pilot and launch](launch.md) |
 | Launch and close | Not started, proposed 19 Nov to early Dec | Plan, timeline |
 | Cleaning and analysis | Not started | Output below |

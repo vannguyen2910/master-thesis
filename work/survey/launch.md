@@ -317,7 +317,7 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 | Thank-you message | Survey Flow, End of Survey, custom message | Text in the questionnaire; add the link to the separate interview form once it exists |
 
 ### 3. Logic
-*Status on 2026-11-12 in the draft Qualtrics project "Thesis 1.5 Mentee survey v2, 2026-11": step 1 (consent exit) and step 3 (the journey block, done as a Survey Flow branch on Q10) are built. Steps 2, 4, 5 and 6 are not.*
+*Status on 2026-11-12 in the draft Qualtrics project "Thesis 1.5 Mentee survey v2, 2026-11": built are the consent exit (step 1), Q11, Q13, Q14, Q27 and Q28 display logic (steps 2, 4, 5, 6), the journey block as a Survey Flow branch on Q10 (step 3), the Q1 country list, and Anonymize responses (part 4, step 1; a free account does offer it). Not built: contact email, "Other" text boxes, required answers, number-only Q27 amount, end message. Display logic for Q11 is "Q10 is not 'looked but not found' and not 'never looked'"; for Q13 it is "Q10 is not 'never looked'"; for Q14 "Q10 is 'never looked'".*
 1. **Consent:** Survey Flow, add an End of Survey element after the first block with the condition "Do you agree to take part?" is "I do not agree, or I am under 18."
 2. **Q11:** Display Logic, show only if Q10 is "Yes, an unpaid mentor", "Yes, a paid mentor" or "Yes, both paid and unpaid".
 3. **Page "Your most recent mentoring" (Q16 to Q21):** block Display Logic, same condition as Q11.
@@ -328,7 +328,7 @@ There is no logic on Q17 any more: "still going" and "why it ended" are one ques
 
 ### 4. Anonymous responses
 1. Survey options, Security (the name may differ), turn on anonymised responses so IP address and location are not stored.
-2. Whether a free account offers this setting is `unknown`. If it does not, tell respondents in the consent text that Qualtrics may store IP addresses, and say where. Where Qualtrics stores the data for a free account is also `unknown`.
+2. A free account does offer "Anonymize responses" (Survey options, Security), and it is on in the draft project. Where Qualtrics stores the data for a free account is still `unknown`. If you need to, tell respondents in the consent text that Qualtrics may store IP addresses, and say where. Where Qualtrics stores the data for a free account is also `unknown`.
 3. Do not add any question or setting that collects a name or an email in this survey.
 
 ### 5. Check and publish
