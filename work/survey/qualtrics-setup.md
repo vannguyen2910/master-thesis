@@ -20,17 +20,19 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 | What | Where | Why |
 |---|---|---|
 | Q1 country list | Q1 choices, "Add from predefined list", Countries | The import file has a placeholder; Qualtrics has its own country list |
-| Contact email in the consent text | Consent question | Placeholder `YOUR EMAIL HERE` |
-| Interview link on the thank-you page | Thanks question | Placeholder `ADD LINK`; make the separate form first |
-| "Other" text boxes | Q6, Q7, Q8: select the choice, enable "Text entry" | Import adds only the label |
-| Required answers | Every question except Q18 | Not set by the import |
-| Q15 amount | Q15, set the Amount field to accept numbers only | Not set by the import |
-| Q10 and Q11 scales | Check that the five labels show in order | Import of matrix scales is the least certain part |
+| Contact email in the consent text | First question | Placeholder `YOUR EMAIL HERE` |
+| "Other" text boxes | Q9, Q10, Q11, Q15: select the choice, enable "Text entry" | Import adds only the label |
+| Required answers | Every question except Q19 and Q28 | Not set by the import |
+| Q26 amount | Q26, set the Amount field to accept numbers only | Not set by the import |
+| Matrix scales | Q16, Q20, Q21: check the labels show in order, and that "Did not reach this stage" shows on Q16 | Import of matrix scales is the least certain part |
+| Thank-you message | Survey Flow, End of Survey, custom message | Text in the questionnaire; add the link to the separate interview form once it exists |
 
 ## 3. Logic
-1. **Consent:** Survey Flow, add an End of Survey element after the Consent block with the condition "Do you agree to take part?" is "I do not agree, or I am under 18."
-2. **Q6:** Display Logic, show only if Q5 is not "No, never".
-3. **Q15 and Q16:** Display Logic, show only if Q14 is not "No, I would not pay".
+1. **Consent:** Survey Flow, add an End of Survey element after the first block with the condition "Do you agree to take part?" is "I do not agree, or I am under 18."
+2. **Q9:** Display Logic, show only if Q8 is not "No, never".
+3. **Page "Your most recent mentoring" (Q13 to Q19):** block Display Logic, show only if Q8 is not "No, never".
+4. **Q15:** Display Logic, show only if Q14 is "No, it ended".
+5. **Q26 and Q27:** Display Logic, show only if Q25 is not "No, I would not pay".
 
 ## 4. Anonymous responses
 1. Survey options, Security (the name may differ), turn on anonymised responses so IP address and location are not stored.
@@ -39,10 +41,10 @@ File: [qualtrics-import.txt](qualtrics-import.txt) in this folder. It uses Qualt
 
 ## 5. Check and publish
 1. Preview the survey in English and on a phone. Take it yourself and time it.
-2. Check the logic: answer "No, never" at Q5, "No, I would not pay" at Q14, and "I do not agree" at the consent.
+2. Check the logic: answer "No, never" at Q8, "Yes, it is still going" at Q14, "No, I would not pay" at Q25, and "I do not agree" at the consent.
 3. Do not publish until the pilot is done (see [Pilot](pilot.md)) and the ethics confirmation is in writing.
 4. When ready: Distributions, Anonymous link, copy the link. Free accounts have no email distribution (Qualtrics free-account help), so share the link in your channels.
 5. After launch: check responses after one day, and write the final n and the channels in the research log.
 
 ## Source and limits
-Import tags and file rules are from the Qualtrics page above. The page does not show an example for single-line text or for every tag I used, so some tags may need adjusting. The menu paths in sections 2 to 5 are not verified against the current Qualtrics screens.
+The file has 28 questions in 6 blocks and one consent question (29 in all, under the free-account limit of 30). Import tags and file rules are from the Qualtrics page above. The page does not show an example for single-line text or for every tag I used, so some tags may need adjusting. The menu paths in sections 2 to 5 are not verified against the current Qualtrics screens.

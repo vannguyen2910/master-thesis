@@ -2,13 +2,9 @@
 
 [[Block:1 Consent]]
 
-[[Question:Text]]
-[[ID:Consent]]
-Mentoring survey. This anonymous survey is part of a master thesis at SRH Fernhochschule about mentoring services. It takes about 5 to 6 minutes. You do not need to have had a mentor: we want to hear from anyone who has had one, would like one, or has looked for one. Taking part is voluntary and you can stop at any time. No name or email is collected in this survey. Your answers are used only for this thesis and are reported in groups, never one by one. Contact: YOUR EMAIL HERE.
-
 [[Question:MC:SingleAnswer:Vertical]]
 [[ID:Agree]]
-Do you agree to take part?
+Finding a mentor: a short survey. This anonymous survey is part of a master thesis at SRH Fernhochschule about mentoring services. It takes about 7 minutes. You do not need to have had a mentor: we want to hear from anyone who has had one, would like one, or has looked for one. Taking part is voluntary and you can stop at any time. No name or email is collected in this survey. Your answers are used only for this thesis and are reported in groups, never one by one. Contact: YOUR EMAIL HERE. Do you agree to take part?
 [[Choices]]
 I am 18 or older, I have read this information and I agree to take part.
 I do not agree, or I am under 18.
@@ -51,10 +47,47 @@ Design
 Leadership or soft skills
 Something else
 
-[[Block:3 Your experience]]
+[[Block:3 How you learn]]
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:Q5]]
+How do you usually learn a new skill? Select all that apply.
+[[Choices]]
+Online courses or videos
+Books or articles
+Practising on my own projects
+Learning with friends or a study group
+Asking someone more experienced
+A formal class or degree
+AI tools
+Other
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q5]]
+[[ID:Q6]]
+How much time could you give each week to learning with a mentor, including preparation?
+[[Choices]]
+Less than 1 hour
+1 to 2 hours
+3 to 5 hours
+More than 5 hours
+I am not sure
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q7]]
+What made you first look for a mentor, or what would make you?
+[[Choices]]
+Starting a new job or role
+Changing career
+Feeling stuck and needing direction
+Wanting to learn a specific skill
+Preparing for a promotion, interview or exam
+Someone suggested it
+Something else
+
+[[Block:4 Your experience]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q8]]
 Have you had a mentor before?
 [[Choices]]
 No, never
@@ -63,7 +96,7 @@ Yes, a paid mentor
 Yes, both paid and unpaid
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q6]]
+[[ID:Q9]]
 How did you find your most recent mentor?
 [[Choices]]
 Friends, family or colleagues
@@ -76,7 +109,7 @@ A search engine
 Other
 
 [[Question:MC:MultipleAnswer:Vertical]]
-[[ID:Q7]]
+[[ID:Q10]]
 Which of these have you used, or looked at, to find a mentor, tutor or coach? Select all that apply.
 [[Choices]]
 ADPList
@@ -93,7 +126,7 @@ Other website or app, please write the name
 None of these
 
 [[Question:MC:MultipleAnswer:Vertical]]
-[[ID:Q8]]
+[[ID:Q11]]
 What makes it hard to find a mentor? Select all that apply.
 [[Choices]]
 I do not know where to look
@@ -105,7 +138,7 @@ Nothing, it is easy
 Other
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q9]]
+[[ID:Q12]]
 What is the main thing you want from a mentor?
 [[Choices]]
 Direction for my career
@@ -116,11 +149,83 @@ Confidence and motivation
 Introductions and a network
 Something else
 
-[[Block:4 Choosing a mentor]]
+[[Block:5 Your most recent mentoring]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q13]]
+How long did your most recent mentoring last, or has lasted so far?
+[[Choices]]
+One session
+Less than 1 month
+1 to 3 months
+4 to 6 months
+7 to 12 months
+More than a year
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q14]]
+Is it still going?
+[[Choices]]
+Yes, it is still going
+No, it ended
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q15]]
+Why did it end?
+[[Choices]]
+I reached my goal
+It was not a good fit
+Price
+Lack of time
+The mentor was not available
+We lost touch
+Other
 
 [[Question:Matrix:SingleAnswer]]
-[[ID:Q10]]
-How important is each of these when you choose a mentor?
+[[ID:Q16]]
+How did you feel at each stage? Choose from 1 = Very negative to 5 = Very positive.
+[[Choices]]
+Finding a mentor
+Making first contact
+The first session
+Carrying on after the first few sessions
+[[Answers]]
+1 Very negative
+2
+3
+4
+5 Very positive
+Did not reach this stage
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q17]]
+Which stage was the hardest?
+[[Choices]]
+Finding a mentor
+Making first contact
+The first session
+Carrying on after the first few sessions
+None was hard
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:Q18]]
+How much did it help you reach your goal?
+[[Choices]]
+Not at all
+A little
+Somewhat
+A lot
+Completely
+
+[[Question:TE:Essay]]
+[[ID:Q19]]
+In a sentence or two, tell us about your best or worst experience with a mentor. (optional)
+
+[[Block:6 Choosing a mentor]]
+
+[[Question:Matrix:SingleAnswer]]
+[[ID:Q20]]
+How important is each of these when you choose a mentor? Choose from 1 = Not important to 5 = Very important.
 [[Choices]]
 They work in the same job or field
 Their years of experience
@@ -137,8 +242,8 @@ The price
 5 Very important
 
 [[Question:Matrix:SingleAnswer]]
-[[ID:Q11]]
-Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them?
+[[ID:Q21]]
+Imagine a mentor has real experience but no teaching qualification. How much would each of these make you trust them? Choose from 1 = Not at all to 5 = A lot.
 [[Choices]]
 Their employer or company is shown
 Reviews from other learners
@@ -154,7 +259,7 @@ The platform has checked them
 5 A lot
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q12]]
+[[ID:Q22]]
 How would you most like to find a mentor on a new service?
 [[Choices]]
 Browse and search profiles myself
@@ -164,7 +269,7 @@ Get a recommendation from someone I know
 A mix of these
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q13]]
+[[ID:Q23]]
 Would you want artificial intelligence (AI) to help you find a mentor?
 [[Choices]]
 No
@@ -172,10 +277,20 @@ Yes, but only if I am told it is AI
 Yes, whether or not I am told
 I am not sure
 
-[[Block:5 Paying]]
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:Q24]]
+How would you prefer to meet with a mentor? Select all that apply.
+[[Choices]]
+One-to-one video call
+Messages or chat
+Group session
+In person
+A mix of these
+
+[[Block:7 Paying]]
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q14]]
+[[ID:Q25]]
 Would you pay for a mentor?
 [[Choices]]
 No, I would not pay
@@ -183,35 +298,20 @@ Only if there were no free option
 Yes
 
 [[Question:TE:Form]]
-[[ID:Q15]]
+[[ID:Q26]]
 What is the most you would pay for one hour with a mentor?
 [[Choices]]
 Amount
 Currency
 
 [[Question:MC:SingleAnswer:Vertical]]
-[[ID:Q16]]
+[[ID:Q27]]
 If a free mentoring option were available (for example ADPList), what would you do?
 [[Choices]]
 I would pay the same
 I would pay less
 I would not pay
 
-[[Question:MC:MultipleAnswer:Vertical]]
-[[ID:Q17]]
-Who else would influence your decision to pay? Select all that apply.
-[[Choices]]
-Family
-Friends or colleagues
-My employer
-Nobody, it is my own decision
-
 [[Question:TE:Essay]]
-[[ID:Q18]]
+[[ID:Q28]]
 What is the one thing that would make you try a new mentoring service? (optional)
-
-[[Block:6 Thank you]]
-
-[[Question:Text]]
-[[ID:Thanks]]
-Thank you for taking part. Would you like to take part in a 30-minute interview, or get a summary of the results? Please use this separate form: ADD LINK. It is not linked to your survey answers.
