@@ -5,7 +5,7 @@ stage: "Discover"
 status: "draft"
 summary: "Step 1.5: an anonymous worldwide survey of mentees that backs up the mentor and mentee interviews. Plan, questionnaire and, later, results are in this folder."
 takeaways:
-  - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 5 minutes. English questionnaire drafted; a Vietnamese version is not requested for now."
+  - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 5 to 6 minutes. Q6 and Q7 also feed the competitor list for 1.3. English questionnaire drafted; a Vietnamese version is not requested for now."
   - "Mentors are covered by their own interviews (1.4), not by this survey."
   - "Not launched: the ethics confirmation is outstanding and the questionnaire is not yet piloted."
 supports: []

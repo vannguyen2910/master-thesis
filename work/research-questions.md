@@ -35,11 +35,11 @@ Answered by all seven themes together. Its method is the whole process, Discover
 
 | ID | Level | Question | Planned method (timeline step) | Evidence so far | Status |
 |---|---|---|---|---|---|
-| T1.1 | Major | What do independent experts need to turn expertise into a mentoring offer, and which of those needs can service design meet rather than pedagogy training? | 1.4 mentor interviews, 1.5 survey, 2.4 5 Whys | None yet | open |
+| T1.1 | Major | What do independent experts need to turn expertise into a mentoring offer, and which of those needs can service design meet rather than pedagogy training? | 1.4 mentor interviews, 2.4 5 Whys | None yet | open |
 | T1.2 | Major | Which mix of monetary and non-monetary value (reputation, recognition, community, career security) keeps experts mentoring, and how should the service deliver it? | 1.4 interviews, 2.2 jobs to be done | None yet | open |
-| RQ1 | Supporting | What pain points and workarounds do professionals currently rely on to monetise their expertise and find mentees or mentors? | 1.4 interviews, 1.5 survey, 1.3 competitor analysis | None yet. Competitor analysis is planned: [competitor-analysis](competitor-analysis.md) | open |
-| RQ3 | Supporting | What stops capable experts from packaging their knowledge into paid, teachable formats, and which barriers can service design solve? | 1.4 mentor interviews, 1.5 survey, 2.4 5 Whys | None yet | open |
-| RQ7 | Supporting | What distinct mentor profiles exist across the studied domains? | 1.4 and 1.5 data, then 2.1 personas | None yet | open |
+| RQ1 | Supporting | What pain points and workarounds do professionals currently rely on to monetise their expertise and find mentees or mentors? | 1.4 interviews, 1.5 mentee survey, 1.3 competitor analysis | None yet. Competitor analysis is planned: [competitor-analysis](competitor-analysis.md) | open |
+| RQ3 | Supporting | What stops capable experts from packaging their knowledge into paid, teachable formats, and which barriers can service design solve? | 1.4 mentor interviews, 2.4 5 Whys | None yet | open |
+| RQ7 | Supporting | What distinct mentor profiles exist across the studied domains? | 1.4 mentor interviews, then 2.1 personas | None yet | open |
 | RQ8 | Supporting | Beyond income, what motivates professionals to package and share their expertise, and how do these motivations shape what they want from the service? | 1.4 interviews, then 2.2 jobs to be done | None yet | open |
 
 ## T2 Trust and credibility
@@ -103,7 +103,7 @@ What each piece of work feeds, so nothing is done that answers no question.
 | System map (1.1) | T1.1, T2.1, T3.4, T7.1, T7.2, Main | Value, money, information and trust flows between the stakeholders, drawn from the PESTEL sources; every mentor-mentee link stays `assumed` until interviews. See [system map](system-map.md) |
 | Competitor analysis (1.3) | T3.4, T2.1, RQ1, Main | Matching approaches, trust mechanisms, the gap statement |
 | Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each |
-| Survey (1.5) | T1.1, T2.1, T3.1, T7.1, T7.2, RQ1 to RQ3, RQ6 to RQ8 | Mentees only, open worldwide, aim for 100+ (soft target); country asked of everyone. Mentors are covered by interviews. See [survey plan](survey/plan.md) |
+| Survey (1.5) | T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2, RQ6 | Mentees only, open worldwide, aim for 100+ (soft target); country asked of everyone. Mentors are covered by interviews. Q6 and Q7 also feed the competitor list for 1.3. See [survey plan](survey/plan.md) |
 | Personas, JTBD, journey map, 5 Whys (2.1 to 2.4) | T1.1, T1.2, T3.2, RQ3, RQ6 to RQ8 | Synthesis of 1.4 and 1.5 |
 | Blueprint, flows, wireframes (3.1 to 3.4) | Main, T3.4, T4.1, T5.1 | Where AI sits and which matching approach is designed |
 | Prototype and user testing (4.1 to 4.3) | T6.1, T2.1, T3.4, T4.1, T5.1, RQ5 | Tests the concept, trust signals and AI roles |
