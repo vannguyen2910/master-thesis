@@ -9,10 +9,10 @@ supports: []
 # Thesis Research Timeline and Tracker
 
 **Topic:** Designing a Peer-to-Peer Mentoring Service: Matching Independent Experts with Learners Across Domains
-**Market scope:** Global, with a specific focus on Vietnam
+**Market scope:** Global across domains, with Vietnam as the lens (decision [D1](../insights/decisions/D1.md), 2026-11-03; supervisor confirmation still needed)
 **Process:** Discovery → Define → Develop → Delivery → Reflection → Paper writing
 **Submission deadline:** **28 March 2027**
-**Last updated:** 2026-10-08
+**Last updated:** 2026-11-12
 
 > **How to use this file**
 > - Change `Status` as you go: `⬜ Not started` → `🟨 In progress` → `✅ Done` (or `⏸ Blocked`).
@@ -68,32 +68,32 @@ supports: []
 | 1.2 | Lean UX Canvas | 26 Oct – 1 Nov | | | ⬜ |
 | 1.3 | Competitor analysis | 2 Nov – 8 Nov | | | ⬜ |
 | 1.4 | Qualitative research: expert interviews | 9 Nov – 29 Nov | | | ⬜ |
-| 1.5 | Quantitative research: survey | 9 Nov – 29 Nov (in parallel with 1.4) | | | ⬜ |
+| 1.5 | Quantitative research: survey | 9 Nov – 29 Nov (in parallel with 1.4) | 2026-11-12 | | 🟨 |
 
 ### 1.1 Desk research
 - [ ] Define search terms and the source types (peer-reviewed, industry reports, official statistics)
-- [ ] **PESTEL** across 6 factors, global level, then a Vietnam layer for each factor
-  - [ ] Technological (5 subtopics): `#tech-ai` AI and automation · `#tech-access` digital access · `#tech-platform` platform technology · `#tech-pace` pace of innovation · `#tech-data` data, privacy and security
-  - [ ] Political · [ ] Economic · [ ] Social · [ ] Environmental · [ ] Legal
-- [ ] Rate each finding by impact and likelihood, and keep the top 2 to 3 per factor
-- [ ] **Stakeholder map** (mentors, mentees, platform, payment providers, regulators, employers, schools)
-- [ ] **System map** (value, money, information and trust flows between stakeholders)
+- [x] **PESTEL** across 6 factors, global level, then a Vietnam layer for each factor: six factor pages and an overview drafted from opened sources, with figures and an APA reference list on each ([PESTEL](pestel/index.md)); the owner has not yet checked the ratings
+  - [x] Technological (5 subtopics): `#tech-ai` AI and automation · `#tech-access` digital access · `#tech-platform` platform technology · `#tech-pace` pace of innovation · `#tech-data` data, privacy and security
+  - [x] Political · [x] Economic · [x] Social · [x] Environmental · [x] Legal
+- [ ] Rate each finding by impact and likelihood, and keep the top 2 to 3 per factor (not done; each PESTEL row has a level, but there is no ranked shortlist)
+- [x] **Stakeholder map** (mentors, mentees, platform, payment providers, regulators, employers, schools): draft with a ring map, ratings inferred ([stakeholder map](stakeholder-map.md))
+- [x] **System map** (value, money, information and trust flows between stakeholders): draft with a flow diagram, every flow inferred ([system map](system-map.md))
 - [ ] Write the "so what" for each output
 - **Output:** PESTEL table, stakeholder map, system map, annotated source list
-- **Notes:**
+- **Notes:** Running late against the 25 Oct plan. The research-question tracker ([research-questions.md](research-questions.md)) now holds the questions each output feeds. Still to do to close 1.1: the "so what" for each output, the top findings per factor, and a ranked list of the unknowns across the PESTEL pages. The owner has not yet checked the stakeholder or system map ratings.
 
 ### 1.2 Lean UX Canvas
 - [ ] Fill in the business problem, the business outcomes, the users and their benefits
 - [ ] List the assumptions and turn the riskiest ones into testable hypotheses
 - **Output:** One filled canvas, a list of hypotheses to validate in 1.4, 1.5 and Delivery
-- **Notes:**
+- **Notes:** Not started; planned 26 Oct – 1 Nov, so it is behind. The interview guide in 1.4 needs its hypotheses.
 
 ### 1.3 Competitor analysis
 - [ ] Pick 6 to 8 competitors: ADPList, Preply, iTalki, Codementor, MentorCruise, Superpeer, Clarity.fm, plus Vietnam-local players
 - [ ] Compare on domain scope, matching approach, pricing, trust mechanisms, mentor onboarding and long-term engagement
 - [ ] Identify the gap (domain-agnostic matching, mentor enablement)
 - **Output:** Comparison matrix, positioning map, gap statement
-- **Notes:**
+- **Notes:** Not started; planned 2 – 8 Nov, so it is behind. The survey (Q9 and Q12) is meant to give the list of competitors to research, so the shortlist can wait for responses; until then it is the seven in the exposé.
 
 ### 1.4 Expert interviews (qualitative)
 - [ ] Write the interview guide, with questions linked to the hypotheses from 1.2
@@ -101,15 +101,21 @@ supports: []
 - [ ] Get consent, run, record and transcribe the interviews
 - [ ] Code the transcripts and cluster the themes (affinity map)
 - **Output:** Guide, transcripts, coded themes, key quotes
-- **Notes:**
+- **Notes:** Not started. Recruitment should have started by 26 Oct, so it is overdue. Mentors are covered by interviews only, since the survey is mentees only.
 
 ### 1.5 Survey (quantitative)
-- [ ] Define the research questions and the target group (mentors and mentees, global plus Vietnam)
-- [ ] Draft the questionnaire and pilot it with 3 to 5 people
-- [ ] Choose the sample-size target (SRH thesis information, p. 23: in most cases 100+ respondents, typical and not a stated minimum; owner's aim is 100+ as a soft target, see [survey plan](survey/plan.md)) and the distribution channels
-- [ ] Collect, clean and analyse (descriptive statistics, group comparison, Vietnam versus global)
-- **Output:** Questionnaire, dataset, charts, summary of findings
-- **Notes:**
+Files: [survey card](survey/index.md), [plan](survey/plan.md), [questionnaire](survey/questionnaire.md), [pilot and launch](survey/launch.md).
+- [x] Define the research questions and the target group: mentees only, open worldwide; mentors are covered by interviews (decided 2026-11-12)
+- [x] Draft the questionnaire: 29 questions in three paths (has had a mentor, looked but did not find one, never looked), about 7 minutes by my guess (2026-11-12)
+- [x] Build the survey in Qualtrics (personal free account) and preview all three paths: done as a draft, not published (2026-11-12)
+- [ ] Pilot it with 3 to 5 people (one for each path)
+- [x] Choose the sample-size target: aim for 100+ as a soft target (SRH thesis information, p. 23: in most cases 100+ respondents, typical and not a stated minimum); decide in advance what to write if fewer answer
+- [ ] Choose the distribution channels beyond your network, ADPList, Zalo and Facebook groups and SRH
+- [ ] Add the contact email and the thank-you message with the interview link; make the separate interview-invite form
+- [ ] Get the ethics confirmation in writing (the owner says no review is needed for an anonymous survey; no written source yet)
+- [ ] Collect, clean and analyse (counts per question; Vietnam versus global only if enough Vietnamese people answer)
+- **Output:** Questionnaire, dataset, charts, summary of findings. The survey also feeds the competitor list (1.3), personas (2.1) and the journey map (2.3)
+- **Notes:** Started 2026-11-12. Planned 9 – 29 Nov; the proposed dates are pilot 16 – 18 Nov, launch 19 Nov and close 3 Dec, which runs 4 days past the plan. Blocked on the ethics confirmation, the pilot and the two open Qualtrics items.
 
 **Phase check (before moving on):**
 - [ ] Insights from 1.1 to 1.5 are written up in 1 page
@@ -233,7 +239,7 @@ supports: []
 
 ## Next action
 
-**→ Review the ethics draft and send the supervisor the 3 open questions (0.5) by 11 Oct, then start 1.1 Desk research (PESTEL) on 12 Oct.**
+**→ Pilot the survey with 3 to 5 people (16 – 18 Nov), add the contact email and the thank-you link in Qualtrics, get the ethics confirmation in writing, then launch. Start recruiting interview participants at the same time, since that is overdue (1.4).**
 
 Update this line every time you finish something.
 
@@ -249,3 +255,5 @@ Update this line every time you finish something.
 | 2026-10-08 | Source library created, APA 7, markdown (0.4 ✅) |
 | 2026-10-08 | 1.1 started (🟨): Technological factor starter sources listed |
 | 2026-10-08 | Ethics and consent draft created (0.5 🟨). Survey target raised to 100+ and interviews 5+ per the SRH briefing |
+| 2026-11-03 | Scope decision D1 recorded (global across domains, Vietnam as the lens). PESTEL pages, stakeholder map and system map drafted (1.1, still 🟨). Research-question tracker added |
+| 2026-11-12 | Survey (1.5) started 🟨: mentee-only plan, 29-question questionnaire with three paths, Qualtrics draft built and previewed. Not published. Corrected the earlier note: SRH's 100+ respondents and 5+ interviews are typical ("in most cases", "and/or"), not a stated minimum |
