@@ -145,5 +145,5 @@ Counts and percentages per item, always with n. If the final n is well below 100
 ## Source and limits
 - Built from the owner's answers and the files named above; no external source was opened for this plan. The questionnaire has not been tested.
 - The sample is purposive and self-selected through your network, ADPList, Zalo and Facebook groups and SRH, so it will lean towards people already interested in mentoring, young and online, and probably towards the countries your network reaches. Even at 100+, results cannot be generalised to all mentees, and a worldwide pool still will not represent every country.
-- Stated willingness to pay is not behaviour. Treat item 12 to 14 as an upper bound on interest.
+- Stated willingness to pay is not behaviour. Treat Q26 to Q28 as an upper bound on interest.
 - A 2017 study of 309 Vietnamese internet users found a free mentality was the strongest drag on attitude to paying for online content (Nguyen & Tran, 2017; see [Economic](../pestel/economic.md)). I used it only to decide to ask item 14, not to predict an answer.
