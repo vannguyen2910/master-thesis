@@ -1,12 +1,12 @@
 ---
 type: "generic"
-title: "Thesis research timeline"
+title: "Research timeline"
 stage: "Setup"
 status: "draft"
 summary: "Plan and status of the research process, Discovery to paper writing."
 supports: []
 ---
-# Thesis Research Timeline and Tracker
+# Research Timeline and Tracker
 
 **Topic:** Designing a Peer-to-Peer Mentoring Service: Matching Independent Experts with Learners Across Domains
 **Market scope:** Global across domains, with Vietnam as the lens (decision [D1](../insights/decisions/D1.md), 2026-11-03; supervisor confirmation still needed)
@@ -65,7 +65,7 @@ supports: []
 | # | Method | Planned | Started | Done | Status |
 |---|---|---|---|---|---|
 | 1.1 | Desk research (PESTEL, stakeholder map, system map) | 12 Oct – 25 Oct | 2026-10-08 | | 🟨 |
-| 1.2 | Lean UX Canvas | 26 Oct – 1 Nov | | | ⬜ |
+| 1.2 | Lean UX Canvas | 26 Oct – 1 Nov | 2026-11-12 | | 🟨 |
 | 1.3 | Competitor analysis | 2 Nov – 8 Nov | | | ⬜ |
 | 1.4 | Qualitative research: expert interviews | 9 Nov – 29 Nov | | | ⬜ |
 | 1.5 | Quantitative research: survey | 9 Nov – 29 Nov (in parallel with 1.4) | 2026-11-12 | | 🟨 |
@@ -83,10 +83,11 @@ supports: []
 - **Notes:** Running late against the 25 Oct plan. The research-question tracker ([research-questions.md](research-questions.md)) now holds the questions each output feeds. Still to do to close 1.1: the "so what" for each output, the top findings per factor, and a ranked list of the unknowns across the PESTEL pages. The owner has not yet checked the stakeholder or system map ratings.
 
 ### 1.2 Lean UX Canvas
-- [ ] Fill in the business problem, the business outcomes, the users and their benefits
-- [ ] List the assumptions and turn the riskiest ones into testable hypotheses
+Draft: [Lean UX Canvas](lean-ux-canvas.md).
+- [x] Fill in the business problem, the business outcomes, the users and their benefits (boxes 1 to 4, drafted 2026-11-12, all lines assumed)
+- [ ] List the assumptions and turn the riskiest ones into testable hypotheses (a ranked list of six assumptions is drafted; hypotheses and boxes 5 to 8 are not)
 - **Output:** One filled canvas, a list of hypotheses to validate in 1.4, 1.5 and Delivery
-- **Notes:** Not started; planned 26 Oct – 1 Nov, so it is behind. The interview guide in 1.4 needs its hypotheses.
+- **Notes:** Started 2026-11-12, behind the 26 Oct – 1 Nov plan. Open: which outcome counts most, whether courses are in scope, and the owner's own observations.
 
 ### 1.3 Competitor analysis
 - [ ] Pick 6 to 8 competitors: ADPList, Preply, iTalki, Codementor, MentorCruise, Superpeer, Clarity.fm, plus Vietnam-local players
