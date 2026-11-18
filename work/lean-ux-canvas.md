@@ -17,9 +17,6 @@ supports: []
 ## When to use
 At the start of Discovery, to put the business problem, the outcomes and the users on one page and to list what is still believed and not proven.
 
-## How
-Lean UX Canvas v2, boxes 1 to 4 filled. Each line gets a status: `owner` (the owner's own statement in chat), `exposé` (the owner's thesis text), `source` (a source already read in the library) or `assumed`.
-
 ## Output
 
 ### 0. Context: what the business is

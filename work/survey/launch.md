@@ -338,5 +338,47 @@ There is no logic on Q17 any more: "still going" and "why it ended" are one ques
 4. When ready: Distributions, Anonymous link, copy the link. Free accounts have no email distribution (Qualtrics free-account help), so share the link in your channels.
 5. After launch: check responses after one day, and write the final n and the channels in the research log.
 
+## Part 4. Distribution plan (draft 2026-11-18)
+Goal: 50 responses as a first milestone, with 100+ still the soft aim. My proposal; no response rates are known, so none are promised.
+
+### What the survey needs from a channel
+Mentees only, from anywhere, including people who never had a mentor (paths A, B and C). The questionnaire is English only, so channels that need another language reach fewer people.
+
+### Channels, in the order I suggest
+| # | Channel | Cost | Reaches | Watch out for |
+|---|---|---|---|---|
+| 1 | Your own network: a personal LinkedIn post, direct messages, and a request to share | Free | People like you, mostly professionals | Skews to your circle. Do not ask people who depend on you (`context/ethics-and-consent.md`) |
+| 2 | SRH students and alumni, through the course or supervisor channel | Free | Students, a narrow group | Ask the supervisor or course director before posting |
+| 3 | ADPList community and mentors who can pass it to their mentees | Free | People already into mentoring, so mostly path A | Check the community rules first; this will over-represent people with a mentor |
+| 4 | Vietnamese communities (Zalo and Facebook groups) | Free | The Vietnam lens (T7.1) | Needs the group admin's permission. An English-only form may lose people: a Vietnamese version is not built |
+| 5 | Survey exchange: [SurveyCircle](https://www.surveycircle.com/en/faq/) | Free in time (a points exchange: you take others' surveys to move yours up the ranking) | Students and researchers | Recruiting is slow at first, and reviewers say the sample is self-selected and cannot be targeted by age, gender or origin. I did not confirm whether it is free of charge |
+| 6 | Reddit r/SampleSize | Free | Anyone online, global | Posts need a flair and a topic title; I only found a 2022 copy of the rules, so read the current ones before posting |
+| 7 | Paid panel: [Prolific](https://researcher-help.prolific.com/en/article/2273bd) | Paid. Minimum reward £6 / $8 per hour, recommended £9 / $12, plus platform fees and VAT that I could not confirm | Anyone who signs up, can be screened | Your ethics file says no compensation is planned (`[decide]`). Participants are not necessarily people who want a mentor |
+
+Rough cost for channel 7, my arithmetic and not a quote: at the minimum rate a 7.5-minute survey is about $1.00 per person and at the recommended rate about $1.50, so 50 people is about $50 to $75 before fees and VAT. Prolific checks the rate against the median completion time, and path A may run longer than 7.5 minutes.
+
+### Suggested order and targets (my guess, not measured)
+| Week | Channels | Milestone |
+|---|---|---|
+| 1 | 1, 2, 3 | About 20 responses; check the data after one day |
+| 2 | 4, 5 | About 40 in total |
+| 3 | 6, then decide on 7 for the gap | 50 |
+Re-plan after week 1: how many each channel really gives is `unknown` until you see the counts.
+
+### Make the channels comparable
+Give each channel its own tag so you can see where responses come from. In Qualtrics this is an embedded-data field read from the link (for example `?src=linkedin`) set up in Survey Flow. I have not built it. Without it you only see the total.
+
+### Before you post anywhere
+1. Pilot done, and any wording fixes made (part 1).
+2. Contact email in the consent text, and the thank-you message with the interview link (part 3).
+3. Ethics confirmation in writing; consent text matches what you say in the posts.
+4. Publish in Qualtrics and copy the anonymous link. Check the free-account limit of 500 responses applies the way you expect.
+5. Post text: say it is a short anonymous master thesis survey, about 7 minutes, open to anyone who has had, wants or has looked for a mentor; say there is no reward unless you decide otherwise; give your contact. Do not mention Vietnam as a requirement.
+
+### Open questions
+- Is any paid recruitment allowed and affordable (Prolific)? If yes, the consent text must say people are paid.
+- Do you want a Vietnamese version before channel 4?
+- Has the pilot been done?
+
 ## Source and limits
 The pilot guide is a proposal from the plan and questionnaire. With 3 to 5 people you will find obvious problems, not every problem, and friends may be more patient than strangers. The pilot does not test whether the survey reaches 100+ people. The Qualtrics steps use syntax from the page above; the page shows no example for single-line text or for every tag used, and the menu paths are unverified.
