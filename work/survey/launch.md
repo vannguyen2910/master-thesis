@@ -376,7 +376,7 @@ Give each channel its own tag so you can see where responses come from. In Qualt
 5. Post text: say it is a short anonymous master thesis survey, about 7 minutes, open to anyone who has had, wants or has looked for a mentor; say there is no reward unless you decide otherwise; give your contact. Do not mention Vietnam as a requirement.
 
 ### Open questions
-- Is any paid recruitment allowed and affordable (Prolific)? If yes, the consent text must say people are paid.
+- Is any paid recruitment allowed and affordable (Prolific)? Owner: maybe, decide later; tracked as [D5](../../insights/decisions/D5.md). If yes, the consent text must say people are paid.
 - Do you want a Vietnamese version before channel 4?
 - Has the pilot been done?
 
