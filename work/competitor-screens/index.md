@@ -44,9 +44,50 @@ Feature names are my proposal; change them before capturing. `W` = web, `M` = mo
 | 8 | Chat and session room | Messaging, video room, notes, whiteboard, recording | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 9 | Dashboard and progress | What the mentee sees between sessions: goals, history, next steps | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 10 | After the session | Review, rebook, follow-up | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 11 | Mentor side: sign-up and listing | How an expert applies, sets a price, packages an offer | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 11 | Mentor side: sign-up and listing | How an expert applies, sets a price, packages an offer | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 
 I expect rows 1 to 4 to be mostly public and 5 to 11 mostly behind a login. That is a guess; I will mark `login` when I find out.
+
+### Capture list for the owner (rows 5 to 11)
+Draft on 2026-11-20. I have not seen any screen behind a login, so each line says what to look for, not what the screen contains. Name the file as in "File names" above, with `-web` for the browser and `-app` for the phone.
+
+**Rules while capturing**
+- Use your own ADPList and Preply accounts. Do not create accounts on the other three unless you decide to.
+- Stop before anything that costs money or books a real person. A screen of the checkout or confirm button is enough; do not press it.
+- Hide your email, card details and meeting links before saving. Other people's names and photos can stay (your decision above).
+- If a screen does not exist, write `n/a` in the checklist and one line in the log. That is also a finding.
+
+**ADPList (web and app)**
+| Row | Capture |
+|---|---|
+| 5 Sign-up and onboarding | Each screen of the "Get matched" flow (the home page says about 3 minutes): the questions asked, any goals or topics step |
+| 6 Request or match | The result after onboarding: suggested mentors, or a request-to-mentor form |
+| 7 Booking and scheduling | The slot picker on a mentor profile, then the confirm screen (do not confirm unless you want the session) |
+| 8 Chat and session room | The messages page, and the session room or join screen if you have a session booked |
+| 9 Dashboard and progress | The page you land on after login: upcoming sessions, history, saved mentors |
+| 10 After the session | The review or rebook prompt, only if you have had a session |
+| 11 Mentor side | Skip unless you hold a mentor account. The public page is already captured |
+
+**Preply (web and app)**
+| Row | Capture |
+|---|---|
+| 5 Sign-up and onboarding | The learner questions after "Find your tutor" (goal, level, schedule, budget) |
+| 6 Request or match | The list of suggested tutors after those questions |
+| 7 Booking and scheduling | The trial-lesson picker, then the payment step (stop before paying) |
+| 8 Chat and session room | The message thread with a tutor, and the classroom screen if you have a lesson booked |
+| 9 Dashboard and progress | Home after login, and wherever lessons, plan or progress are shown |
+| 10 After the session | The review or rebook prompt, only if you have had a lesson |
+| 11 Mentor side | The public tutor-sign-up page is mine; the tutor onboarding behind a login is skipped |
+
+**Codementor, MentorX.me, Trà Đá Mentor (no accounts yet)**
+- **Trà Đá:** open the "Đăng ký tại đây" form from the home page and screenshot the first screen. Do not submit it. This is row 5.
+- **MentorX.me:** the sign-up page (row 5) is public. Screenshot it without creating an account.
+- **Codementor:** its public pages blocked my capture. Try the sign-up page (row 5) and "Get help now" (row 6) in your browser and stop before the first form submit.
+- Rows 7 to 10 for these three need an account. Leave them `login` unless you decide to create free ones.
+
+**Phone**
+- Repeat every row you captured on the web with the app (or mobile site), if the product has one. Rows 1 to 4 are web only so far; take those on the phone too if the app differs from the site.
+- If a product has no app, write `n/a (no app found)` rather than leaving it blank.
 
 ### File names
 Drop files in this folder. Start with the feature number so the report shows them in order, then the product, then the platform: `03-search-adplist-web.png`, `03-search-adplist-app.png`. Lower case, joined with hyphens. For each file add one line in the log below.
@@ -66,6 +107,8 @@ Drop files in this folder. Start with the feature number so the report shows the
 | 03-search-mentorx-web.png | 3 Mentor search and filters | MentorX.me | Web | https://mentorx.me/discover | 2026-11-20 | AI | Discover page: search for communities or mentors, 16 communities with prices; includes a test-looking community "pentest-198734-wtest" |
 | 04-profile-adplist-web.png | 4 Mentor profile | ADPList | Web | https://adplist.org/mentors/adesh-bhansali | 2026-11-20 | AI | One profile: bio, expertise, languages, 25 reviews, 95 sessions, booking slots with "Book Session". No price shown; the search page says free 1:1 sessions. Real person, not blurred |
 | 04-profile-preply-web.png | 4 Mentor profile | Preply | Web | https://preply.com/en/tutor/1234893 | 2026-11-20 | AI | One tutor profile: $52 per 50-min lesson, 25 reviews, 1020 lessons, "Professional Tutor" verified-certificate line, trial-lesson button, "usually responds in 9 hrs". Real person, not blurred |
+| 11-mentor-signup-adplist-web.png | 11 Mentor side: sign-up | ADPList | Web | https://adplist.org/become-a-mentor | 2026-11-20 | AI | Application is reviewed by hand; page asks for 5+ years of experience and past mentoring. The video panel on the left is grey, a capture artefact |
+| 11-mentor-signup-codementor-web.png | 11 Mentor side: sign-up | Codementor | Web | https://www.codementor.io/mentor/apply | 2026-11-20 | AI | "Set your own rate", live 1:1 mentorship plus freelance projects, 5000+ vetted mentors |
 
 ### Rules for every screenshot
 1. **No real people.** Mentor names, photos and reviews are personal data. Crop or blur them, or capture your own profile. If a file shows a real person, I stop and ask (AGENTS rule 6).
@@ -79,7 +122,9 @@ Drop files in this folder. Start with the feature number so the report shows the
 - **Row 3 (search):** captured for ADPList, Preply and MentorX.me. Real mentors are visible and not blurred, as the owner decided. Codementor was blocked; Trà Đá has no such page.
 - **Row 4 (mentor profile):** captured for ADPList and Preply, one profile each, picked from the search pages. MentorX.me has no public mentor profile I could find from the pages read (`unknown`); Codementor is blocked; Trà Đá has none.
 - **Trà Đá search and profile:** no such pages found on the public site.
-- **Rows 5 to 11 and all mobile:** the owner's.
+- **Row 11 Preply (https://preply.com/en/teach):** my capture hung twice and produced no file; try it in a normal browser.
+- **Row 11 MentorX.me and Trà Đá:** no public mentor sign-up page found (`unknown`).
+- **Rows 5 to 10 and all mobile:** the owner's, see the list above.
 - **Both Preply and Codementor show a cookie banner, and MentorX.me an install prompt**, which I left in rather than hide.
 
 ## Source and limits
