@@ -78,19 +78,19 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 ### Preply
 - **Domain:** languages at the core; "over 100 subjects" including school subjects, hobbies and art ([teach](https://preply.com/en/teach)).
 - **Matching:** search filters, tutor intro videos and verified reviews, a live trial lesson of 25 or 50 minutes, and free tutor switching ([how it works](https://preply.com/en/how-it-works)). A quiz or recommendation engine: `unknown`.
-- **Pricing:** tutors set prices (sample cards show $19 to $40 per lesson); subscriptions of 1 to 5 hours a week with recurring payment every 28 days ([subscription](https://preply.com/en/subscription)). Tutor side: commission of 100% on the trial lesson with a new student, then "starts at 33% and decreases to 18%" by hours taught ([teach](https://preply.com/en/teach)).
+- **Pricing:** tutors set prices (sample cards show $19 to $40 per lesson); subscriptions of 1 to 5 hours a week with recurring payment every 28 days ([how it works](https://preply.com/en/how-it-works)). Tutor side: commission of 100% on the trial lesson with a new student, then "starts at 33% and decreases to 18%" by hours taught ([teach](https://preply.com/en/teach)).
 - **Trust:** the team reviews tutor applications in 3 business days; verified reviews; community guidelines against misrepresenting credentials ([guidelines](https://preply.com/en/community-guidelines)); free switch or full refund after a trial. Background or ID checks: `unknown`.
 - **Onboarding:** sign up, get approved, start; a profile video up to 2 minutes; "No specific certification or teaching experience is required"; webinars and a tutor community ([teach](https://preply.com/en/teach)). Help to build a package: `unknown`.
-- **Long-term:** the subscription is the main model; one week of monthly hours can roll over; plans can be paused or cancelled; a testimonial of a learner "58 months" long is a marketing claim ([subscription](https://preply.com/en/subscription)).
+- **Long-term:** the subscription is the main model; when a subscription renews, one week of the monthly hours is carried forward, and plans can be paused, cancelled or updated ([how it works](https://preply.com/en/how-it-works)); a testimonial of a learner "58 months" long and "personalized learning plans" are marketing claims ([subscription](https://preply.com/en/subscription)).
 - **AI:** tools for practice outside lessons are mentioned; the tools "Lesson Insights" and "Daily Exercises" are not labelled AI on the pages read ([how it works](https://preply.com/en/how-it-works)).
 
 ### italki
 - **Domain:** languages only on the pages read: "150+ languages" and "20000+ Teachers" ([home](https://www.italki.com/)).
 - **Matching:** teacher search by language; a "Smart Lesson" label marks teachers offering AI summaries ([smart lessons](https://www.italki.com/en/smart-lessons)); a teacher recommendation system is mentioned in the teacher policy ([policy](https://www.italki.com/instructorterms)). Filters and quiz: `unknown`.
 - **Pricing:** teachers set prices; learners buy credits ([payment terms](https://www.italki.com/paymentterms)); sample cards start from USD 5 to 15. Platform fees on teachers exist but the amount is not on pages read: `unknown` (the support article returned 403).
-- **Trust:** a video, photo, ID check through a third party and, for professional teachers, certificates ([apply](https://teach.italki.com/application)); two types, community tutors and professional teachers; 100% refund as credits for a cancelled request ([payment terms](https://www.italki.com/paymentterms)); the terms say the platform does not recommend teachers and is not responsible for their conduct ([terms](https://www.italki.com/en/tos); part of this page was a tool summary, not verbatim).
+- **Trust:** a video, photo, ID check through a third party and, for professional teachers, certificates ([apply](https://teach.italki.com/application)); two types, community tutors and professional teachers; 100% refund as credits for a cancelled request ([payment terms](https://www.italki.com/paymentterms)); the terms say italki makes good-faith efforts to confirm teachers are professional but cannot give assurances about their character or qualities ([terms](https://www.italki.com/en/tos), effective 11 December 2025); the teacher policy says italki "may obtain" background-check and ID-verification reports ([policy](https://www.italki.com/instructorterms)).
 - **Onboarding:** five application steps, approval by italki; help to package: `unknown`.
-- **Long-term:** lesson packages to be completed within six months; paid subscriptions such as italki Plus. The home page says there is no subscription, which conflicts with the terms ([home](https://www.italki.com/), [payment terms](https://www.italki.com/paymentterms)).
+- **Long-term:** lesson packages to be completed within six months; paid subscriptions: the terms define "Paid Subscription Services" and "Plus Members" ([terms](https://www.italki.com/en/tos)), and the Smart Lessons page names "italki Plus" ([smart lessons](https://www.italki.com/en/smart-lessons)). The home page says "No subscriptions", which conflicts with the terms ([home](https://www.italki.com/)).
 - **AI:** the terms list AI-powered features (summaries, exercises, recommendations, pronunciation feedback, a conversational interface) and name Azure OpenAI as a provider ([terms](https://www.italki.com/en/tos)); the teacher policy says lessons may be recorded to generate learning content.
 
 ### MentorX.me (Vietnam)
@@ -119,7 +119,7 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 - **Reddit and Facebook groups:** `unknown`. The fetch tool could not open Reddit, and Facebook's help page returned no content.
 
 ## Evidence (verified)
-**Sample check on 2026-11-20, done by the assistant directly against the pages, before the owner's check.** Pages were opened in a browser and searched for the exact figures. The owner should still check a sample before the paper.
+**Two rounds of checks on 2026-11-20, done by the assistant directly against the pages, before the owner's check.** Pages were opened in a browser and searched for the exact figures. The owner should still check a sample before the paper.
 
 | Claim checked | Result |
 |---|---|
@@ -132,9 +132,22 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 | Trà Đá: four prices (1,299,000, 899,000, 399,000, 499,000 VND) and scholarship places | Correct |
 | Trà Đá: programme lengths and session counts | **Four errors in the first draft**: "8-week" and "4-week" (the page says 8 months and 4 months in the duration line, and the page contradicts itself), group mentoring "three 90-minute sessions" (the page says 2 sessions of 2 hours), and the mentee community "permanent" (the page says 2 sessions of 2 hours, a group of 5). Corrected above |
 
-**Error rate:** about 4 wrong out of about 29 single claims checked (roughly 14%), all in one source: the Vietnamese-language Trà Đá page, where the first reading came from a tool that summarises pages. Claims from English pages matched in every case checked.
+| Trà Đá, home page: 80 mentors, 300+ mentees, 15,000 followers, 15,000 community members, an NPS of 8.6/10 with its definition | Correct |
+| Trà Đá, services page: week-4 "buddy" check, week-9 final evaluation, mentors "trained", a quality management system, mentor and mentee communities, the application steps (form, mentor interview, result and financial support, onboarding) | Correct |
+| MentorX.me: 14-day free trial, 16 communities | Correct |
+| italki, home: 150+ languages, 20000+ teachers, "No subscriptions", two teacher types, 30 to 90 minute lessons | Correct |
+| italki, payment policy (14 Oct 2024): packages to be completed within six months, 100% credit refund for a cancelled request, authorised payments final | Correct |
+| italki, teacher policy (30 Jan 2026) and application page: platform service fees without an amount, background and ID checks "may" be obtained, approval by italki, a recommendation system, ID check through a third-party vendor, video, photo and certificates | Correct |
+| italki, terms (11 Dec 2025): AI-powered features, Azure OpenAI, "not error-free"; Smart Lessons page: italki Plus adds AI Roleplay | Correct |
+| italki, terms: "the platform does not recommend teachers and is not responsible for their conduct" | **Wrong.** That wording is not in the terms. The terms say italki cannot give assurances about teachers' character or qualities. Corrected above |
+| italki Plus cited to the payment terms | **Wrong source.** The name is on the Smart Lessons page; the payment terms and terms of service use "Paid Subscription Services" and "Plus Members". Corrected above |
+| Preply: 28-day billing, 1 to 5 hours a week, one week of hours carried forward | Facts correct, **cited to the wrong page** (they are on the how-it-works page, not the subscription page). Corrected above |
+| Preply: 25 or 50 minute trial, free tutor switch or full refund, 58-month testimonial | Correct |
+| Codementor terms (31 Aug 2026): Pro plan with auto mentor matching, ID and payment verification, real names, case-by-case disputes, Students Program for up to two years, monthly or quarterly renewal | Correct |
 
-**What is not yet verified:** the rest of the findings. The Trà Đá and MentorX.me lines not listed above, italki (parts of its terms were summarised and its support pages were blocked), the Codementor terms details and every "unknown" are unchecked. Treat anything not in the table as unverified until you or I check it.
+**Error rate, after both rounds:** about 70 single claims checked. 5 were wrong in fact (the 4 Trà Đá programme details and the italki "does not recommend" line), and 4 had the right fact but the wrong page or source (3 on Preply, 1 on italki Plus). That is about 7% wrong in fact and 13% with a flawed fact or citation. Claims on pages the tool read verbatim matched; the errors came from pages or sections the tool had summarised (the Vietnamese page and the part of italki's terms that was marked as a summary).
+
+**What is still not verified:** findings not in the table, mainly the rest of the ADPList FAQ and become-a-mentor pages, Codementor's home page and help centre pages beyond those listed, MentorX.me's mentor-side and trust lines, LinkedIn and Discord, and every `unknown`. Treat these as unverified until checked. For the paper, check each number again at the time of citing, since pages change (two Trà Đá details already differed from the first reading).
 
 ## Patterns (AI draft, `inferred`)
 1. **Domain scope.** ADPList spans several professional fields and Preply lists over 100 subjects, so "almost all single-domain" from the exposé is only partly supported. What none of the pages read describes is a matching approach designed to work across very different kinds of expertise. This counts against the exposé's wording, so the exposé sentence may need softening.
