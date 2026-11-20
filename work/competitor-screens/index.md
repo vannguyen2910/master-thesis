@@ -8,7 +8,7 @@ takeaways:
   - ""
 supports: []
 ---
-*Discover, step 1.3. AI draft on 2026-11-20. Nothing is captured yet; this page is the plan and the checklist. Screens are evidence for [competitor analysis](../competitor-analysis.md) and inspiration for wireframes. Internal use only (see Source and limits).*
+*Discover, step 1.3. AI draft on 2026-11-20. Web captures of rows 1 and 2 done on 2026-11-20; rows 3 and 4 held back (real people on screen); mobile and logged-in rows are the owner's. Screens are evidence for [competitor analysis](../competitor-analysis.md) and inspiration for wireframes. Internal use only (see Source and limits).*
 
 *Feeds research questions: Main question (positioning), T3.4 (matching), T7.2 (pricing), RQ1. Same as the competitor analysis. See [Research questions](../research-questions.md).*
 
@@ -34,8 +34,8 @@ Feature names are my proposal; change them before capturing. `W` = web, `M` = mo
 
 | # | Feature | What the screen should show | ADPList | Preply | Codementor | MentorX.me | Trà Đá |
 |---|---|---|---|---|---|---|---|
-| 1 | Value proposition | Home page above the fold: who it is for and what it promises | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 2 | Pricing and fees | What the learner pays and any plan or subscription | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 1 | Value proposition | Home page above the fold: who it is for and what it promises | ☐ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M |
+| 2 | Pricing and fees | What the learner pays and any plan or subscription | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 3 | Mentor search and filters | The list, the filters, how results are ordered | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 4 | Mentor profile | Bio, price, reviews, badges, verification, AI mention | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 5 | Sign-up and onboarding (mentee) | Questions asked at the start; any matching quiz | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
@@ -54,13 +54,27 @@ Drop files in this folder. Start with the feature number so the report shows the
 ### Capture log
 | File | Feature | Product | Platform | URL or app version | Date | Captured by | What it proves or inspires |
 |---|---|---|---|---|---|---|---|
-|  |  |  |  |  |  |  |  |
+| 01-value-adplist-web.png | 1 Value proposition | ADPList | Web | https://adplist.org/ | 2026-11-20 | AI | Headline "Get unstuck", free to start, about 3 min, Trustpilot 4.5 |
+| 01-value-preply-web.png | 1 Value proposition | Preply | Web | https://preply.com/ | 2026-11-20 | AI | Tutor-led progress promise; cookie banner on screen; stock photo models |
+| 01-value-codementor-web.png | 1 Value proposition | Codementor | Web | https://www.codementor.io/ | 2026-11-20 | AI | Positioned as programming help and freelance jobs, not general mentoring |
+| 01-value-mentorx-web.png | 1 Value proposition | MentorX.me | Web | https://mentorx.me/ | 2026-11-20 | AI | "V1.2 BETA" label; community platform. Post author's name blurred |
+| 01-value-trada-web.png | 1 Value proposition | Trà Đá Mentor | Web | https://www.tradamentor.com/ | 2026-11-20 | AI | Mentee intake for the "12+1" season |
+| 02-pricing-preply-web.png | 2 Pricing and fees | Preply | Web | https://preply.com/en/subscription | 2026-11-20 | AI | Subscription page shows plan wording ("3 lessons per week", "Flexible Plan") but no price in view. The currency selector reads "English, undefined", probably a capture artefact |
+| 02-pricing-trada-web.png | 2 Pricing and fees | Trà Đá Mentor | Web | https://www.tradamentor.com/dich-vu | 2026-11-20 | AI | Services page with the mentoring timeline; no price in view. The timeline heading says 8 weeks but the diagram runs to week 9 |
 
 ### Rules for every screenshot
 1. **No real people.** Mentor names, photos and reviews are personal data. Crop or blur them, or capture your own profile. If a file shows a real person, I stop and ask (AGENTS rule 6).
 2. **No secrets.** Hide your email, payment details and session links before saving.
 3. **Keep the date.** Pages change; the date in the log is what makes a screen evidence.
 4. **A screen shows what exists, not why.** Reasons, numbers and policies still need the page text and a citation in the competitor analysis.
+
+### Not captured, and why
+- **Codementor pricing and search** (`/pricing`, `/mentors`): the site returned a blank error page ("Please email us"). I did not work around it. The owner can capture them in a normal browser.
+- **ADPList pricing and MentorX.me pricing:** the addresses I tried return 404, so no pricing page was found there (`unknown`, not proof that none exists).
+- **Row 3 (search) and row 4 (profile):** the pages loaded for ADPList, Preply and MentorX.me, but they show real mentors' names and photos. I kept those files outside the repo and need your call: blur the people, or capture your own view.
+- **Trà Đá search and profile:** no such pages found on the public site.
+- **Rows 5 to 11 and all mobile:** the owner's.
+- **Both Preply and Codementor show a cookie banner, and MentorX.me an install prompt**, which I left in rather than hide.
 
 ## Source and limits
 Plan only; nothing has been captured or checked. Screenshots of other companies' products are copyrighted; they are kept here for internal analysis, and putting one in the thesis needs a check of the thesis rules or the company's permission, which I have not done (`unknown`). Some pages block automated browsing (MentorCruise, Superpeer earlier); I will not work around a block and will tell you which pages the owner must capture.
