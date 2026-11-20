@@ -66,7 +66,7 @@ supports: []
 |---|---|---|---|---|---|
 | 1.1 | Desk research (PESTEL, stakeholder map, system map) | 12 Oct – 25 Oct | 2026-10-08 | | 🟨 |
 | 1.2 | Lean UX Canvas | 26 Oct – 1 Nov | 2026-11-12 | | 🟨 |
-| 1.3 | Competitor analysis | 2 Nov – 8 Nov | | | ⬜ |
+| 1.3 | Competitor analysis | 2 Nov – 8 Nov | 2026-11-20 | | 🟨 |
 | 1.4 | Qualitative research: expert interviews | 9 Nov – 29 Nov | | | ⬜ |
 | 1.5 | Quantitative research: survey | 9 Nov – 29 Nov (in parallel with 1.4) | 2026-11-12 | | 🟨 |
 
@@ -90,11 +90,14 @@ Draft: [Lean UX Canvas](lean-ux-canvas.md).
 - **Notes:** Started 2026-11-12, behind the 26 Oct – 1 Nov plan. Open decisions to revisit after the survey and interviews: courses in scope ([D2](../insights/decisions/D2.md)), domain first ([D3](../insights/decisions/D3.md)), pricing model ([D4](../insights/decisions/D4.md)). Also open: which outcome counts most, and the owner's own observations.
 
 ### 1.3 Competitor analysis
-- [ ] Pick 6 to 8 competitors: ADPList, Preply, iTalki, Codementor, MentorCruise, Superpeer, Clarity.fm, plus Vietnam-local players
-- [ ] Compare on domain scope, matching approach, pricing, trust mechanisms, mentor onboarding and long-term engagement
-- [ ] Identify the gap (domain-agnostic matching, mentor enablement)
+Draft: [Competitor analysis](competitor-analysis.md).
+- [x] Pick 6 to 8 competitors: ADPList, Preply, italki, Codementor, MentorCruise, Superpeer, Clarity.fm, plus Vietnam-local players found by search (MentorX.me, Trà Đá Mentor, Mentori, Meet Your Mentor)
+- [x] Compare on domain scope, matching approach, pricing, trust mechanisms, mentor onboarding and long-term engagement (plus AI use): seven services read from official pages; MentorCruise, Superpeer, Mentori and Meet Your Mentor could not be read
+- [ ] Verify a sample of the findings against the pages (owner step)
+- [ ] Re-run with the competitors that the survey (Q9, Q11 and Q12) actually names, and add courses if decision D2 brings them in
+- [ ] Identify the gap: a first draft is in the analysis, from pages read only
 - **Output:** Comparison matrix, positioning map, gap statement
-- **Notes:** Not started; planned 2 – 8 Nov, so it is behind. The survey (Q9 and Q12) is meant to give the list of competitors to research, so the shortlist can wait for responses; until then it is the seven in the exposé.
+- **Notes:** Started 2026-11-20, behind the 2 – 8 Nov plan. Pages read on 2026-11-20; evidence is what the platforms state, not outcomes. The survey is the way to test who people actually use.
 
 ### 1.4 Expert interviews (qualitative)
 - [ ] Write the interview guide, with questions linked to the hypotheses from 1.2
@@ -258,3 +261,4 @@ Update this line every time you finish something.
 | 2026-10-08 | Ethics and consent draft created (0.5 🟨). Survey target raised to 100+ and interviews 5+ per the SRH briefing |
 | 2026-11-03 | Scope decision D1 recorded (global across domains, Vietnam as the lens). PESTEL pages, stakeholder map and system map drafted (1.1, still 🟨). Research-question tracker added |
 | 2026-11-12 | Survey (1.5) started 🟨: mentee-only plan, 29-question questionnaire with three paths, Qualtrics draft built and previewed. Not published. Corrected the earlier note: SRH's 100+ respondents and 5+ interviews are typical ("in most cases", "and/or"), not a stated minimum |
+| 2026-11-20 | Competitor analysis (1.3) started 🟨: seven services read from official pages, five not readable, Vietnam-local players found by search. Survey distribution plan drafted; paid recruitment left open as D5 |

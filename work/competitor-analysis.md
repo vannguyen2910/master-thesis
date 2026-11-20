@@ -2,28 +2,166 @@
 type: "competitor-analysis"
 title: "Competitor analysis"
 stage: "Discover"
-status: "planned"
-summary: "How alternatives solve the same problem, and where the gaps and opportunities are."
+status: "draft"
+summary: "Seven mentoring, tutoring and advice services read from their official pages against six criteria plus AI use, with five more named but not readable. Every finding links to the page it came from; gaps are marked unknown."
+takeaways:
+  - "The exposé's belief that platforms are almost all single-domain is only partly supported: ADPList covers several fields and Preply lists over 100 subjects, but none of the pages read describes a matching model built for any domain."
+  - "No page read states that experts get help to package or prepare a structured multi-session programme; this is the clearest gap, but it is an absence in pages read, not proof."
+  - "Deeper, multi-session formats already exist in pieces (Preply subscriptions, ADPList paid session sets, Trà Đá's 8-week programme), so the positioning has to be more specific than 'longer than a few sessions'."
 supports: []
 ---
-*Working file cho competitor flow. Các nguồn bạn đã lưu nằm trong `sources/anonymised/`.*
+*Discover, step 1.3. AI draft on 2026-11-20. Facts come only from pages opened on 2026-11-20 (links in each line and in the Sources table). A quote is kept under 12 words and only where a number or policy needs the exact wording. `stated` means the page says it, `unknown` means not found or page not readable, `inferred` means my reading and not on a page. The owner verifies and decides.*
+
+*Feeds research questions: Main question (positioning), T1.1, T2.1, T3.4, T5.1, T7.1, T7.2 and RQ1. See [Research questions](research-questions.md).*
 
 ## Scope
-- Decision mà phân tích này phục vụ:
-- Các tiêu chí quan trọng (tối đa 6):
-- Điều tôi đã tin:
+- **Decision this analysis serves:** positioning and the gap: where a service that matches experts and learners on expectations and helps experts prepare can differ from what exists. Owner's choice, 2026-11-20.
+- **Both sides compared:** what the mentee gets and what the expert gets. Owner's choice.
+- **Criteria (six, from the timeline), plus AI use:** domain scope; matching approach; pricing (learner price and expert earnings or fees); trust mechanisms; expert onboarding; long-term engagement; AI use.
+- **What I already believed (to test):** from the exposé, platforms are almost all single-domain and none treats matching and onboarding as a domain-agnostic service problem (`work/thesis-expose.md`). The owner also believes most mentees ask for career advice and want deeper, vertical learning (owner, 2026-11-12).
+- **Survey data:** none used. The owner said the leads came from the survey, but only pilot answers exist, so the list below is a hypothesis. The survey (Q9, Q11 and Q12) is where it gets tested.
 
 ## Competitors
-*Step 2: gợi ý của AI, có gắn nhãn. Step 3: danh sách cuối của bạn, kèm lý do cho từng đối thủ được chọn và bị loại.*
+Kinds follow the owner's choice: mentoring platforms, tutoring marketplaces, communities and networks, and courses.
+
+| Kind | Name | Why included | Read on 2026-11-20 |
+|---|---|---|---|
+| Mentoring platform | ADPList | Owner and exposé | Yes, several official pages |
+| Mentoring platform | Codementor | Owner and exposé | Yes |
+| Mentoring platform | Clarity.fm | Owner and exposé | Yes, in a browser (the plain fetch gave a blank page) |
+| Mentoring platform | MentorCruise | Owner and exposé | No: HTTP 403 on its home page. Not worked around |
+| Mentoring platform | Superpeer | Owner and exposé | No: `superpeer.com` redirected to `skillshare.com`, which showed a bot check. Why it redirects: unknown |
+| Tutoring marketplace | Preply | Owner and exposé | Yes |
+| Tutoring marketplace | italki | Owner and exposé | Partly: its support pages returned 403 |
+| Community or network | LinkedIn | Owner, survey lead | Help and policy pages only; no mentoring feature found |
+| Community or network | Reddit, Discord, Facebook groups | Owner, survey lead | Discord community pages read; Reddit blocked the fetch tool; Facebook help gave no content |
+| Vietnam-local | MentorX.me | Found by search | Yes |
+| Vietnam-local | Trà Đá Mentor | Found by search | Yes |
+| Vietnam-local | Mentori | Found by search | No: the site returned a 522 timeout in the fetch tool and in a browser |
+| Vietnam-local | Meet Your Mentor | Found by search | No: the domain `meetyourmentor.vn` did not resolve |
+| Courses and programmes | None chosen yet | The owner counts courses as competitors, but whether courses are in scope is open (decision [D2](../insights/decisions/D2.md)) | Not researched |
+
+Search results also named Menteelogy (YBOX), MENTORA+, VietMentor and Vietnam Alumni Mentoring. I did not open their sites, so they are leads only. A search summary said Mentori reports over 10,000 mentees and a 90,000-member community; I did not open that page, so treat it as `verify`.
 
 ## Evidence (AI draft)
-*Step 5. Không sửa. Các cột: Competitor, Criterion, Finding, Source file, Quote hoặc screen, Status (stated / inferred / unknown).*
+Each line is a paraphrase unless quoted. Marketing figures are the platform's own claims.
+
+### ADPList
+- **Domain:** several fields: design, product, engineering, marketing, data and more ([home](https://adplist.org/), `stated`); it calls itself a mentorship marketplace, not enterprise software ([FAQ](https://adplist.org/faqs)).
+- **Matching:** onboarding answers are used to suggest mentors, and the mentee can browse and book an open slot; no application and no waiting list ([FAQ](https://adplist.org/faqs)). How suggestions are made: `unknown`. Popular mentors can be fully booked (FAQ).
+- **Pricing:** free to start; some mentors offer paid sessions ([FAQ](https://adplist.org/faqs)). A help article on the paid "Advance" option states a flat 10% platform fee, plus a 3.9% + 30c card fee on the mentee's side, and that a mentor's price covers a set of sessions, for example 3 sessions every 2 weeks ([fees](https://intercom.help/adplist-community/en/articles/8716947-does-adplist-take-fees-for-advance), [pricing](https://intercom.help/adplist-community/en/articles/8716971-adplist-advance-pricing); both dated 18 December 2023, so whether still current is `unknown`).
+- **Trust:** every mentor application is reviewed by hand; criteria include 5+ years of experience and past mentoring or leading junior colleagues ([become a mentor](https://adplist.org/become-a-mentor), updated 15 October 2026). Mentee reviews on profiles. ID or employer checks: `unknown`.
+- **Onboarding:** four steps (apply, review, set up profile, host a first session). Support stated: a help centre with "Mentor University", a mentor community, tools for notes and calendar. Help to package or price an offer: `unknown`.
+- **Long-term:** sessions are booked one by one, typically a 30-minute video call; paid session sets exist (above). Relationship length: `unknown`. Continuity depends on re-booking (FAQ).
+- **AI:** an AI note taker ("Journal") that turns a recorded session into a summary and action items, opt-in; the terms say recordings may be used to improve its AI systems ([terms](https://adplist.org/terms-and-conditions), 23 April 2025). AI in matching: `unknown`.
+- **What people ask for:** the [State of Mentorship](https://adplist.org/state-of-mentorship) report (28 October 2026) tagged a weighted random sample of 3,000 session journals from October 2025 to September 2026. Shares of journals: resume and LinkedIn profile 21.8%, breaking in or pivoting 20.5%, interview performance 19.8%, AI tools and AI at work 13.5%, visa and relocation 14.7%. The report says to read these as directional and that they describe journals, not people.
+
+### Codementor
+- **Domain:** software and data: programming languages, AI and data, tools and services; also mock interviews, pair programming and code review ([home](https://www.codementor.io/)).
+- **Matching:** the learner describes what they need, then chooses instant help, a scheduled session or a long-term mentor ([how it works](https://www.codementor.io/howitworks/mentorship)). A Pro plan adds "auto mentor matching" and featured requests ([terms](https://www.codementor.io/terms), modified 31 August 2026). The matching method itself: `unknown`.
+- **Pricing:** mentors set their own rates; a help article gives "$8 - $15 for every 15 minutes" for new mentors and "$15 - $30" for some experienced ones, minimum 15 minutes, plus a service fee of unknown amount ([cost](https://support.codementor.io/en/articles/4222721)). Pro plan price: `unknown`. Mentor side: a platform fee "from 13% to 22%" depending on the mentor's weekly activity ([fee](https://support.codementor.io/en/articles/4226113)); weekly payouts ([payouts](https://support.codementor.io/en/categories/968577-payouts)).
+- **Trust:** a strict application and vetting process, with applications reviewed in about 1 to 2 weeks ([apply](https://www.codementor.io/mentor/apply), [help](https://support.codementor.io/en/articles/4224001)); ID and payment verification required; real names and photos ([terms](https://www.codementor.io/terms)). Disputes are handled case by case, with no stated money-back guarantee.
+- **Onboarding:** application form, tips to strengthen a profile, set your own rate and schedule. Help to package an offer: `unknown`.
+- **Long-term:** a long-term mentorship option, a Pro subscription (monthly or quarterly), freelance jobs and code reviews, and a Students Program ([how it works](https://www.codementor.io/howitworks/mentorship), [terms](https://www.codementor.io/terms)).
+- **AI:** no AI feature of the platform described on pages read: `unknown`. AI appears only as expert topics.
+
+### Clarity.fm (part of Startups.com)
+- **Domain:** business and startup advice; topics such as strategy, entrepreneurship, marketing and social media ([home](https://clarity.fm/)).
+- **Matching:** browse or search experts; the learner proposes 3 dates and times and the expert has 72 hours to respond ([how it works](https://clarity.fm/how-it-works)).
+- **Pricing:** per-minute rate set by the expert; the learner is pre-charged for the estimated call and adjusted after ([home](https://clarity.fm/), [how it works](https://clarity.fm/how-it-works)). Experts pay a 15% service fee on every completed call ([fee](https://clarity.fm/help/articles/46/what-is-the-clarity-service-fee)).
+- **Trust:** a "verified expert" label on the home page; ratings and reviews after the call; seven expert standards (accuracy, 24-hour replies, commitment, preparation, helpfulness, reviews) ([standards](https://clarity.fm/help/articles/29/expert-standards)). How verification works: `unknown`.
+- **Onboarding:** an expert application and a help section of 25 articles for experts ([help](https://clarity.fm/help)); contents not opened beyond the two articles above.
+- **Long-term:** the pages describe one-off calls; any long-term format: `unknown`.
+- **AI:** none stated on pages read: `unknown`.
+- Own marketing claims on the home page: "73k+" completed calls and a "4.8/5" average rating (no date).
+
+### Preply
+- **Domain:** languages at the core; "over 100 subjects" including school subjects, hobbies and art ([teach](https://preply.com/en/teach)).
+- **Matching:** search filters, tutor intro videos and verified reviews, a live trial lesson of 25 or 50 minutes, and free tutor switching ([how it works](https://preply.com/en/how-it-works)). A quiz or recommendation engine: `unknown`.
+- **Pricing:** tutors set prices (sample cards show $19 to $40 per lesson); subscriptions of 1 to 5 hours a week with recurring payment every 28 days ([subscription](https://preply.com/en/subscription)). Tutor side: commission of 100% on the trial lesson with a new student, then "starts at 33% and decreases to 18%" by hours taught ([teach](https://preply.com/en/teach)).
+- **Trust:** the team reviews tutor applications in 3 business days; verified reviews; community guidelines against misrepresenting credentials ([guidelines](https://preply.com/en/community-guidelines)); free switch or full refund after a trial. Background or ID checks: `unknown`.
+- **Onboarding:** sign up, get approved, start; a profile video up to 2 minutes; "No specific certification or teaching experience is required"; webinars and a tutor community ([teach](https://preply.com/en/teach)). Help to build a package: `unknown`.
+- **Long-term:** the subscription is the main model; one week of monthly hours can roll over; plans can be paused or cancelled; a testimonial of a learner "58 months" long is a marketing claim ([subscription](https://preply.com/en/subscription)).
+- **AI:** tools for practice outside lessons are mentioned; the tools "Lesson Insights" and "Daily Exercises" are not labelled AI on the pages read ([how it works](https://preply.com/en/how-it-works)).
+
+### italki
+- **Domain:** languages only on the pages read: "150+ languages" and "20000+ Teachers" ([home](https://www.italki.com/)).
+- **Matching:** teacher search by language; a "Smart Lesson" label marks teachers offering AI summaries ([smart lessons](https://www.italki.com/en/smart-lessons)); a teacher recommendation system is mentioned in the teacher policy ([policy](https://www.italki.com/instructorterms)). Filters and quiz: `unknown`.
+- **Pricing:** teachers set prices; learners buy credits ([payment terms](https://www.italki.com/paymentterms)); sample cards start from USD 5 to 15. Platform fees on teachers exist but the amount is not on pages read: `unknown` (the support article returned 403).
+- **Trust:** a video, photo, ID check through a third party and, for professional teachers, certificates ([apply](https://teach.italki.com/application)); two types, community tutors and professional teachers; 100% refund as credits for a cancelled request ([payment terms](https://www.italki.com/paymentterms)); the terms say the platform does not recommend teachers and is not responsible for their conduct ([terms](https://www.italki.com/en/tos); part of this page was a tool summary, not verbatim).
+- **Onboarding:** five application steps, approval by italki; help to package: `unknown`.
+- **Long-term:** lesson packages to be completed within six months; paid subscriptions such as italki Plus. The home page says there is no subscription, which conflicts with the terms ([home](https://www.italki.com/), [payment terms](https://www.italki.com/paymentterms)).
+- **AI:** the terms list AI-powered features (summaries, exercises, recommendations, pronunciation feedback, a conversational interface) and name Azure OpenAI as a provider ([terms](https://www.italki.com/en/tos)); the teacher policy says lessons may be recorded to generate learning content.
+
+### MentorX.me (Vietnam)
+- **Domain:** a paid community and 1-on-1 platform for Vietnamese mentors; communities on product, design, growth and similar topics ([how it works](https://mentorx.me/how-it-works), [discover](https://mentorx.me/discover)). Whether learners are students or professionals: `unknown`.
+- **Matching:** mentees browse and pick a slot from the mentor's availability.
+- **Pricing:** set by each mentor. Community prices listed on the discover page: 200,000, 290,000, 490,000 and 500,000 VND a month; a 14-day free trial. Mentor side: a fixed 10% platform fee; payout every Monday to a VND bank account.
+- **Trust:** mentee reviews and star ratings on mentor cards; vetting or ID checks: `unknown`; the dispute policy is mentioned but its text was not read.
+- **Onboarding:** sign-up with one email; mentors set tiers, prices and gating; training beyond that: `unknown`.
+- **Long-term:** monthly or yearly memberships, per-booking offers, self-paced courses and community feeds.
+- **AI:** none described: `unknown`.
+- **Caution:** the footer reads "Build v0.1 (Phase 0)" while the header reads "v1.2 · beta", and one listed community looks like a test entry. Whether the member figures are live: `unknown`.
+
+### Trà Đá Mentor (Vietnam)
+- **Domain:** life mentoring: career orientation and personal development for high-school and university students ([home](https://www.tradamentor.com/), [services](https://www.tradamentor.com/dich-vu)). Working professionals as learners: not mentioned.
+- **Matching:** the mentee applies with a form; the mentor interviews the mentee; criteria: `unknown`.
+- **Pricing:** per person: 8-week 1:1 mentoring 1,299,000 VND; 4-week 1:1 899,000 VND; group mentoring 399,000 VND for three 90-minute sessions; a mentee community 499,000 VND. Some places carry scholarships of 25% to 100%. Mentor side: `unknown`.
+- **Trust:** a "mentoring quality management system" (details unknown), progress tracking, an end-of-programme evaluation, a "buddy" check at week 4, and mentor credentials shown on the team page; independent verification: `unknown`.
+- **Onboarding:** the page says mentors are trained and have a mentor community; the training content and application criteria: `unknown`.
+- **Long-term:** a structured 8-week programme with week-by-week steps, plus a community with masterclasses.
+- **AI:** none mentioned: `unknown`.
+- Own claims (page published 8 November 2026): 80 mentors, 300+ mentees, an NPS of 8.6/10 with no survey base shown.
+
+### LinkedIn, Reddit, Discord, Facebook groups
+- **LinkedIn:** its help and policy pages list no mentoring or "find a mentor" feature; policies require a true identity and restrict promotional spam ([help](https://www.linkedin.com/help/linkedin), [policies](https://www.linkedin.com/legal/professional-community-policies)). LinkedIn Learning describes courses as expert-led ([help](https://www.linkedin.com/help/learning)). This is what the pages say, not proof that no feature exists.
+- **Discord:** the community pages are about game communities and say nothing about mentoring ([community](https://discord.com/community)).
+- **Reddit and Facebook groups:** `unknown`. The fetch tool could not open Reddit, and Facebook's help page returned no content.
 
 ## Evidence (verified)
-*Step 6. Bản sao bạn đã sửa. Ghi tỷ lệ lỗi ở đầu.*
+*Owner step. Check a sample of the lines above against the pages and write the error rate here before using them in the paper.*
 
-## Patterns
-*Step 7. Các pattern và khoảng trống, bước kiểm tra niềm tin ban đầu, và counter-case.*
+## Patterns (AI draft, `inferred`)
+1. **Domain scope.** ADPList spans several professional fields and Preply lists over 100 subjects, so "almost all single-domain" from the exposé is only partly supported. What none of the pages read describes is a matching approach designed to work across very different kinds of expertise. This counts against the exposé's wording, so the exposé sentence may need softening.
+2. **Pricing is set by the expert or the programme, and the platform takes a cut.** Per-minute (Codementor, Clarity), per-lesson plus subscription (Preply), credits (italki), free to start with some paid sets (ADPList), community memberships (MentorX), fixed programme prices (Trà Đá). Platform cuts stated: Clarity 15%, ADPList 10% (2023 article), MentorX 10%, Codementor 13% to 22%, Preply 33% down to 18% after a 100% first-lesson commission; italki amount unknown. This feeds the pricing work (decision [D4](../insights/decisions/D4.md)).
+3. **Trust is built from vetting, reviews and refund rules.** All platforms read use a mix. Only italki states ID verification through a third party; Codementor states ID and payment verification. Nothing read tests whether an expert can mentor.
+4. **Expert onboarding is about getting listed, not about preparing a programme.** Pages describe applications, profile tips and communities. None states help to package or structure a multi-session offer (`unknown` on pages read). This is the clearest gap, but it rests on absence.
+5. **Longer relationships exist, in different forms.** Preply subscriptions (1 to 5 hours a week), ADPList paid session sets, Codementor long-term mentorship and Pro, italki packages within six months, Trà Đá's 8-week programme, MentorX memberships and courses. No page gives retention data; the only length figure is a Preply testimonial. So "mentors are mostly one-off sessions" is not proven for every platform: ADPList's journals suggest it for ADPList's free sessions only.
+6. **What people book is mostly career help.** In ADPList's own tagged sample, resume and profile, breaking in and interviews are about 21.8%, 20.5% and 19.8% of journals. This supports your observation in the Lean UX Canvas, as one platform's directional sample.
+7. **AI is used around the session, not for matching, on the pages read.** ADPList (note taker) and italki (summaries, exercises) state AI features; matching by AI: `unknown` on all.
+8. **Vietnam.** The two readable Vietnamese services differ: Trà Đá sells fixed programmes to students with scholarship places; MentorX sells communities and sessions from Vietnamese mentors with a 10% fee. Mentori and Meet Your Mentor could not be read, so the Vietnam picture is incomplete.
+9. **Communities and networks.** LinkedIn and Discord pages say nothing about mentoring. How informal groups work as a route to a mentor: `unknown` here; the survey (Q9, Q11 and Q12) is the evidence for that.
 
-## Insights + decision
-*Step 8. Ba đến năm insight kèm link tới evidence, câu trả lời cho decision trong scope, và những gì phân tích này không cho biết.*
+### Counter-cases to your belief
+- "Existing platforms are single-domain": ADPList and Preply are broader than the exposé says.
+- "Mentoring is only a few short sessions": Preply, Trà Đá, ADPList's paid sets and Codementor's long-term option all offer longer formats.
+
+## Insights + decision (AI draft, to be confirmed by the owner)
+Answer to the decision (positioning and the gap), `inferred`:
+1. **A narrower positioning than "longer mentoring" is needed**, because long formats exist; a possible focus is *how* the expert prepares and how the match is made on expectations.
+2. **Expert preparation support is the most open space in the pages read**, to be checked in the mentor interviews (RQ3).
+3. **Matching on expectations is not described anywhere I read**; most matching is browse, filters, answers to onboarding questions or request-and-respond.
+4. **Pricing models vary widely and fees cluster around 10% to 33%**; no evidence yet on what the owner's learners will pay (survey Q26 to Q28).
+5. **The exposé's single-domain claim should be re-worded** before it goes into the paper.
+
+**What this analysis cannot tell you:**
+- It uses marketing, help and terms pages, not user outcomes, so it says what platforms state, not whether it works.
+- MentorCruise, Superpeer, Mentori and Meet Your Mentor are not read, and Reddit and Facebook groups are `unknown`.
+- Pages differ in date; ADPList's fee articles are from December 2023.
+- Only two Vietnamese services could be read.
+- No competitor's actual match quality or retention is known.
+
+## Sources opened (accessed 2026-11-20)
+Read level: full = the page text was read; partial = part only. Format for the paper to be completed in APA when you write it.
+
+| Source | URL | Read |
+|---|---|---|
+| ADPList, home, FAQ, become a mentor, terms, State of Mentorship (28 Oct 2026), help centre articles on Advance fees and pricing (18 Dec 2023) | https://adplist.org/ , /faqs , /become-a-mentor , /terms-and-conditions , /state-of-mentorship , https://intercom.help/adplist-community/en | full |
+| Codementor, home, how it works, apply, terms (31 Aug 2026), help articles 4222721, 4226113, 4224001 and categories | https://www.codementor.io/ , https://support.codementor.io/ | full |
+| Clarity.fm, home, how it works, help, service-fee and expert-standards articles | https://clarity.fm/ | full (browser) |
+| Preply, home, how it works, teach, subscription, community guidelines, proven progress | https://preply.com/ | full; commission help page not read (redirect) |
+| italki, home, teacher application, smart lessons, terms, payment terms (14 Oct 2024), teacher policy (30 Jan 2026) | https://www.italki.com/ | partial: terms partly summarised; support pages 403 |
+| MentorX.me, home, how it works, discover | https://mentorx.me/ | full |
+| Trà Đá Mentor, home, services, team (published 8 Nov 2026) | https://www.tradamentor.com/ | full |
+| LinkedIn help, Learning help, professional community policies; Discord community pages | https://www.linkedin.com/help/linkedin , https://discord.com/community | partial |
+| Not read | MentorCruise (403), Superpeer (redirect to a bot check), Mentori (522), Meet Your Mentor (domain not found), Reddit (tool blocked), Facebook help (no content) | not read |

@@ -238,3 +238,17 @@ Images cut from the PDFs in this folder, kept in `work/pestel/figures/from-sourc
 | `jekabsone-2023-fig1-gdpr-challenges.png` | Fig. 1, The main challenges experienced by adult education institutions in offering online learning and teaching in the context of data protection | `Jekabsone_2023_GDPROnlineAdultEducation`, PDF p. 4 (`jekabsone-2023-gdpr-online-adult-education.pdf`) | the author's survey of adult education entities in Latvia | **Not stated in the PDF.** The journal lists the article as open access. Check before reuse | Legal |
 
 Not used: the AI-MC process figure in `Wang_2026_AIMCMatching` (the saved copy is a web print with no licence).
+
+## Competitor sources (opened 2026-11-20)
+Official platform pages read for [competitor analysis](../competitor-analysis.md). Type C (company or platform). They are the platforms' own statements, not independent evidence. Full list with read levels is in the Sources table of that page. Not read: MentorCruise, Superpeer, Mentori, Meet Your Mentor, Reddit, Facebook help.
+
+| Platform | Main pages | Read |
+|---|---|---|
+| ADPList | adplist.org (FAQ, become a mentor, terms, State of Mentorship 28 Oct 2026), help centre on Advance fees (18 Dec 2023) | full |
+| Codementor | codementor.io (how it works, apply, terms 31 Aug 2026), support.codementor.io | full |
+| Clarity.fm | clarity.fm (how it works, help, service fee, expert standards) | full, in a browser |
+| Preply | preply.com (how it works, teach, subscription, community guidelines) | full |
+| italki | italki.com (terms, payment terms, teacher policy, smart lessons) | partial |
+| MentorX.me | mentorx.me (how it works, discover) | full |
+| Trà Đá Mentor | tradamentor.com (services, team; published 8 Nov 2026) | full |
+
