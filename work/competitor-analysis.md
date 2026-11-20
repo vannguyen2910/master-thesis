@@ -3,7 +3,7 @@ type: "competitor-analysis"
 title: "Competitor analysis"
 stage: "Discover"
 status: "draft"
-summary: "Seven mentoring, tutoring and advice services read from their official pages against six criteria plus AI use, with five more named but not readable. Every finding links to the page it came from; gaps are marked unknown."
+summary: "Seven mentoring, tutoring and advice services read from official pages against six criteria plus AI use; a SWOT for the five most potential, a core-value checklist, and seven opportunities to win. Every finding links to its page; gaps are marked unknown."
 takeaways:
   - "The exposé's belief that platforms are almost all single-domain is only partly supported: ADPList covers several fields and Preply lists over 100 subjects, but none of the pages read describes a matching model built for any domain."
   - "No page read states that experts get help to package or prepare a structured multi-session programme; this is the clearest gap, but it is an absence in pages read, not proof."
@@ -179,6 +179,91 @@ Answer to the decision (positioning and the gap), `inferred`:
 - Only two Vietnamese services could be read.
 - No competitor's actual match quality or retention is known.
 
+## SWOT for the five most potential competitors (AI draft)
+**How I picked the five (my choice; change it if you disagree).** I looked for services that (1) do the same job as your concept, helping a learner get help from someone more experienced, (2) were readable well enough to support a SWOT, and (3) speak to your levers: paid, longer than a few sessions, several fields, Vietnam. The five: **ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor.**
+- **Left out, and why:** italki (languages only, so it overlaps Preply); Clarity.fm (one-off business calls); MentorCruise, Superpeer, Mentori and Meet Your Mentor (could not be read, so a SWOT would be guesswork).
+- **MentorX.me is on the list with a warning.** It is the only readable Vietnamese service built around paid mentoring by professionals, but it shows signs of being early or partly demo content (see the caution above).
+
+**How to read the SWOT.** S and W are about the competitor itself. O and T are about its market. Each line is tagged `stated` (a page says it), `reported` (an independent page or a review site says it; reviews are not fact-checked) or `inferred` (my reading, not on a page). I did not invent figures. Where I found no independent source, I say so.
+
+### 1. ADPList
+| | |
+|---|---|
+| **Strengths** | **Scale:** 39K+ approved mentors, 595K+ members and a completed session in 160+ countries in 12 months, as of 19 November 2026 (`stated`, [stats](https://adplist.org/stats)). **Free to start**, with paid sessions optional (`stated`, [FAQ](https://adplist.org/faqs)). **Hand review of every mentor application** (`stated`, [become a mentor](https://adplist.org/become-a-mentor)). **Broad fields** and an AI note taker for sessions (`stated`, [home](https://adplist.org/), [terms](https://adplist.org/terms-and-conditions)). **Good ratings on Trustpilot:** 4.7 from 240 reviews, 82% five-star (`reported`, [Trustpilot](https://www.trustpilot.com/review/adplist.org); not fact-checked, and the company shows selected reviews on its home page). |
+| **Weaknesses** | **What people book is mostly career help:** its own top-five topics are resume and portfolio review, changing roles, design career path, general mentorship and mock interviews (`stated`, [stats](https://adplist.org/stats)). **Typical session is a single 30-minute call** (`stated`, same page). **Paid programmes are a minor path:** the paid "Advance" set pricing is documented in a 2023 article only (`stated`, [pricing](https://intercom.help/adplist-community/en/articles/8716971-adplist-advance-pricing)). **No stated help for experts to package or prepare a programme**; the method for suggesting mentors is not described (`unknown`). |
+| **Opportunities** | Move from free advice into paid sets and AI features it already has (`inferred`, from the pages above). A large member base to cross-sell to (`inferred`). |
+| **Threats** | Dependence on mentors who give time free: the earlier stakeholder-map note says it relies on volunteer mentors (`inferred`, see [stakeholder map](stakeholder-map.md)). A service that makes experts earn well could pull mentors away (`inferred`; no independent evidence found). |
+
+### 2. Preply
+| | |
+|---|---|
+| **Strengths** | **Money and scale:** a $150M Series D in January 2026, about $299M raised in total, a $1.2B valuation, EBITDA-positive over the past year, 100,000+ tutors in 180 countries, 90+ languages (`reported`, [Tech.eu, 21 Jan 2026](https://tech.eu/2026/01/21/ukrainian-founded-language-learning-edtech-preply-hits-12b-valuation-with-150m-series-d/), which repeats the company's announcement). **Built-in fit check:** a 25 or 50-minute trial lesson, free tutor switching or a full refund (`stated`, [how it works](https://preply.com/en/how-it-works)). **Long-term format:** subscriptions of 1 to 5 hours a week with a week of hours carried forward (`stated`, same page). **Easy entry for tutors:** no certification required, approval in 3 business days (`stated`, [teach](https://preply.com/en/teach)). |
+| **Weaknesses** | **Languages first:** it lists over 100 subjects, but language learning is the core (`stated`, [teach](https://preply.com/en/teach)). **A heavy cut from tutors:** 100% commission on a first trial lesson with a new student, then 33% falling to 18% (`stated`, same page). **Not about mentoring or career advice.** Matching rests on filters, intro videos and reviews; no quiz or recommendation engine on the pages read (`unknown`). |
+| **Opportunities** | The funding is to be spent on AI and data and on international growth (`reported`, Tech.eu), so it can add subjects and tools quickly (`inferred`). |
+| **Threats** | It already has tutors, learners and a subscription habit in 180 countries; a mentoring or tutoring entrant would meet that scale (`inferred`). |
+
+### 3. Codementor
+| | |
+|---|---|
+| **Strengths** | **Vetted experts:** a strict application, ID and payment verification, real names (`stated`, [apply](https://www.codementor.io/mentor/apply), [terms](https://www.codementor.io/terms)). **Several ways to help:** instant help, scheduled sessions, long-term mentorship, code reviews, a Pro plan and a Students Program (`stated`, [how it works](https://www.codementor.io/howitworks/mentorship), [terms](https://www.codementor.io/terms)). **Current:** terms modified 31 August 2026 (`stated`). |
+| **Weaknesses** | **One field:** software and data (`stated`, [home](https://www.codementor.io/)). **Reviews are middling:** Trustpilot 3.6 from 221 reviews, with 84% five-star and 10% one-star, only 2 reviews in the last 12 months, and one March 2026 review saying many mentors were unfit for the request (`reported`, [Trustpilot](https://www.trustpilot.com/review/codementor.io); not fact-checked; one reviewer's view). **Pricing is per minute with a service fee of unknown size** and a mentor fee of 13% to 22% (`stated`, help articles marked "Edited 2 years ago"). |
+| **Opportunities** | Pro plan matching and long-term mentorship are in place to build on (`stated`). |
+| **Threats** | `unknown`. I found no independent source on its market threats. |
+
+### 4. MentorX.me (Vietnam)
+| | |
+|---|---|
+| **Strengths** | **Built for Vietnamese mentors and VND:** prices in VND, a fixed 10% platform fee, weekly payout to a VND bank account (`stated`, [how it works](https://mentorx.me/how-it-works)). **Several products in one:** communities, 1-on-1 sessions, memberships and self-paced courses (`stated`, same page). **14-day free trial** (`stated`, [discover](https://mentorx.me/discover)). |
+| **Weaknesses** | **Looks early-stage:** the footer says "Build v0.1 (Phase 0)" while the header says "v1.2 · beta", and one listed owner also appears in a "worked example" (`stated`, observed on the pages; whether listings are real: `unknown`). **No stated vetting, ID checks or AI.** Who the learners are: `unknown`. |
+| **Opportunities** | Cashless payments are mainstream in Vietnam (about 28 times GDP in 2025) and many people hold payment accounts, so a local payment rail is feasible (`inferred`; see [Economic](pestel/economic.md)). |
+| **Threats** | Data and tax rules for platforms that handle payments, such as Decree 117 and the personal data law (`inferred`; whether they apply to mentoring is `unknown`; see [Legal](pestel/legal.md)). No independent coverage of it was found. |
+
+### 5. Trà Đá Mentor (Vietnam)
+| | |
+|---|---|
+| **Strengths** | **Structured programmes with follow-up:** a mentoring plan, a "buddy" check in week 4, a final evaluation in week 9 and a completion certificate (`stated`, [services](https://www.tradamentor.com/dich-vu)). **Access support:** 25 scholarship places across the four levels (`stated`, same page). **Community and claims:** 80 mentors, 300+ mentees, 15,000 community members and an NPS of 8.6/10, all its own claims with no survey base shown (`stated`, [home](https://www.tradamentor.com/)). A registered social enterprise (`stated`). |
+| **Weaknesses** | **Students only:** high-school and university students; professionals are not mentioned as learners (`stated`). **Small and fixed capacity:** 80 mentors and application-based intake (`stated`). **Page inconsistencies:** programme titles in weeks, durations in months (`stated`, observed). **No AI stated.** Mentor pay and vetting steps: `unknown`. |
+| **Opportunities** | A trusted student brand that could extend to young professionals (`inferred`; no source says it plans to). |
+| **Threats** | It relies on scholarships and a donor-style model for access (`inferred` from the scholarship places; its funding model is `unknown`). No independent coverage found. |
+
+## Core-value checklist (table comparison)
+Each row is a core value or feature a mentee or expert might choose a service for. **Yes** = a page I read states it. **No** = not stated on the pages read (not proof that it is absent). **?** = the pages were unclear or conflicting. Figures are the platforms' own unless marked.
+
+| Core value | ADPList | Preply | Codementor | MentorX.me | Trà Đá |
+|---|---|---|---|---|---|
+| Free to start for learners | Yes | No | No (sessions are paid) | Yes, a free tier and a 14-day trial | No |
+| Paid 1:1 sessions | Yes (optional) | Yes | Yes | Yes | Yes |
+| Subscription or membership | No | Yes | Yes (Pro plan) | Yes | No |
+| Multi-session programme or package | Yes (2023 article) | Yes (subscription) | Yes (long-term option) | Yes (examples) | Yes |
+| More than one field | Yes | Yes (100+ subjects) | No | Yes | Yes (life mentoring) |
+| Expert vetting stated | Yes (by hand) | Yes (team review) | Yes (vetting and ID) | No | ? (quality system, steps unknown) |
+| Ratings or reviews | Yes | Yes | Yes | Yes | Testimonials only |
+| Trial or satisfaction guarantee | Free to start | Yes | No | Yes (trial) | No |
+| Matching uses the learner's stated goals | Yes (onboarding answers) | No (filters and a trial) | Yes (learner describes the need) | No (browse and slots) | Yes (application and interview) |
+| Help for experts to package or prepare an offer | No | No | No | Tools to set tiers and prices | ? (mentors "trained") |
+| AI features | Yes (note taker) | Yes (tutoring co-pilot, per the funding article) | No | No | No |
+| Local currency and language for Vietnam | No | No | No | Yes | Yes |
+| Platform cut from the expert | 10% (2023) | 100% on a first trial, then 33% to 18% | 13% to 22% | 10% | ? |
+| Progress or follow-up for the learner | Session notes (AI) | Lesson insights | No | No | Yes |
+| **Count of Yes (of 13 yes/no rows)** | 9 | 9 | 6 | 8 | 6 |
+
+Reading it: the row "Help for experts to package or prepare an offer" has no clear Yes for any of the five, which is the same gap flagged in Patterns. The row for AI is Yes only for ADPList and Preply. The Vietnam row is Yes only for the two local services. The Yes count is a crude tally, not a ranking of quality: it skips the fee row, counts only cells that say Yes, and does not count "Testimonials only", "Free to start" under the trial row, or "Tools".
+
+## Opportunities to win (AI draft, `inferred`, to be tested)
+Ranked by my judgement of how well the evidence supports it and how reachable it looks. None is proven; each says how to test it.
+
+| # | Opportunity | Evidence (and its limit) | Test with |
+|---|---|---|---|
+| 1 | **Help experts prepare a structured, multi-session programme, across fields.** | No page among the five states help to package or prepare an offer. ADPList's own booking data is mostly short career-advice sessions. Trà Đá shows structured programmes sell, but only for students and by its own claims. | Mentor interviews (T1.1, RQ3); survey Q6 and Q7 on mentoring versus a class |
+| 2 | **Serve working professionals in Vietnam with structured mentoring in VND.** | Trà Đá states students as its learners; MentorX.me's learners are unknown; Mentori could not be read. Both local services use VND. | Survey (country, career stage); interviews with Vietnamese participants (T7.1) |
+| 3 | **Check the fit before the first paid commitment.** | Preply's trial lesson, free switching and refund are its stated answer to fit risk. ADPList suggests mentors from onboarding answers but does not state how. No page says matching on expectations, level and format is done before booking. | Interviews on what made a past match fit or not (T3.1, T3.2, RQ4); concept test of a match step |
+| 4 | **Show credibility for experts who are not teachers.** | Preply says no certification is needed; Codementor vets strictly; ADPList reviews by hand with a 5-year rule; one Codementor reviewer questions mentor fit (anecdote). No page shows how a non-teacher's ability to help is shown to the learner. | Survey Q23 on trust signals; interviews (T2.1) |
+| 5 | **Publish relationship length and outcomes.** | Nobody among the five gives retention data; Preply has one 58-month testimonial; ADPList counts completed sessions. A service that measures how long relationships last could use that as proof. | Retrospective interview questions (T3.3, RQ4) |
+| 6 | **Use AI to ease the expert's preparation, not only the session.** | ADPList and Preply use AI around sessions and tutoring; none of the five states AI for packaging an expert's knowledge. | Mentor interviews; concept test (T5.1) |
+| 7 | **Fair, clear expert earnings.** | Fees run from 10% to 33% (100% on a first Preply trial). A clear, lower or tiered cut could attract experts, but it is easy to copy and weak as the only edge. | Pricing work (decision [D4](../insights/decisions/D4.md)); mentor interviews; survey Q26 to Q28 for the learner side |
+
+**Cautions.** (1) Opportunity 2 depends on two Vietnamese services that could not be read (Mentori, Meet Your Mentor) and one that looks early (MentorX.me). (2) Reviews on Trustpilot are not fact-checked, and the Codementor point rests on one review. (3) Whether Vietnam's data and platform tax rules apply to a mentoring service is `unknown` ([Legal](pestel/legal.md)). (4) Nothing here tests what your own learners want; the survey and interviews do.
+
 ## Sources opened (accessed 2026-11-20)
 Read level: full = the page text was read; partial = part only. Format for the paper to be completed in APA when you write it.
 
@@ -193,3 +278,6 @@ Read level: full = the page text was read; partial = part only. Format for the p
 | Trà Đá Mentor, home, services, team (published 8 Nov 2026) | https://www.tradamentor.com/ | full |
 | LinkedIn help, Learning help, professional community policies; Discord community pages | https://www.linkedin.com/help/linkedin , https://discord.com/community | partial |
 | Not read | MentorCruise (403), Superpeer (redirect to a bot check), Mentori (522), Meet Your Mentor (domain not found), Reddit (tool blocked), Facebook help (no content) | not read |
+| ADPList stats (19 Nov 2026) and its help-centre no-show collection | https://adplist.org/stats , https://intercom.help/adplist-community/en/collections/10445431-no-shows-and-blocking-a-mentee | full |
+| Tech.eu, Preply Series D (21 Jan 2026), a news report repeating the company's announcement | https://tech.eu/2026/01/21/ukrainian-founded-language-learning-edtech-preply-hits-12b-valuation-with-150m-series-d/ | full |
+| Trustpilot, ADPList and Codementor review pages (accessed 2026-11-20; reviews are not fact-checked) | https://www.trustpilot.com/review/adplist.org , https://www.trustpilot.com/review/codementor.io | partial (summary and first reviews) |
