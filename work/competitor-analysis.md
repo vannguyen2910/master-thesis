@@ -7,7 +7,7 @@ summary: "Seven mentoring, tutoring and advice services read from their official
 takeaways:
   - "The exposé's belief that platforms are almost all single-domain is only partly supported: ADPList covers several fields and Preply lists over 100 subjects, but none of the pages read describes a matching model built for any domain."
   - "No page read states that experts get help to package or prepare a structured multi-session programme; this is the clearest gap, but it is an absence in pages read, not proof."
-  - "Deeper, multi-session formats already exist in pieces (Preply subscriptions, ADPList paid session sets, Trà Đá's 8-week programme), so the positioning has to be more specific than 'longer than a few sessions'."
+  - "Deeper, multi-session formats already exist in pieces (Preply subscriptions, ADPList paid session sets, Trà Đá's 1:1 mentoring programmes), so the positioning has to be more specific than 'longer than a few sessions'."
 supports: []
 ---
 *Discover, step 1.3. AI draft on 2026-11-20. Facts come only from pages opened on 2026-11-20 (links in each line and in the Sources table). A quote is kept under 12 words and only where a number or policy needs the exact wording. `stated` means the page says it, `unknown` means not found or page not readable, `inferred` means my reading and not on a page. The owner verifies and decides.*
@@ -59,7 +59,7 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 ### Codementor
 - **Domain:** software and data: programming languages, AI and data, tools and services; also mock interviews, pair programming and code review ([home](https://www.codementor.io/)).
 - **Matching:** the learner describes what they need, then chooses instant help, a scheduled session or a long-term mentor ([how it works](https://www.codementor.io/howitworks/mentorship)). A Pro plan adds "auto mentor matching" and featured requests ([terms](https://www.codementor.io/terms), modified 31 August 2026). The matching method itself: `unknown`.
-- **Pricing:** mentors set their own rates; a help article gives "$8 - $15 for every 15 minutes" for new mentors and "$15 - $30" for some experienced ones, minimum 15 minutes, plus a service fee of unknown amount ([cost](https://support.codementor.io/en/articles/4222721)). Pro plan price: `unknown`. Mentor side: a platform fee "from 13% to 22%" depending on the mentor's weekly activity ([fee](https://support.codementor.io/en/articles/4226113)); weekly payouts ([payouts](https://support.codementor.io/en/categories/968577-payouts)).
+- **Pricing (the help articles are marked "Edited 2 years ago" on 2026-11-20, so the figures may be old):** mentors set their own rates; a help article gives "$8 - $15 for every 15 minutes" for new mentors and "$15 - $30" for some experienced ones, minimum 15 minutes, plus a service fee of unknown amount ([cost](https://support.codementor.io/en/articles/4222721)). Pro plan price: `unknown`. Mentor side: a platform fee "from 13% to 22%" depending on the mentor's weekly activity ([fee](https://support.codementor.io/en/articles/4226113)); weekly payouts ([payouts](https://support.codementor.io/en/categories/968577-payouts)).
 - **Trust:** a strict application and vetting process, with applications reviewed in about 1 to 2 weeks ([apply](https://www.codementor.io/mentor/apply), [help](https://support.codementor.io/en/articles/4224001)); ID and payment verification required; real names and photos ([terms](https://www.codementor.io/terms)). Disputes are handled case by case, with no stated money-back guarantee.
 - **Onboarding:** application form, tips to strengthen a profile, set your own rate and schedule. Help to package an offer: `unknown`.
 - **Long-term:** a long-term mentorship option, a Pro subscription (monthly or quarterly), freelance jobs and code reviews, and a Students Program ([how it works](https://www.codementor.io/howitworks/mentorship), [terms](https://www.codementor.io/terms)).
@@ -101,15 +101,15 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 - **Onboarding:** sign-up with one email; mentors set tiers, prices and gating; training beyond that: `unknown`.
 - **Long-term:** monthly or yearly memberships, per-booking offers, self-paced courses and community feeds.
 - **AI:** none described: `unknown`.
-- **Caution:** the footer reads "Build v0.1 (Phase 0)" while the header reads "v1.2 · beta", and one listed community looks like a test entry. Whether the member figures are live: `unknown`.
+- **Caution (found in the check on 2026-11-20):** the "worked example" mentor Linh Tran, with her community Product Makers Vietnam, on the how-it-works page also appears as a live community owner on the discover page. So some listings and prices may be demo content. The footer reads "Build v0.1 (Phase 0)" while the header reads "v1.2 · beta", and one listed community looks like a test entry. Whether the member figures are live: `unknown`.
 
 ### Trà Đá Mentor (Vietnam)
 - **Domain:** life mentoring: career orientation and personal development for high-school and university students ([home](https://www.tradamentor.com/), [services](https://www.tradamentor.com/dich-vu)). Working professionals as learners: not mentioned.
 - **Matching:** the mentee applies with a form; the mentor interviews the mentee; criteria: `unknown`.
-- **Pricing:** per person: 8-week 1:1 mentoring 1,299,000 VND; 4-week 1:1 899,000 VND; group mentoring 399,000 VND for three 90-minute sessions; a mentee community 499,000 VND. Some places carry scholarships of 25% to 100%. Mentor side: `unknown`.
-- **Trust:** a "mentoring quality management system" (details unknown), progress tracking, an end-of-programme evaluation, a "buddy" check at week 4, and mentor credentials shown on the team page; independent verification: `unknown`.
+- **Pricing (checked on the page on 2026-11-20):** per person: a 1:1 programme titled "8 tuần" (8 weeks) at 1,299,000 VND, whose duration line reads "8 tháng" (8 months); a 1:1 programme titled "4 buổi" (4 sessions) at 899,000 VND, duration "4 tháng" (4 months); group mentoring 1:2 at 399,000 VND, "2 buổi (2h/buổi)" (2 sessions of 2 hours); a mentee community at 499,000 VND, also "2 buổi (2h/buổi)" in a group of 5, with 4 masterclasses and group assignments. The page contradicts itself on the 1:1 durations (weeks in the title, months in the duration line). Scholarship places: 3 at 100%, 5 at 75%, 5 at 50%, 7 at 25%. Mentor side: `unknown`.
+- **Trust:** a "mentoring quality management system" (details unknown), progress tracking, an end-of-programme evaluation in week 9 (checked), a "buddy" check at week 4 (not rechecked), and mentor credentials shown on the team page; independent verification: `unknown`.
 - **Onboarding:** the page says mentors are trained and have a mentor community; the training content and application criteria: `unknown`.
-- **Long-term:** a structured 8-week programme with week-by-week steps, plus a community with masterclasses.
+- **Long-term:** structured 1:1 programmes with step-by-step timelines (length unclear, see above), plus a community with masterclasses.
 - **AI:** none mentioned: `unknown`.
 - Own claims (page published 8 November 2026): 80 mentors, 300+ mentees, an NPS of 8.6/10 with no survey base shown.
 
@@ -119,14 +119,29 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 - **Reddit and Facebook groups:** `unknown`. The fetch tool could not open Reddit, and Facebook's help page returned no content.
 
 ## Evidence (verified)
-*Owner step. Check a sample of the lines above against the pages and write the error rate here before using them in the paper.*
+**Sample check on 2026-11-20, done by the assistant directly against the pages, before the owner's check.** Pages were opened in a browser and searched for the exact figures. The owner should still check a sample before the paper.
+
+| Claim checked | Result |
+|---|---|
+| ADPList: 10% platform fee, 3.9% + 30c card fee, article dated 18 Dec 2023 | Correct |
+| Preply: commission 100% on a first trial, then 33% down to 18%; over 100 subjects; no specific certification; approval in 3 business days | Correct (the commission text sits in a collapsed FAQ, in the page source) |
+| Clarity: 15% service fee; seven expert standards | Correct |
+| Codementor: platform fee 13% to 22%; $8 to $15 and $15 to $30 per 15 minutes | Correct. New caveat: both articles are marked "Edited 2 years ago" |
+| MentorX.me: 10% fee, weekly payout, community prices 200,000 to 490,000 VND a month | Correct as written, but some listings may be demo content (see the caution above) |
+| ADPList State of Mentorship: 3,000 journals, 28 Oct 2026, resume 21.8%, breaking in 20.5%, interviews 19.8%, visa 14.7%, AI tools 13.5% | Correct |
+| Trà Đá: four prices (1,299,000, 899,000, 399,000, 499,000 VND) and scholarship places | Correct |
+| Trà Đá: programme lengths and session counts | **Four errors in the first draft**: "8-week" and "4-week" (the page says 8 months and 4 months in the duration line, and the page contradicts itself), group mentoring "three 90-minute sessions" (the page says 2 sessions of 2 hours), and the mentee community "permanent" (the page says 2 sessions of 2 hours, a group of 5). Corrected above |
+
+**Error rate:** about 4 wrong out of about 29 single claims checked (roughly 14%), all in one source: the Vietnamese-language Trà Đá page, where the first reading came from a tool that summarises pages. Claims from English pages matched in every case checked.
+
+**What is not yet verified:** the rest of the findings. The Trà Đá and MentorX.me lines not listed above, italki (parts of its terms were summarised and its support pages were blocked), the Codementor terms details and every "unknown" are unchecked. Treat anything not in the table as unverified until you or I check it.
 
 ## Patterns (AI draft, `inferred`)
 1. **Domain scope.** ADPList spans several professional fields and Preply lists over 100 subjects, so "almost all single-domain" from the exposé is only partly supported. What none of the pages read describes is a matching approach designed to work across very different kinds of expertise. This counts against the exposé's wording, so the exposé sentence may need softening.
 2. **Pricing is set by the expert or the programme, and the platform takes a cut.** Per-minute (Codementor, Clarity), per-lesson plus subscription (Preply), credits (italki), free to start with some paid sets (ADPList), community memberships (MentorX), fixed programme prices (Trà Đá). Platform cuts stated: Clarity 15%, ADPList 10% (2023 article), MentorX 10%, Codementor 13% to 22%, Preply 33% down to 18% after a 100% first-lesson commission; italki amount unknown. This feeds the pricing work (decision [D4](../insights/decisions/D4.md)).
 3. **Trust is built from vetting, reviews and refund rules.** All platforms read use a mix. Only italki states ID verification through a third party; Codementor states ID and payment verification. Nothing read tests whether an expert can mentor.
 4. **Expert onboarding is about getting listed, not about preparing a programme.** Pages describe applications, profile tips and communities. None states help to package or structure a multi-session offer (`unknown` on pages read). This is the clearest gap, but it rests on absence.
-5. **Longer relationships exist, in different forms.** Preply subscriptions (1 to 5 hours a week), ADPList paid session sets, Codementor long-term mentorship and Pro, italki packages within six months, Trà Đá's 8-week programme, MentorX memberships and courses. No page gives retention data; the only length figure is a Preply testimonial. So "mentors are mostly one-off sessions" is not proven for every platform: ADPList's journals suggest it for ADPList's free sessions only.
+5. **Longer relationships exist, in different forms.** Preply subscriptions (1 to 5 hours a week), ADPList paid session sets, Codementor long-term mentorship and Pro, italki packages within six months, Trà Đá's 1:1 programmes (length unclear on the page), MentorX memberships and courses. No page gives retention data; the only length figure is a Preply testimonial. So "mentors are mostly one-off sessions" is not proven for every platform: ADPList's journals suggest it for ADPList's free sessions only.
 6. **What people book is mostly career help.** In ADPList's own tagged sample, resume and profile, breaking in and interviews are about 21.8%, 20.5% and 19.8% of journals. This supports your observation in the Lean UX Canvas, as one platform's directional sample.
 7. **AI is used around the session, not for matching, on the pages read.** ADPList (note taker) and italki (summaries, exercises) state AI features; matching by AI: `unknown` on all.
 8. **Vietnam.** The two readable Vietnamese services differ: Trà Đá sells fixed programmes to students with scholarship places; MentorX sells communities and sessions from Vietnamese mentors with a 10% fee. Mentori and Meet Your Mentor could not be read, so the Vietnam picture is incomplete.
