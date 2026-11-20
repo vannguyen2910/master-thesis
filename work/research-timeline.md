@@ -12,7 +12,7 @@ supports: []
 **Market scope:** Global across domains, with Vietnam as the lens (decision [D1](../insights/decisions/D1.md), 2026-11-03; supervisor confirmation still needed)
 **Process:** Discovery → Define → Develop → Delivery → Reflection → Paper writing
 **Submission deadline:** **28 March 2027**
-**Last updated:** 2026-11-12
+**Last updated:** 2026-11-20
 
 > **How to use this file**
 > - Change `Status` as you go: `⬜ Not started` → `🟨 In progress` → `✅ Done` (or `⏸ Blocked`).
@@ -244,7 +244,13 @@ Files: [survey card](survey/index.md), [plan](survey/plan.md), [questionnaire](s
 
 ## Next action
 
-**→ Pilot the survey with 3 to 5 people (16 – 18 Nov), add the contact email and the thank-you link in Qualtrics, get the ethics confirmation in writing, then launch. Start recruiting interview participants at the same time, since that is overdue (1.4).**
+**→ Get the survey ready to publish: run the pilot with 3 to 5 people (it was planned for 16 – 18 Nov and has not been done), add the contact email and the thank-you link with an interview-invite form in Qualtrics, and get the ethics confirmation in writing. Then publish and start distribution (plan in [survey/launch.md](survey/launch.md), part 4). In parallel, start recruiting interview participants, which is overdue (1.4).**
+
+Then, in this order:
+1. Check a sample of the competitor analysis yourself (1.3) and decide whether the five competitors and the seven opportunities hold.
+2. Close 1.1: the ranked top findings and the "so what" for each output.
+3. Re-plan Discovery: its window ends 29 Nov, and 1.2, 1.3, 1.4 and 1.5 are still open.
+4. Open decisions to revisit after the survey and interviews: [D2](../insights/decisions/D2.md) courses, [D3](../insights/decisions/D3.md) first domain, [D4](../insights/decisions/D4.md) pricing, [D5](../insights/decisions/D5.md) paid recruitment.
 
 Update this line every time you finish something.
 
