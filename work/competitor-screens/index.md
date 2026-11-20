@@ -35,10 +35,10 @@ Feature names are my proposal; change them before capturing. `W` = web, `M` = mo
 | # | Feature | What the screen should show | ADPList | Preply | Codementor | MentorX.me | Trà Đá |
 |---|---|---|---|---|---|---|---|
 | 1 | Value proposition | Home page above the fold: who it is for and what it promises | ☐ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M |
-| 2 | Pricing and fees | What the learner pays and any plan or subscription | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 2 | Pricing and fees | What the learner pays and any plan or subscription | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M |
 | 3 | Mentor search and filters | The list, the filters, how results are ordered | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M |
 | 4 | Mentor profile | Bio, price, reviews, badges, verification, AI mention | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 5 | Sign-up and onboarding (mentee) | Questions asked at the start; any matching quiz | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 5 | Sign-up and onboarding (mentee) | Questions asked at the start; any matching quiz | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M |
 | 6 | Request or match | How a mentee asks or is suggested a mentor | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 7 | Booking and scheduling | Choosing a slot, session or plan | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 8 | Chat and session room | Messaging, video room, notes, whiteboard, recording | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
@@ -109,6 +109,8 @@ Drop files in this folder. Start with the feature number so the report shows the
 | 04-profile-preply-web.png | 4 Mentor profile | Preply | Web | https://preply.com/en/tutor/1234893 | 2026-11-20 | AI | One tutor profile: $52 per 50-min lesson, 25 reviews, 1020 lessons, "Professional Tutor" verified-certificate line, trial-lesson button, "usually responds in 9 hrs". Real person, not blurred |
 | 11-mentor-signup-adplist-web.png | 11 Mentor side: sign-up | ADPList | Web | https://adplist.org/become-a-mentor | 2026-11-20 | AI | Application is reviewed by hand; page asks for 5+ years of experience and past mentoring. The video panel on the left is grey, a capture artefact |
 | 11-mentor-signup-codementor-web.png | 11 Mentor side: sign-up | Codementor | Web | https://www.codementor.io/mentor/apply | 2026-11-20 | AI | "Set your own rate", live 1:1 mentorship plus freelance projects, 5000+ vetted mentors |
+| 02-pricing-mentorx-web.png | 2 Pricing and fees | MentorX.me | Web | https://mentorx.me/how-it-works | 2026-11-20 | AI | Business-model page: four money rails (tiers, offers, courses, library), a Free / Premium / VIP example (₫0, ₫490k, ₫2.9M a month) and seven offer types. The page labels its numbers "Illustrative"; every mentor sets their own prices. Top of the page only, the booking steps below were cut off |
+| 05-signup-mentorx-web.png | 5 Sign-up and onboarding | MentorX.me | Web | https://mentorx.me/signup | 2026-11-20 | AI | "Create your account": email only, "No password needed", a sign-in link by email, or Continue with Google. Nothing was entered |
 
 ### Rules for every screenshot
 1. **No real people.** Mentor names, photos and reviews are personal data. Crop or blur them, or capture your own profile. If a file shows a real person, I stop and ask (AGENTS rule 6).
@@ -118,7 +120,7 @@ Drop files in this folder. Start with the feature number so the report shows the
 
 ### Not captured, and why
 - **Codementor pricing and search** (`/pricing`, `/mentors`): the site returned a blank error page ("Please email us"). I did not work around it. The owner can capture them in a normal browser.
-- **ADPList pricing and MentorX.me pricing:** the addresses I tried return 404, so no pricing page was found there (`unknown`, not proof that none exists).
+- **ADPList pricing:** the address I tried returns 404, so no pricing page was found (`unknown`, not proof that none exists). MentorX.me's pricing is on its how-it-works page, captured above.
 - **Row 3 (search):** captured for ADPList, Preply and MentorX.me. Real mentors are visible and not blurred, as the owner decided. Codementor was blocked; Trà Đá has no such page.
 - **Row 4 (mentor profile):** captured for ADPList and Preply, one profile each, picked from the search pages. MentorX.me has no public mentor profile I could find from the pages read (`unknown`); Codementor is blocked; Trà Đá has none.
 - **Trà Đá search and profile:** no such pages found on the public site.
