@@ -8,7 +8,7 @@ takeaways:
   - ""
 supports: []
 ---
-*Discover, step 1.3. AI draft on 2026-11-20. Web captures of rows 1 and 2 done on 2026-11-20; row 3 done for three products, row 4 not yet; mobile and logged-in rows are the owner's. Screens are evidence for [competitor analysis](../competitor-analysis.md) and inspiration for wireframes. Internal use only (see Source and limits).*
+*Discover, step 1.3. AI draft on 2026-11-20. Web captures of rows 1 and 2 done on 2026-11-20; rows 3 and 4 done for the products that have public pages; mobile and logged-in rows are the owner's. Screens are evidence for [competitor analysis](../competitor-analysis.md) and inspiration for wireframes. Internal use only (see Source and limits).*
 
 *Feeds research questions: Main question (positioning), T3.4 (matching), T7.2 (pricing), RQ1. Same as the competitor analysis. See [Research questions](../research-questions.md).*
 
@@ -37,7 +37,7 @@ Feature names are my proposal; change them before capturing. `W` = web, `M` = mo
 | 1 | Value proposition | Home page above the fold: who it is for and what it promises | ☐ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M |
 | 2 | Pricing and fees | What the learner pays and any plan or subscription | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 3 | Mentor search and filters | The list, the filters, how results are ordered | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M |
-| 4 | Mentor profile | Bio, price, reviews, badges, verification, AI mention | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 4 | Mentor profile | Bio, price, reviews, badges, verification, AI mention | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 5 | Sign-up and onboarding (mentee) | Questions asked at the start; any matching quiz | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 6 | Request or match | How a mentee asks or is suggested a mentor | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 | 7 | Booking and scheduling | Choosing a slot, session or plan | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
@@ -64,6 +64,8 @@ Drop files in this folder. Start with the feature number so the report shows the
 | 03-search-adplist-web.png | 3 Mentor search and filters | ADPList | Web | https://adplist.org/mentors | 2026-11-20 | AI | Explore page: search box, Filters, category chips, mentor cards; header says free 1:1 sessions. Shows real mentors, not blurred (owner's call) |
 | 03-search-preply-web.png | 3 Mentor search and filters | Preply | Web | https://preply.com/en/online/english-tutors | 2026-11-20 | AI | Landing for English tutors: a short questions prompt before the list, "Show 47,448 tutors". It is a landing page, not the results list |
 | 03-search-mentorx-web.png | 3 Mentor search and filters | MentorX.me | Web | https://mentorx.me/discover | 2026-11-20 | AI | Discover page: search for communities or mentors, 16 communities with prices; includes a test-looking community "pentest-198734-wtest" |
+| 04-profile-adplist-web.png | 4 Mentor profile | ADPList | Web | https://adplist.org/mentors/adesh-bhansali | 2026-11-20 | AI | One profile: bio, expertise, languages, 25 reviews, 95 sessions, booking slots with "Book Session". No price shown; the search page says free 1:1 sessions. Real person, not blurred |
+| 04-profile-preply-web.png | 4 Mentor profile | Preply | Web | https://preply.com/en/tutor/1234893 | 2026-11-20 | AI | One tutor profile: $52 per 50-min lesson, 25 reviews, 1020 lessons, "Professional Tutor" verified-certificate line, trial-lesson button, "usually responds in 9 hrs". Real person, not blurred |
 
 ### Rules for every screenshot
 1. **No real people.** Mentor names, photos and reviews are personal data. Crop or blur them, or capture your own profile. If a file shows a real person, I stop and ask (AGENTS rule 6).
@@ -75,7 +77,7 @@ Drop files in this folder. Start with the feature number so the report shows the
 - **Codementor pricing and search** (`/pricing`, `/mentors`): the site returned a blank error page ("Please email us"). I did not work around it. The owner can capture them in a normal browser.
 - **ADPList pricing and MentorX.me pricing:** the addresses I tried return 404, so no pricing page was found there (`unknown`, not proof that none exists).
 - **Row 3 (search):** captured for ADPList, Preply and MentorX.me. Real mentors are visible and not blurred, as the owner decided. Codementor was blocked; Trà Đá has no such page.
-- **Row 4 (mentor profile):** not captured yet; it needs a click into one real mentor's profile.
+- **Row 4 (mentor profile):** captured for ADPList and Preply, one profile each, picked from the search pages. MentorX.me has no public mentor profile I could find from the pages read (`unknown`); Codementor is blocked; Trà Đá has none.
 - **Trà Đá search and profile:** no such pages found on the public site.
 - **Rows 5 to 11 and all mobile:** the owner's.
 - **Both Preply and Codementor show a cookie banner, and MentorX.me an install prompt**, which I left in rather than hide.
