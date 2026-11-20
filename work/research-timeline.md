@@ -93,7 +93,7 @@ Draft: [Lean UX Canvas](lean-ux-canvas.md).
 Draft: [Competitor analysis](competitor-analysis.md).
 - [x] Pick 6 to 8 competitors: ADPList, Preply, italki, Codementor, MentorCruise, Superpeer, Clarity.fm, plus Vietnam-local players found by search (MentorX.me, Trà Đá Mentor, Mentori, Meet Your Mentor)
 - [x] Compare on domain scope, matching approach, pricing, trust mechanisms, mentor onboarding and long-term engagement (plus AI use): seven services read from official pages; MentorCruise, Superpeer, Mentori and Meet Your Mentor could not be read
-- [x] Verify a sample of the findings against the pages: done 2026-11-20 by the assistant in two rounds on about 70 claims: 5 wrong in fact and 4 with a wrong page or source, all corrected. The owner's own check and the unchecked findings remain
+- [x] Verify a sample of the findings against the pages: done 2026-11-20 by the assistant in four rounds on about 200 claims: 7 wrong in fact, 2 drifted sample prices and 6 with a wrong page or source, all corrected. The owner's own check, the patterns and insights, and the unread sites remain
 - [ ] Re-run with the competitors that the survey (Q9, Q11 and Q12) actually names, and add courses if decision D2 brings them in
 - [x] SWOT for five competitors (ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor; owner confirmed the five on 2026-11-20), a core-value checklist table and seven opportunities to win, drafted from pages read; sample-checked on 2026-11-20 (about 26 claims, 2 wrong, corrected)
 - [ ] Identify the gap: a first draft is in the analysis, from pages read only; the opportunities need testing with the survey and interviews
