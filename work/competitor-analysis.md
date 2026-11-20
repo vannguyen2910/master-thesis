@@ -180,7 +180,7 @@ Answer to the decision (positioning and the gap), `inferred`:
 - No competitor's actual match quality or retention is known.
 
 ## SWOT for the five most potential competitors (AI draft)
-**How I picked the five (my choice; change it if you disagree).** I looked for services that (1) do the same job as your concept, helping a learner get help from someone more experienced, (2) were readable well enough to support a SWOT, and (3) speak to your levers: paid, longer than a few sessions, several fields, Vietnam. The five: **ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor.**
+**How I picked the five (my choice; change it if you disagree).** I looked for services that (1) do the same job as your concept, helping a learner get help from someone more experienced, (2) were readable well enough to support a SWOT, and (3) speak to your levers: paid, longer than a few sessions, several fields, Vietnam. The five: **ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor.** Confirmed by the owner on 2026-11-20.
 - **Left out, and why:** italki (languages only, so it overlaps Preply); Clarity.fm (one-off business calls); MentorCruise, Superpeer, Mentori and Meet Your Mentor (could not be read, so a SWOT would be guesswork).
 - **MentorX.me is on the list with a warning.** It is the only readable Vietnamese service built around paid mentoring by professionals, but it shows signs of being early or partly demo content (see the caution above).
 
