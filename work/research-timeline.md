@@ -95,7 +95,7 @@ Draft: [Competitor analysis](competitor-analysis.md).
 - [x] Compare on domain scope, matching approach, pricing, trust mechanisms, mentor onboarding and long-term engagement (plus AI use): seven services read from official pages; MentorCruise, Superpeer, Mentori and Meet Your Mentor could not be read
 - [x] Verify a sample of the findings against the pages: done 2026-11-20 by the assistant in two rounds on about 70 claims: 5 wrong in fact and 4 with a wrong page or source, all corrected. The owner's own check and the unchecked findings remain
 - [ ] Re-run with the competitors that the survey (Q9, Q11 and Q12) actually names, and add courses if decision D2 brings them in
-- [x] SWOT for five competitors (ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor; owner confirmed the five on 2026-11-20), a core-value checklist table and seven opportunities to win, drafted from pages read; not yet sample-checked
+- [x] SWOT for five competitors (ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor; owner confirmed the five on 2026-11-20), a core-value checklist table and seven opportunities to win, drafted from pages read; sample-checked on 2026-11-20 (about 26 claims, 2 wrong, corrected)
 - [ ] Identify the gap: a first draft is in the analysis, from pages read only; the opportunities need testing with the survey and interviews
 - **Output:** Comparison matrix, positioning map, gap statement
 - **Notes:** Started 2026-11-20, behind the 2 – 8 Nov plan. Pages read on 2026-11-20; evidence is what the platforms state, not outcomes. The survey is the way to test who people actually use.

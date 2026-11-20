@@ -145,7 +145,15 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 | Preply: 25 or 50 minute trial, free tutor switch or full refund, 58-month testimonial | Correct |
 | Codementor terms (31 Aug 2026): Pro plan with auto mentor matching, ID and payment verification, real names, case-by-case disputes, Students Program for up to two years, monthly or quarterly renewal | Correct |
 
-**Error rate, after both rounds:** about 70 single claims checked. 5 were wrong in fact (the 4 Trà Đá programme details and the italki "does not recommend" line), and 4 had the right fact but the wrong page or source (3 on Preply, 1 on italki Plus). That is about 7% wrong in fact and 13% with a flawed fact or citation. Claims on pages the tool read verbatim matched; the errors came from pages or sections the tool had summarised (the Vietnamese page and the part of italki's terms that was marked as a summary).
+| Round 3, the SWOT lines. ADPList: hand review of every application, 5+ years of experience, free to start, paid sessions optional, AI Journal in the terms, 39K+ mentors, 595K+ members, 30-minute median | Correct |
+| Round 3. ADPList "relies on volunteer mentors" (carried over from the stakeholder map) | **Not supported.** The word is not on the become-a-mentor page or the FAQ. Corrected above, and the stakeholder map is flagged |
+| Round 3. Preply: $150M Series D, about $299M raised, $1.2B valuation, EBITDA-positive, 100,000+ tutors, 180 countries, 90+ languages; "Lesson Insights" and "Daily Exercises" | Correct |
+| Round 3. Codementor: strict application and vetting, "5000+ vetted" mentors; Trustpilot 3.6, 221 reviews | Correct |
+| Round 3. MentorX.me: "Build v0.1 (Phase 0)" in the footer, "v1.2 · beta" in the header, no stated vetting or platform AI | Correct (absences are on the three pages read) |
+| Round 3. Trà Đá: learners are high-school and university students and new graduates; registered as a social enterprise; completion certificate | Correct |
+| Round 3. Trà Đá: "25 scholarship places" | **Wrong.** 3 + 5 + 5 + 7 = 20. Corrected above |
+
+**Error rate, after three rounds:** about 96 single claims checked. 7 were wrong in fact (the 4 Trà Đá programme details, the italki "does not recommend" line, the "25" scholarship count, and the ADPList "volunteer mentors" line), and 4 had the right fact but the wrong page or source (3 on Preply, 1 on italki Plus). That is about 7% wrong in fact and 11% with a flawed fact or citation. Claims on pages the tool read verbatim matched; the errors came from pages or sections the tool had summarised (the Vietnamese page and the part of italki's terms that was marked as a summary).
 
 **What is still not verified:** findings not in the table, mainly the rest of the ADPList FAQ and become-a-mentor pages, Codementor's home page and help centre pages beyond those listed, MentorX.me's mentor-side and trust lines, LinkedIn and Discord, and every `unknown`. Treat these as unverified until checked. For the paper, check each number again at the time of citing, since pages change (two Trà Đá details already differed from the first reading).
 
@@ -192,7 +200,7 @@ Answer to the decision (positioning and the gap), `inferred`:
 | **Strengths** | **Scale:** 39K+ approved mentors, 595K+ members and a completed session in 160+ countries in 12 months, as of 19 November 2026 (`stated`, [stats](https://adplist.org/stats)). **Free to start**, with paid sessions optional (`stated`, [FAQ](https://adplist.org/faqs)). **Hand review of every mentor application** (`stated`, [become a mentor](https://adplist.org/become-a-mentor)). **Broad fields** and an AI note taker for sessions (`stated`, [home](https://adplist.org/), [terms](https://adplist.org/terms-and-conditions)). **Good ratings on Trustpilot:** 4.7 from 240 reviews, 82% five-star (`reported`, [Trustpilot](https://www.trustpilot.com/review/adplist.org); not fact-checked, and the company shows selected reviews on its home page). |
 | **Weaknesses** | **What people book is mostly career help:** its own top-five topics are resume and portfolio review, changing roles, design career path, general mentorship and mock interviews (`stated`, [stats](https://adplist.org/stats)). **Typical session is a single 30-minute call** (`stated`, same page). **Paid programmes are a minor path:** the paid "Advance" set pricing is documented in a 2023 article only (`stated`, [pricing](https://intercom.help/adplist-community/en/articles/8716971-adplist-advance-pricing)). **No stated help for experts to package or prepare a programme**; the method for suggesting mentors is not described (`unknown`). |
 | **Opportunities** | Move from free advice into paid sets and AI features it already has (`inferred`, from the pages above). A large member base to cross-sell to (`inferred`). |
-| **Threats** | Dependence on mentors who give time free: the earlier stakeholder-map note says it relies on volunteer mentors (`inferred`, see [stakeholder map](stakeholder-map.md)). A service that makes experts earn well could pull mentors away (`inferred`; no independent evidence found). |
+| **Threats** | Free sessions are available and paid sessions are optional (`stated`, [FAQ](https://adplist.org/faqs)). Whether mentors are unpaid volunteers is not stated on the pages I read (`unknown`; the earlier stakeholder-map wording "relies on volunteer mentors" could not be confirmed and has been flagged). A service that makes experts earn well could pull mentors away (`inferred`; no independent evidence found). |
 
 ### 2. Preply
 | | |
@@ -221,8 +229,8 @@ Answer to the decision (positioning and the gap), `inferred`:
 ### 5. Trà Đá Mentor (Vietnam)
 | | |
 |---|---|
-| **Strengths** | **Structured programmes with follow-up:** a mentoring plan, a "buddy" check in week 4, a final evaluation in week 9 and a completion certificate (`stated`, [services](https://www.tradamentor.com/dich-vu)). **Access support:** 25 scholarship places across the four levels (`stated`, same page). **Community and claims:** 80 mentors, 300+ mentees, 15,000 community members and an NPS of 8.6/10, all its own claims with no survey base shown (`stated`, [home](https://www.tradamentor.com/)). A registered social enterprise (`stated`). |
-| **Weaknesses** | **Students only:** high-school and university students; professionals are not mentioned as learners (`stated`). **Small and fixed capacity:** 80 mentors and application-based intake (`stated`). **Page inconsistencies:** programme titles in weeks, durations in months (`stated`, observed). **No AI stated.** Mentor pay and vetting steps: `unknown`. |
+| **Strengths** | **Structured programmes with follow-up:** a mentoring plan, a "buddy" check in week 4, a final evaluation in week 9 and a completion certificate (`stated`, [services](https://www.tradamentor.com/dich-vu)). **Access support:** 20 scholarship places (3 at 100%, 5 at 75%, 5 at 50%, 7 at 25%) (`stated`, same page). **Community and claims:** 80 mentors, 300+ mentees, 15,000 community members and an NPS of 8.6/10, all its own claims with no survey base shown (`stated`, [home](https://www.tradamentor.com/)). A registered social enterprise (`stated`). |
+| **Weaknesses** | **Students only:** high-school and university students; professionals are not mentioned as learners (`stated`). **Small mentor pool:** 80 mentors, a figure it states itself, and application-based intake (`stated`); whether capacity is fixed is `inferred`. **Page inconsistencies:** programme titles in weeks, durations in months (`stated`, observed). **No AI stated.** Mentor pay and vetting steps: `unknown`. |
 | **Opportunities** | A trusted student brand that could extend to young professionals (`inferred`; no source says it plans to). |
 | **Threats** | It relies on scholarships and a donor-style model for access (`inferred` from the scholarship places; its funding model is `unknown`). No independent coverage found. |
 
@@ -231,7 +239,7 @@ Each row is a core value or feature a mentee or expert might choose a service fo
 
 | Core value | ADPList | Preply | Codementor | MentorX.me | Trà Đá |
 |---|---|---|---|---|---|
-| Free to start for learners | Yes | No | No (sessions are paid) | Yes, a free tier and a 14-day trial | No |
+| Free sessions or a free trial stated | Yes | No (not stated) | No (free account, paid sessions) | Yes (14-day trial) | No |
 | Paid 1:1 sessions | Yes (optional) | Yes | Yes | Yes | Yes |
 | Subscription or membership | No | Yes | Yes (Pro plan) | Yes | No |
 | Multi-session programme or package | Yes (2023 article) | Yes (subscription) | Yes (long-term option) | Yes (examples) | Yes |
