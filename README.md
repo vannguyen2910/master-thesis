@@ -27,7 +27,7 @@ Chọn việc bạn muốn làm, rồi mở đúng chỗ trong cột giữa.
 | **Hiểu người dùng và thị trường** (Discover) | `work/scope.md`, `work/user-voice-synthesis.md`, `work/competitor-analysis.md` | `_ai/user-voice-synthesis.md`, `_ai/competitor-analysis.md` |
 | **Chốt vấn đề đáng giải** (Define) | `work/problem-brief.md` | |
 | **Khám phá hướng giải, dựng prototype** (Develop) | `work/options.md`, `work/alignment.md`, `work/prototype/` | |
-| **Test và bàn giao** (Deliver) | `work/test-plan.md`, `work/findings.md`, `work/handoff.md`, `work/measurement-plan.md` | |
+| **Test và bàn giao** (Deliver) | `work/user-testing/` (plan.md, report.md), `work/findings.md`, `work/handoff.md`, `work/measurement-plan.md` | |
 | **Ghi lại một quyết định** | `insights/decisions/` (một file mỗi decision) và `insights/case-log.md` (một dòng) | `python3 _ai/new-item.py D` |
 | **Thêm ảnh, video, PDF hoặc tài liệu vào báo cáo** (wireframe, screenshot, persona, flow, prototype) | Thả vào một folder trong `work/` (xem mục "Thêm ảnh, video, PDF" ở `work/README.md`) | `_ai/add-media.md` |
 | **Đánh giá thiết kế theo heuristics, chấm severity** | `standards/principle-checks.md`, `standards/severity-levels.md` | |
