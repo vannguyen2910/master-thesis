@@ -104,7 +104,7 @@ What each piece of work feeds, so nothing is done that answers no question.
 | Lean UX Canvas (1.2) | Main, T1.1, T1.2, T3.2, T7.2, RQ1, RQ3, RQ8 as context | Boxes 1 to 4 drafted from the owner's answers and the exposé; every line is assumed. It supplies the hypotheses for 1.4 and 1.5. See [Lean UX Canvas](lean-ux-canvas.md) |
 | Competitor analysis (1.3) | Main (positioning), T1.1, T2.1, T3.4, T5.1, T7.1, T7.2, RQ1 | Seven services read from official pages; gaps and patterns drafted from pages only, to be verified. See [competitor analysis](competitor-analysis.md) |
 | Competitor analysis (1.3) | T3.4, T2.1, RQ1, Main | Matching approaches, trust mechanisms, the gap statement |
-| Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each. Mentor guide and plan: [interview plan](interview-plan.md) |
+| Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each. Mentor guide and plan: [mentor interviews](interviews/index.md) |
 | Survey (1.5) | T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2, RQ6 (T3.3 and RQ4 as pointers only) | Mentees only, open worldwide, aim for 100+ (soft target); country asked of everyone. Mentors are covered by interviews. Also feeds the competitor list (1.3), personas (2.1) and the journey map (2.3). See [survey plan](survey/plan.md) |
 | Personas, JTBD, journey map, 5 Whys (2.1 to 2.4) | T1.1, T1.2, T3.2, RQ3, RQ6 to RQ8 | Synthesis of 1.4 and 1.5 |
 | Blueprint, flows, wireframes (3.1 to 3.4) | Main, T3.4, T4.1, T5.1 | Where AI sits and which matching approach is designed |

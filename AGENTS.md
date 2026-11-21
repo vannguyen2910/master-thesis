@@ -56,6 +56,7 @@ Khi đặt file:
 2. **Tên file ngắn, chữ thường, nối bằng dấu gạch ngang** cho tài liệu; mã item cho item.
 3. **Nói lại chỗ bạn đã đặt:** nêu đường dẫn đầy đủ, và những gì bạn không chắc (ví dụ `supports` còn trống).
 4. **Nhắc chủ dự án** tạo lại `index.html` (`python3 _ai/export-hub.py`) khi cần; muốn rà soát thì dùng `_ai/refresh-hub.md`.
+5. **Một hoạt động, một folder:** từ 3 file trở lên về cùng một hoạt động (ví dụ test plan, guide, report của một đợt phỏng vấn hay user testing), hoặc có kèm ảnh, video, thì gom vào `work/<tên>/` với một `index.md` làm thẻ (trạng thái, danh sách file, link). Mẫu có sẵn: `work/survey/`, `work/interviews/`. Dữ liệu thô và transcript luôn ở `work/sources/` (không chép vào folder hoạt động; chỉ trích quote kèm mã người nói và trỏ về nguồn). Insight đi vào `insights/` qua `_ai/add-insights.md`, không chép vào folder. Một file `work/<tên>.md` đã có thì chuyển vào folder, không tạo bản song song.
 
 ## Hard rules
 
