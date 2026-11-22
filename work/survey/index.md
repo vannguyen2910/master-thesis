@@ -33,6 +33,7 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Qualtrics setup (personal free account) | Built and previewed on 2026-11-12 as the draft project "Thesis 1.5 Mentee survey v2, 2026-11". All three paths, the consent exit, required answers, the paying logic and the number-only amount behaved as intended in Qualtrics' preview. Still open: the contact email in the consent text, and the thank-you message with the interview link (the form does not exist yet). Not published. An older "Mentee survey" project from an earlier import is still in the account | [Pilot and launch](launch.md), part 3 |
 | Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | [Pilot and launch](launch.md) |
 | Launch and close | Not started, proposed 19 Nov to early Dec. A distribution plan to reach 50 responses is drafted | [Pilot and launch](launch.md), part 4 |
+| Link and community posts | Link given by the owner on 2026-11-22; posts drafted in English and Vietnamese | [Link and posts](posts.md) |
 | Cleaning and analysis | Not started | Output below |
 
 ## Output
