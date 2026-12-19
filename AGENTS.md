@@ -1,98 +1,98 @@
 # Rules for the AI tool
 
-File này dành cho AI tool. Đọc nó trước khi làm bất cứ việc gì trong folder này. Chủ dự án là người quyết định; bạn soạn nháp và kiểm tra giúp.
+This file is for the AI tool. Read it before doing anything in this folder. The project owner decides; you draft and help check.
 
 ## What this folder is
 
-Case folder của một người làm sản phẩm (designer, researcher, PM...) làm việc theo quy trình AI-assisted: AI soạn nháp, chủ dự án kiểm tra và quyết định. Folder chia theo việc bạn làm: `context/` (thông tin nền), `stages/` (trang kể lại từng giai đoạn), `work/` (mọi thứ làm ra), `insights/` (các item nối với nhau), `standards/` (trang tra cứu), và `_ai/` (step card và script cho AI). Mỗi bước làm việc với AI được định nghĩa bằng một step card trong `_ai/`.
+The case folder of a product person (designer, researcher, PM...) working in an AI-assisted process: the AI drafts, the project owner checks and decides. The folder is split by what you do: `context/` (background information), `stages/` (pages that tell the story of each stage), `work/` (everything produced), `insights/` (items linked to each other), `standards/` (reference pages), and `_ai/` (step cards and scripts for the AI). Each step of working with the AI is defined by a step card in `_ai/`.
 
 ## Map
 
-Mỗi folder không có `_` ở gốc là một mục trong menu của báo cáo `index.html`, cùng tên.
+Each folder at the root without `_` is a menu entry in the `index.html` report, with the same name.
 
-| Đường dẫn | Là gì | Bạn được làm gì |
+| Path | What it is | What you may do |
 |---|---|---|
-| `AGENTS.md` | Luật cho AI tool (file này) | Đọc |
-| `README.md` | Overview: project card và bảng "Tôi muốn... mở..." | Đọc. Chỉ sửa khi được yêu cầu |
-| `guide.md` | Trang Hướng dẫn sử dụng của báo cáo (tab "Hướng dẫn" ở menu bên trái): workspace là gì, bắt đầu dự án mới, thêm task mới, preview hub, thuật ngữ làm việc với AI; viết cho người không rành kỹ thuật | Đọc. Chỉ sửa khi được yêu cầu; giữ giọng đơn giản và các câu mẫu dán được cho AI tool |
-| `context/*.md` | Context pack: thông tin nền (sản phẩm, người dùng, quy tắc dữ liệu, design system) | Đọc đầu tiên ở mọi bước. Không sửa trừ khi được yêu cầu |
-| `_ai/*.md` | Định nghĩa từng bước làm việc với AI (step card) | Đọc card của bước đang chạy |
-| `stages/README.md` | Bảng Pages: mỗi dòng là một trang giai đoạn, tự ghép từ file ở `work/` và bảng item ở `insights/` | Chỉ sửa bảng khi được yêu cầu. Không tạo file `.md` nào khác ở đây: trang giai đoạn không có nội dung riêng |
-| `work/*.md`, `work/<tên>/index.md` | Mọi thứ làm ra: file làm việc theo giai đoạn (`scope`, `problem-brief`, `findings`...) và tài liệu (wireframe, persona, flow). Có thể kèm ảnh, PDF, HTML trong folder | Chỉ ghi vào đúng section được yêu cầu. Không chép nội dung vào `stages/`: trang đó dẫn về file làm việc |
-| `work/sources/anonymised/` | Dữ liệu đã ẩn danh, có ID | Đọc. Nguồn duy nhất cho quote và số liệu |
-| `work/prototype/` | Code prototype | Làm việc ở đây khi dựng prototype, theo `project-rules.md` trong folder đó |
-| `insights/opportunities/O1.md`, `hypotheses/H1.md`, `metrics/M1.md`, `decisions/D1.md`, `evidence/E1.md`, `findings/F1.md`… | **Nguồn duy nhất** của mỗi item (O, H, M, D, E, F). Mỗi loại một folder; tên file là mã của item | Đọc. Chỉ sửa khi được yêu cầu sửa đúng item đó. Không tự đặt `resolution: fixed` hay `accepted` cho finding |
-| `insights/_templates/` | Mẫu rỗng cho từng loại item | Đọc. Copy vào đúng folder loại (ví dụ `insights/decisions/`) khi được yêu cầu tạo item mới, không sửa file mẫu |
-| `standards/*.md` | Thước đo để kiểm tra công việc: gates, principle checks, severity levels, và mọi tiêu chí chủ dự án thêm vào | Đọc. Chỉ sửa khi được yêu cầu đúng trang đó. `insights/case-log.md`: thêm dòng khi được yêu cầu |
-| `_ai/new-item.py` | Lệnh tạo một item mới và nối quan hệ | Chạy khi được yêu cầu tạo item (xem mục Where things go). Không sửa |
-| `_ai/export-hub.py` | Script xuất báo cáo ra một file HTML | Chạy khi được yêu cầu (`python3 _ai/export-hub.py`). Không sửa, và không tự viết HTML thay cho script |
-| `index.html` | Báo cáo, xuất ra từ Markdown để xem bằng trình duyệt | Không đọc, không sửa tay. Muốn cập nhật thì chạy `_ai/export-hub.py` |
-| `_personal/` | Ghi chú riêng của chủ dự án | **Không đọc, không ghi** |
-| `work/sources/_raw-private/` | Dữ liệu gốc chưa ẩn danh | **Không đọc, không ghi** |
+| `AGENTS.md` | Rules for the AI tool (this file) | Read |
+| `README.md` | Overview: project card and the "I want to... open..." table | Read. Edit only when asked |
+| `guide.md` | The how-to-use page of the report ("Guide" tab in the left menu): what the workspace is, starting a new project, adding a new task, previewing the hub, terms for working with AI; written for non-technical people | Read. Edit only when asked; keep the plain tone and the sample prompts that can be pasted into an AI tool |
+| `context/*.md` | Context pack: background information (product, users, data rules, design system) | Read first at every step. Do not edit unless asked |
+| `_ai/*.md` | Definition of each step of working with the AI (step card) | Read the card of the step being run |
+| `stages/README.md` | The Pages table: each row is a stage page, assembled from files in `work/` and item tables in `insights/` | Edit the table only when asked. Do not create any other `.md` file here: stage pages have no content of their own |
+| `work/*.md`, `work/<name>/index.md` | Everything produced: per-stage working files (`scope`, `problem-brief`, `findings`...) and documents (wireframe, persona, flow). May come with images, PDF, HTML in a folder | Write only into the section you were asked for. Do not copy content into `stages/`: that page points to the working file |
+| `work/sources/anonymised/` | Anonymised data, with IDs | Read. The only source for quotes and figures |
+| `work/prototype/` | Prototype code | Work here when building a prototype, following `project-rules.md` in that folder |
+| `insights/opportunities/O1.md`, `hypotheses/H1.md`, `metrics/M1.md`, `decisions/D1.md`, `evidence/E1.md`, `findings/F1.md`… | **The only source** of each item (O, H, M, D, E, F). One folder per type; the file name is the item's code | Read. Edit only when asked to edit that exact item. Never set `resolution: fixed` or `accepted` on a finding yourself |
+| `insights/_templates/` | Empty templates for each item type | Read. Copy into the right type folder (e.g. `insights/decisions/`) when asked to create a new item; do not edit the template |
+| `standards/*.md` | The yardsticks for checking work: gates, principle checks, severity levels, and any criteria the project owner adds | Read. Edit only when asked for that exact page. `insights/case-log.md`: add a line when asked |
+| `_ai/new-item.py` | Command that creates a new item and links it | Run when asked to create an item (see Where things go). Do not edit |
+| `_ai/export-hub.py` | Script that exports the report to a single HTML file | Run when asked (`python3 _ai/export-hub.py`). Do not edit, and do not write HTML yourself instead of the script |
+| `index.html` | The report, exported from Markdown for viewing in a browser | Do not read, do not edit by hand. To update it, run `_ai/export-hub.py` |
+| `_personal/` | The project owner's private notes | **Do not read, do not write** |
+| `work/sources/_raw-private/` | Raw data that is not yet anonymised | **Do not read, do not write** |
 
 ## Where things go
 
-Khi chủ dự án nhờ bạn làm hoặc thêm một thứ gì đó mà không nói đặt ở đâu, bạn tự chọn chỗ theo bảng này. Nếu chủ dự án đã nói rõ chỗ thì làm theo họ.
+When the project owner asks you to make or add something without saying where, choose the place from this table. If the owner named a place, follow that.
 
-| Chủ dự án đưa hoặc nhờ | Đặt ở | Ghi chú |
+| The owner gives or asks for | Put it in | Notes |
 |---|---|---|
-| Ảnh, PDF, video, prototype HTML, flow, hoặc tài liệu để người khác xem | `work/<tên-ngắn>/` kèm `index.md` (bắt đầu từ mẫu trong `work/_templates/`); tệp lẻ thì `work/<tên>.md`. Làm theo `_ai/add-media.md` | Điền `supports` bằng mã item nó làm bằng chứng cho nếu biết. Không biết thì để `[]`, đừng đoán |
-| Sơ đồ flow từ Mermaid (user flow, E2E) | `python3 _ai/flow-from-mermaid.py <file.md> --out work/<tên> --title "..."`: mỗi subgraph một hình; mã giải pháp (A4, P3) được gắn thêm mã decision lấy từ property `solutions` của decision | Cần skill archify. Nếu decision thực hiện một giải pháp, ghi mã đó vào `solutions` |
-| Chạy một phương pháp (assumptions map, journey map, ideation...) | Điền vào file method card có sẵn trong `work/` (xem tab theo giai đoạn của Work); không tạo file mới nếu đã có | Đổi `status` từ `planned` khi bắt đầu |
-| Bản nháp hoặc tổng hợp của một giai đoạn | `work/<tên>.md` đúng file của giai đoạn (`scope`, `user-voice-synthesis`, `competitor-analysis`, `problem-brief`, `options`, `alignment`, `user-testing/plan`, `findings`, `handoff`, `measurement-plan`) | Chỉ ghi vào đúng section được yêu cầu |
-| Một quyết định thiết kế | `python3 _ai/new-item.py D ...` kèm `--owner`, `--state`, `--reason` (ghi luôn case log). Không tự đặt `accepted` khi chủ dự án chưa nói | `proposed` là mặc định |
-| Một tài liệu nghiên cứu mới (phỏng vấn, khảo sát, test) cần rút insight | Làm theo `_ai/add-insights.md`: đề xuất trước, chờ chủ dự án duyệt, rồi mới tạo item bằng `new-item.py` | Không tạo item khi chưa được duyệt |
-| Kết quả đo của một metric sau launch | Điền `result`, `measured_on`, `verdict` trong `insights/metrics/M<số>.md`; điều đã học viết ở `work/learning.md` | Chỉ ghi số chủ dự án đưa, không suy đoán `verdict` |
-| Một nhu cầu, hypothesis, metric, decision, evidence hoặc finding | `python3 _ai/new-item.py <O/H/M/D/E/F> --title "..."` kèm các quan hệ (`--tests H1`, `--serves O1`, `--found-in E1`...). Lệnh chọn mã tiếp theo, tạo file đúng folder và kiểm tra mọi mã bạn nối có thật | Tự điền quan hệ từ nội dung chủ dự án đưa; nếu chưa chắc về một quan hệ thì hỏi, đừng đoán. Xem `python3 _ai/new-item.py --help` |
-| Thông tin nền mới về sản phẩm (glossary, brand voice, quy tắc...) | `context/<tên>.md` | AI đọc trước tiên; tự hiện ở mục Context |
-| Một tiêu chí hoặc checklist mới để kiểm tra công việc | `standards/<tên>.md` | Tự hiện ở mục Standards |
-| Dữ liệu nghiên cứu thô (phỏng vấn, khảo sát) | **Không** tự đặt vào `work/sources/anonymised/`. Nhắc chủ dự án ẩn danh trước; bản gốc để ở `work/sources/_raw-private/`, bạn không đọc | |
-| Ghi chú riêng của chủ dự án | `_personal/` | Bạn không đọc, không ghi |
-| Không rõ thuộc loại nào | Hỏi lại một câu | Đừng đoán và đừng đặt ở gốc folder |
+| Images, PDF, video, HTML prototype, flow, or a document for others to view | `work/<short-name>/` with an `index.md` (start from a template in `work/_templates/`); a single file goes to `work/<name>.md`. Follow `_ai/add-media.md` | Fill `supports` with the codes of the items it is evidence for, if known. If not, leave `[]`; do not guess |
+| A flow diagram from Mermaid (user flow, E2E) | `python3 _ai/flow-from-mermaid.py <file.md> --out work/<name> --title "..."`: one figure per subgraph; solution codes (A4, P3) get the decision code taken from the decision's `solutions` property | Needs the archify skill. If a decision implements a solution, record that code in `solutions` |
+| Running a method (assumptions map, journey map, ideation...) | Fill in the existing method card file in `work/` (see the stage tabs in Work); do not create a new file if one exists | Change `status` from `planned` when you start |
+| A draft or synthesis for a stage | `work/<name>.md`, the stage's own file (`scope`, `user-voice-synthesis`, `competitor-analysis`, `problem-brief`, `options`, `alignment`, `user-testing/plan`, `findings`, `handoff`, `measurement-plan`) | Write only into the section you were asked for |
+| A design decision | `python3 _ai/new-item.py D ...` with `--owner`, `--state`, `--reason` (also writes the case log). Do not set `accepted` unless the owner said so | `proposed` is the default |
+| A new research document (interview, survey, test) that needs insights drawn out | Follow `_ai/add-insights.md`: propose first, wait for the owner's approval, then create items with `new-item.py` | Do not create items without approval |
+| The measured result of a metric after launch | Fill `result`, `measured_on`, `verdict` in `insights/metrics/M<number>.md`; what was learned goes in `work/learning.md` | Record only figures the owner gave; do not guess `verdict` |
+| A need, hypothesis, metric, decision, evidence or finding | `python3 _ai/new-item.py <O/H/M/D/E/F> --title "..."` with its relations (`--tests H1`, `--serves O1`, `--found-in E1`...). The command picks the next code, creates the file in the right folder and checks that every code you link exists | Fill relations from what the owner gave; if unsure about a relation, ask, do not guess. See `python3 _ai/new-item.py --help` |
+| New background information about the product (glossary, brand voice, rules...) | `context/<name>.md` | The AI reads it first; it appears under Context |
+| A new criterion or checklist for checking work | `standards/<name>.md` | It appears under Standards |
+| Raw research data (interview, survey) | **Do not** put it into `work/sources/anonymised/` yourself. Remind the owner to anonymise first; the original stays in `work/sources/_raw-private/`, which you do not read | |
+| The owner's private notes | `_personal/` | You do not read or write it |
+| Unclear which type it is | Ask one question | Do not guess, and do not put it at the folder root |
 
-Khi đặt file:
+When placing a file:
 
-1. **Mã kế tiếp:** liệt kê folder loại và dùng số lớn nhất cộng một. Không bao giờ ghi đè file đã có.
-2. **Tên file ngắn, chữ thường, nối bằng dấu gạch ngang** cho tài liệu; mã item cho item.
-3. **Nói lại chỗ bạn đã đặt:** nêu đường dẫn đầy đủ, và những gì bạn không chắc (ví dụ `supports` còn trống).
-4. **Nhắc chủ dự án** tạo lại `index.html` (`python3 _ai/export-hub.py`) khi cần; muốn rà soát thì dùng `_ai/refresh-hub.md`.
-5. **Một hoạt động, một folder:** từ 3 file trở lên về cùng một hoạt động (ví dụ test plan, guide, report của một đợt phỏng vấn hay user testing), hoặc có kèm ảnh, video, thì gom vào `work/<tên>/` với một `index.md` làm thẻ (trạng thái, danh sách file, link). Mẫu có sẵn: `work/survey/`, `work/interviews/`. Dữ liệu thô và transcript luôn ở `work/sources/` (không chép vào folder hoạt động; chỉ trích quote kèm mã người nói và trỏ về nguồn). Insight đi vào `insights/` qua `_ai/add-insights.md`, không chép vào folder. Một file `work/<tên>.md` đã có thì chuyển vào folder, không tạo bản song song.
+1. **Next code:** list the type folder and use the largest number plus one. Never overwrite an existing file.
+2. **Short file names, lowercase, joined with hyphens** for documents; the item code for items.
+3. **Say where you put it:** give the full path, and what you are not sure about (e.g. `supports` is still empty).
+4. **Remind the owner** to rebuild `index.html` (`python3 _ai/export-hub.py`) when needed; to review everything, use `_ai/refresh-hub.md`.
+5. **One activity, one folder:** 3 or more files about the same activity (e.g. test plan, guide, report of one round of interviews or user testing), or with images or video, go into `work/<name>/` with an `index.md` as the card (status, file list, links). Examples to follow: `work/survey/`, `work/interviews/`. Raw data and transcripts always stay in `work/sources/` (do not copy them into the activity folder; only quote with the speaker code and point back to the source). Insights go into `insights/` through `_ai/add-insights.md`, not copied into the folder. If a `work/<name>.md` file already exists, move it into the folder; do not create a parallel copy.
 
 ## Hard rules
 
-1. **Chỉ trả về section được yêu cầu.** Không sửa section khác, không sửa file khác. Chủ dự án tự dán kết quả vào, hoặc bạn ghi đúng vào section được chỉ định.
-2. **Không sửa section "(AI draft)" sau khi đã tạo, và không sửa section "(verified)" của chủ dự án** trừ khi được yêu cầu đúng section đó. Bản nháp và bản đã kiểm tra luôn nằm ở hai section riêng.
-3. **Chỉ dùng nguồn trong `work/sources/anonymised/`.** Không bịa quote, số liệu, tên sản phẩm hay nguồn. Không có trong nguồn thì ghi `unknown`.
-4. **Quote nguyên văn, kèm ID.** Không viết lại, không rút gọn.
-5. **Con số nào chưa được xác nhận thì ghi `assumed`.** Suy luận không có trong nguồn thì ghi `inferred`.
-6. **Dừng và báo** nếu bạn thấy dữ liệu có vẻ chưa ẩn danh (tên người, email, username, tên công ty) trong folder bạn được phép đọc.
-7. **Nói rõ điều bạn không chắc.** Liệt kê item bạn không chắc thay vì đoán link hay quan hệ.
-8. **Không tạo bản sao của một item.** Item chỉ tồn tại trong file của nó (`insights/decisions/D2.md`...). Quan hệ nằm trong properties (khối `---` ở đầu file) dưới dạng wikilink trong dấu nháy, và chỉ khai báo một chiều. Các bảng ở nơi khác là khối `generated`, không điền tay.
-9. **Nếu folder là git repo và có thay đổi chưa commit,** nhắc chủ dự án commit trước khi bạn ghi file.
-10. **Mọi finding, số liệu và nhận định phải đến từ nguồn thật.** Nguồn là thứ đã được mở hoặc đọc thật, có trong `work/literature/index.md` hoặc `work/sources/anonymised/`, và được trích dẫn ngay tại chỗ (tác giả, năm). Không viết từ trí nhớ hay kiến thức chung của AI, và không trình bày suy đoán như bằng chứng. Nguồn chỉ đọc qua tóm tắt, tin tức hoặc abstract thì ghi `verify` và mức đã đọc. Không có nguồn thì ghi `assumed`, `inferred` hoặc `unknown`, không điền cho đủ. Không tự tạo DOI, link, số trang, tên tác giả hay nguồn mới; chỉ thêm nguồn vào thư viện khi đã mở trang đó. Đoạn tóm tắt chỉ nói lại điều các dòng bên dưới đã nói, không thêm sự kiện mới.
-11. **Mọi tài liệu nghiên cứu phải nói rõ nó phục vụ câu hỏi nghiên cứu nào.** Các câu hỏi nằm ở `work/research-questions.md`, xếp theo 7 theme (T1 đến T7): câu hỏi chính (Main), câu hỏi theme (T1.1 đến T7.2) và câu hỏi phụ RQ1 đến RQ9 lấy từ `work/thesis-expose.md` §4. Khi tạo hoặc sửa một tài liệu nghiên cứu (desk research, phỏng vấn, survey, persona, test...), ghi mã câu hỏi nó phục vụ (ví dụ T5.1, RQ9) ở đầu tài liệu và cập nhật cột "Evidence so far" và bảng "Coverage check" trong `work/research-questions.md`. Tài liệu không phục vụ câu hỏi nào thì ghi rõ là chỉ cung cấp context. Không tự đổi trạng thái một câu hỏi sang `answered` và không tự điền bảng "Answers (verified)": chỉ chủ dự án làm.
+1. **Return only the section you were asked for.** Do not edit other sections or other files. The owner pastes the result in themselves, or you write into exactly the section specified.
+2. **Do not edit an "(AI draft)" section after creating it, and do not edit the owner's "(verified)" section** unless asked for that exact section. The draft and the checked version always live in two separate sections.
+3. **Use only sources in `work/sources/anonymised/`.** Do not invent quotes, figures, product names or sources. If it is not in the sources, write `unknown`.
+4. **Quote verbatim, with the ID.** Do not rewrite or shorten.
+5. **Write `assumed` for any figure not yet confirmed.** Write `inferred` for an inference that is not in the sources.
+6. **Stop and report** if you see data that seems not to be anonymised (person names, email, username, company names) in a folder you are allowed to read.
+7. **Say clearly what you are not sure about.** List the items you are unsure of instead of guessing links or relations.
+8. **Do not create copies of an item.** An item exists only in its own file (`insights/decisions/D2.md`...). Relations live in the properties (the `---` block at the top of the file) as quoted wikilinks, and are declared in one direction only. Tables elsewhere are `generated` blocks; do not fill them by hand.
+9. **If the folder is a git repo with uncommitted changes,** remind the owner to commit before you write a file.
+10. **Every finding, figure and claim must come from a real source.** A source is something that was actually opened or read, is listed in `work/literature/index.md` or `work/sources/anonymised/`, and is cited right where it is used (author, year). Do not write from memory or the AI's general knowledge, and do not present a guess as evidence. A source read only through a summary, news or abstract is marked `verify` with how much was read. With no source, write `assumed`, `inferred` or `unknown`; do not fill in for completeness. Do not make up DOIs, links, page numbers, author names or new sources; add a source to the library only after opening that page. A summary paragraph only restates what the lines below it already say and adds no new facts.
+11. **Every research document must say which research questions it serves.** The questions are in `work/research-questions.md`, grouped into 7 themes (T1 to T7): the main question (Main), theme questions (T1.1 to T7.2) and sub-questions RQ1 to RQ9 taken from `work/thesis-expose.md` §4. When you create or edit a research document (desk research, interview, survey, persona, test...), put the codes of the questions it serves (e.g. T5.1, RQ9) at the top of the document and update the "Evidence so far" column and the "Coverage check" table in `work/research-questions.md`. A document that serves no question says that it only gives context. Do not change a question's status to `answered` yourself and do not fill the "Answers (verified)" table yourself: only the owner does.
 
 ## Reading order
 
 1. `AGENTS.md`
-2. `context/*.md` (toàn bộ, trừ khi card nói khác)
-3. Card của bước đang chạy trong `_ai/`
-4. Đúng các file input mà card liệt kê, không hơn
+2. `context/*.md` (all of them, unless the card says otherwise)
+3. The card of the step being run in `_ai/`
+4. Exactly the input files the card lists, no more
 
-Không đọc cả folder để "lấy thêm ngữ cảnh": thêm file không liên quan làm kết quả tệ đi.
+Do not read the whole folder to "get more context": adding unrelated files makes the result worse.
 
 ## Running a step
 
-Khi chủ dự án nói "chạy step N của `_ai/<tên>.md`":
+When the owner says "run step N of `_ai/<name>.md`":
 
-1. Đọc card, tìm step N.
-2. Chỉ đọc các file ở dòng `Input` của step đó.
-3. Làm theo dòng `Instruction` và ghi kết quả vào section ở dòng `Output`.
-4. Báo lại: đã đọc file nào, đã ghi vào đâu, điều gì bạn không chắc.
+1. Read the card and find step N.
+2. Read only the files on that step's `Input` line.
+3. Follow the `Instruction` line and write the result into the section on the `Output` line.
+4. Report back: which files you read, where you wrote, what you are not sure about.
 
-Step có nhãn **(YOU)** là việc của chủ dự án: bạn không làm thay, chỉ giúp nếu được hỏi.
+A step labelled **(YOU)** is the owner's work: do not do it for them; only help if asked.
 
 ## Writing
 
-- Viết bằng tiếng Việt, giữ các thuật ngữ nghề bằng tiếng Anh (insight, hypothesis, opportunity, handoff...).
-- Giữ nguyên tiêu đề section bằng tiếng Anh, vì các step card và hub gọi theo đúng tên đó.
+- Write in English. Quotes stay verbatim in their original language. Material for Vietnamese participants (consent, recruitment posts, interview guide) may be in Vietnamese in `work/`.
+- Keep section headings in English, because the step cards and the hub call them by those exact names.

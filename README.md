@@ -1,87 +1,87 @@
 # Project: P2P mentoring service (Master Thesis)
 
-File này là trang đầu của dự án. Điền **Project card** trước, rồi dùng bảng "Bắt đầu từ đâu" bên dưới để chọn việc tiếp theo.
+This file is the front page of the project. Fill in the **Project card** first, then use the "Where to start" table below to choose your next task.
 
 ## Project card
 
 | | |
 |---|---|
-| Tên dự án | P2P mentoring service (Master Thesis) |
-| Câu hỏi của business (một câu) | |
-| Giai đoạn hiện tại | Setup / Discover / Define / Develop / Deliver |
-| Chủ dự án | |
-| Người liên quan (product, business, engineering) | |
-| Bắt đầu | |
-| Cập nhật lần cuối | |
-| Công cụ AI được phép dùng cho dự án này | |
+| Project name | P2P mentoring service (Master Thesis) |
+| Business question (one sentence) | |
+| Current stage | Setup / Discover / Define / Develop / Deliver |
+| Project owner | |
+| Stakeholders (product, business, engineering) | |
+| Start date | |
+| Last updated | |
+| AI tools allowed for this project | |
 | Agreement status | pending *(agreed / pending / not available)* |
-| Quy tắc dữ liệu | Xem `context/data-rules.md` |
+| Data rules | See `context/data-rules.md` |
 
-## Bắt đầu từ đâu
+## Where to start
 
-Chọn việc bạn muốn làm, rồi mở đúng chỗ trong cột giữa.
+Choose what you want to do, then open the place in the middle column.
 
-| Tôi muốn... | Mở | Nhờ AI chạy |
+| I want to... | Open | Ask the AI to run |
 |---|---|---|
-| **Bắt đầu dự án:** ghi sản phẩm, người dùng, quy tắc dữ liệu | `context/product-and-users.md`, rồi `context/data-rules.md` | |
-| **Hiểu người dùng và thị trường** (Discover) | `work/scope.md`, `work/user-voice-synthesis.md`, `work/competitor-analysis.md` | `_ai/user-voice-synthesis.md`, `_ai/competitor-analysis.md` |
-| **Chốt vấn đề đáng giải** (Define) | `work/problem-brief.md` | |
-| **Khám phá hướng giải, dựng prototype** (Develop) | `work/options.md`, `work/alignment.md`, `work/prototype/` | |
-| **Test và bàn giao** (Deliver) | `work/user-testing/` (plan.md, report.md), `work/findings.md`, `work/handoff.md`, `work/measurement-plan.md` | |
-| **Ghi lại một quyết định** | `insights/decisions/` (một file mỗi decision) và `insights/case-log.md` (một dòng) | `python3 _ai/new-item.py D` |
-| **Thêm ảnh, video, PDF hoặc tài liệu vào báo cáo** (wireframe, screenshot, persona, flow, prototype) | Thả vào một folder trong `work/` (xem mục "Thêm ảnh, video, PDF" ở `work/README.md`) | `_ai/add-media.md` |
-| **Đánh giá thiết kế theo heuristics, chấm severity** | `standards/principle-checks.md`, `standards/severity-levels.md` | |
-| **Ghi một vấn đề usability tìm thấy (finding)** | `insights/findings/` (một file mỗi finding; chấm severity theo `standards/severity-levels.md`) | `python3 _ai/new-item.py F` |
-| **Kiểm tra gate** | `standards/gates.md` | `python3 _ai/export-hub.py` (cột Kiểm tra tự động) |
-| **Xem tiến độ và những chỗ cần xem lại** | `index.html`, mục Overview | |
-| **Gửi báo cáo cho người khác** | `index.html` (đổi tên rồi gửi) | `_ai/export-hub.md` |
-| **Thêm một trang tra cứu của riêng bạn** (glossary, brand voice...) | Thả một file `.md` vào `standards/` | |
+| **Start a project:** record the product, users, data rules | `context/product-and-users.md`, then `context/data-rules.md` | |
+| **Understand users and the market** (Discover) | `work/scope.md`, `work/user-voice-synthesis.md`, `work/competitor-analysis.md` | `_ai/user-voice-synthesis.md`, `_ai/competitor-analysis.md` |
+| **Settle the problem worth solving** (Define) | `work/problem-brief.md` | |
+| **Explore solutions, build a prototype** (Develop) | `work/options.md`, `work/alignment.md`, `work/prototype/` | |
+| **Test and hand off** (Deliver) | `work/user-testing/` (plan.md, report.md), `work/findings.md`, `work/handoff.md`, `work/measurement-plan.md` | |
+| **Record a decision** | `insights/decisions/` (one file per decision) and `insights/case-log.md` (one line) | `python3 _ai/new-item.py D` |
+| **Add images, video, PDF or documents to the report** (wireframe, screenshot, persona, flow, prototype) | Drop them into a folder in `work/` (see the section on adding images, video and PDF in `work/README.md`) | `_ai/add-media.md` |
+| **Evaluate a design against heuristics, rate severity** | `standards/principle-checks.md`, `standards/severity-levels.md` | |
+| **Record a usability problem found (finding)** | `insights/findings/` (one file per finding; rate severity with `standards/severity-levels.md`) | `python3 _ai/new-item.py F` |
+| **Check a gate** | `standards/gates.md` | `python3 _ai/export-hub.py` (automatic-check column) |
+| **See progress and what needs another look** | `index.html`, the Overview section | |
+| **Send the report to someone** | `index.html` (rename it, then send) | `_ai/export-hub.md` |
+| **Add a reference page of your own** (glossary, brand voice...) | Drop a `.md` file into `standards/` | |
 
-**Nhờ AI đặt đúng chỗ.** Bạn không cần nhớ folder: đưa ảnh, tài liệu hoặc một quyết định cho AI tool và nói "thêm vào dự án". `AGENTS.md` có bảng "Where things go" để AI chọn chỗ (ảnh và tài liệu vào `work/`, quyết định vào `insights/decisions/`...) và nói lại chỗ nó đã đặt. Nếu không chắc nó sẽ hỏi bạn một câu.
+**Let the AI put things in the right place.** You do not need to remember folders: give an image, document or decision to the AI tool and say "add this to the project". `AGENTS.md` has a "Where things go" table so the AI can choose the place (images and documents go to `work/`, decisions to `insights/decisions/`...) and tell you where it put them. If it is not sure, it asks you one question.
 
-## Sơ đồ folder
+## Folder map
 
 ```
 p2p-mentoring-thesis/
-├── README.md        OVERVIEW: project card và bảng "Tôi muốn... mở..."
-├── index.html       báo cáo: bấm đúp để xem bằng trình duyệt
-├── AGENTS.md        luật cho AI tool (tool tự đọc file này khi bạn mở folder)
+├── README.md        OVERVIEW: project card and the "I want to... open..." table
+├── index.html       the report: double-click to view it in a browser
+├── AGENTS.md        rules for the AI tool (the tool reads it when you open the folder)
 │
-├── context/         CONTEXT    thông tin nền: sản phẩm, người dùng, quy tắc, design system
-├── stages/          STAGES     mỗi giai đoạn một trang, tự dựng từ work/ và insights/
-├── work/            WORK       mọi thứ làm ra: file làm việc, wireframe, prototype, persona, nguồn nghiên cứu
-├── insights/        INSIGHTS   nhu cầu, hypothesis, decision, evidence, finding, metric (mỗi loại một folder)
+├── context/         CONTEXT    background: product, users, rules, design system
+├── stages/          STAGES     one page per stage, built from work/ and insights/
+├── work/            WORK       everything produced: working files, wireframes, prototype, personas, research sources
+├── insights/        INSIGHTS   needs, hypotheses, decisions, evidence, findings, metrics (one folder per type)
 ├── standards/       REFERENCE  gates, principle checks, severity levels, case log
 │
-├── _ai/             step card và script cho AI (hiếm khi cần mở tay)
-└── _personal/       ghi chú riêng, không đưa cho AI
+├── _ai/             step cards and scripts for the AI (you rarely open these)
+└── _personal/       private notes, never given to the AI
 ```
 
-**Một quy tắc để nhớ: mỗi folder không có `_` là một mục trong menu báo cáo, cùng tên.** Folder có `_` không nằm trong báo cáo.
+**One rule to remember: each folder without `_` is a menu entry in the report, with the same name.** Folders with `_` are not in the report.
 
-### Menu của báo cáo ↔ folder
+### Report menu ↔ folder
 
-Báo cáo `index.html` ghi sẵn dòng "Folder" và "Thêm mới" ở đầu mỗi mục, và "File gốc" ở cuối mỗi trang, nên từ báo cáo bạn luôn biết file nằm ở đâu.
+The `index.html` report shows a "Folder" and "Add new" line at the top of each section, and "Source file" at the bottom of each page, so from the report you always know where a file lives.
 
-| Mục trong báo cáo | Folder | Có gì | Muốn thêm mới thì |
+| Report section | Folder | What is in it | To add something new |
 |---|---|---|---|
-| **Overview** | `README.md` | Project card, tiến độ, những chỗ cần xem lại (tự tính) | Sửa `README.md` và các file nguồn, rồi tạo lại báo cáo |
-| **Context** | `context/` | Sản phẩm, người dùng, quy tắc dữ liệu, design system | Thả một file `.md` vào folder |
-| **Stages** | `stages/` | Một trang cho mỗi giai đoạn, tự dựng từ `work/` và `insights/` (bạn không viết ở đây) | Thêm một dòng vào bảng Pages ở `stages/README.md`: chọn file ở `work/` và bảng item muốn hiện |
-| **Work** | `work/` | Mọi thứ làm ra: file làm việc, wireframe, prototype, persona, flow | Thả file vào folder, hoặc tạo folder con (kèm `index.md`) rồi thả ảnh, PDF, video vào đó |
-| **Insights** | `insights/` (`opportunities/`, `hypotheses/`, `decisions/`, `evidence/`, `findings/`, `metrics/`) | Các item nối với nhau | Chạy `python3 _ai/new-item.py`: lệnh hỏi từng câu, chọn mã tiếp theo và nối quan hệ giúp bạn |
-| **Standards** | `standards/` | Thước đo để kiểm tra: gates, principle checks, severity levels | Thả một file `.md` vào folder |
+| **Overview** | `README.md` | Project card, progress, things to review (calculated) | Edit `README.md` and the source files, then rebuild the report |
+| **Context** | `context/` | Product, users, data rules, design system | Drop a `.md` file into the folder |
+| **Stages** | `stages/` | One page per stage, built from `work/` and `insights/` (you do not write here) | Add a row to the Pages table in `stages/README.md`: choose the files in `work/` and the item tables to show |
+| **Work** | `work/` | Everything produced: working files, wireframes, prototype, personas, flows | Drop a file into the folder, or make a subfolder (with `index.md`) and drop images, PDF, video into it |
+| **Insights** | `insights/` (`opportunities/`, `hypotheses/`, `decisions/`, `evidence/`, `findings/`, `metrics/`) | Items linked to each other | Run `python3 _ai/new-item.py`: it asks one question at a time, picks the next code and links the relations for you |
+| **Standards** | `standards/` | Yardsticks for checking: gates, principle checks, severity levels | Drop a `.md` file into the folder |
 
 ## Rules
 
-1. **Ẩn danh trước khi dán vào AI tool.** Dữ liệu gốc để ở `work/sources/_raw-private/`.
-2. **AI chỉ trả về một phần mỗi lần, và bạn tự dán vào.**
-3. **Bản nháp của AI và bản bạn đã kiểm tra nằm ở hai chỗ riêng.** Chênh lệch giữa hai bản là tỷ lệ lỗi của AI.
-4. **Con số chưa xác nhận được thì ghi `assumed`.**
+1. **Anonymise before pasting into an AI tool.** Raw data stays in `work/sources/_raw-private/`.
+2. **The AI returns one part at a time, and you paste it in yourself.**
+3. **The AI draft and your checked version live in two separate places.** The difference between them is the AI's error rate.
+4. **Write `assumed` for any figure that is not confirmed.**
 
-## Giữ cho dự án luôn mới
+## Keeping the project up to date
 
-- **Quyết định mới:** chạy `python3 _ai/new-item.py D` (lệnh tạo file ở `insights/decisions/` và ghi một dòng vào `insights/case-log.md`).
-- **Thông tin mới:** sửa file item hoặc file làm việc, rồi tạo lại `index.html` (nhờ AI chạy `python3 _ai/export-hub.py`; lệnh này cũng tự cập nhật các bảng item trong `stages/`).
-- **Trước thay đổi lớn:** lưu một mốc (commit) hoặc copy folder thành bản `-backup`.
-- **Gửi cho người khác:** copy `index.html` ra ngoài và đổi tên (ví dụ `onboarding-redesign-report.html`).
+- **New decision:** run `python3 _ai/new-item.py D` (it creates the file in `insights/decisions/` and writes a line to `insights/case-log.md`).
+- **New information:** edit the item file or working file, then rebuild `index.html` (ask the AI to run `python3 _ai/export-hub.py`; it also updates the item tables in `stages/`).
+- **Before a big change:** save a checkpoint (commit) or copy the folder as a `-backup`.
+- **Sending it to others:** copy `index.html` out and rename it (e.g. `onboarding-redesign-report.html`).

@@ -1084,7 +1084,7 @@ footer.foot{margin-top:56px;color:var(--muted);font-size:.85rem;border-top:1px s
 
 NAV_CSS = r"""
 /* sidebar layout (mirrors the website structure: one page per document, nested menu on the left) */
-.shell{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1480px;margin:0 auto;align-items:start}
+.shell{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1760px;margin:0 auto;align-items:start}
 .side{position:sticky;top:51px;height:calc(100vh - 51px);overflow:auto;border-right:1px solid var(--line);padding:16px 12px 48px;font-size:.9rem;background:var(--bg)}
 .side nav{display:block}
 .side a{display:block;text-decoration:none;color:var(--ink);padding:5px 10px;border-radius:8px;overflow-wrap:anywhere}
@@ -1105,7 +1105,7 @@ NAV_CSS = r"""
 .side .sub a .idc{font-size:.66rem;padding:2px 5px;margin-right:6px}
 .side .sub a[aria-current=page] .idc{border-color:var(--on-purple);background:transparent;color:var(--on-purple)}
 .side .menu>summary{display:none}
-.shell .wrap{max-width:1000px;padding:28px 40px 80px}
+.shell .wrap{max-width:1400px;padding:28px 40px 80px}
 /* one page at a time: the trace tree is its own page, items are pages of their own */
 .trace{display:block}
 .pane-tree{position:static;max-height:none;overflow:visible;border:0;background:none;padding:0}
@@ -1219,7 +1219,7 @@ details.help summary{font-weight:600;color:var(--muted)}
 .banner{background:var(--tint);color:var(--ink);font-size:.88rem;border-radius:var(--r);padding:10px 14px}
 .side{font-size:.88rem}
 .jcard,.acard{background:none}
-.reading{max-width:70ch}
+.reading{max-width:none}.reading>p,.reading>ul,.reading>ol,.reading>blockquote{max-width:80ch}
 footer.foot{margin-top:48px}
 @media (max-width:640px){.grow{grid-template-columns:1fr 1fr;gap:6px 12px}.grow .gb{grid-column:1/-1}}
 /* sidebar: five sections; each opens a page of cards */
@@ -1321,7 +1321,7 @@ table.props td{padding:7px 0}
 .ststatus.ok{background:rgba(34,197,94,.16);color:#118d57}
 .ststatus.w{background:rgba(255,171,0,.16);color:#b76e00}
 html{overflow-x:hidden;overflow-y:scroll;scrollbar-gutter:stable}
-.top-in{max-width:1480px;padding-left:24px;padding-right:24px}
+.top-in{max-width:1760px;padding-left:24px;padding-right:24px}
 .nav2 a[data-nav=guide]{margin-top:10px;border-top:1px dashed var(--line);border-radius:0 0 var(--r) var(--r);padding-top:12px}
 .guide pre{position:relative;padding-right:84px}
 .guide .copybtn{position:absolute;top:8px;right:8px;font:inherit;font-size:.74rem;font-weight:600;padding:3px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
