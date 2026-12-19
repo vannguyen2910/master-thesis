@@ -1,0 +1,552 @@
+{
+ "title": "Competitor screens",
+ "subtitle": "Public web pages, captured 2026-11-20 · one row per competitor, in feature order",
+ "assetsBase": "assets/",
+ "tag": "C-",
+ "journeys": [
+  {
+   "title": "ADPList",
+   "code": "AD",
+   "dir": "adplist",
+   "screens": [
+    [
+     "01-value-adplist-web",
+     "Value proposition"
+    ],
+    [
+     "03-search-adplist-web",
+     "Mentor search and filters"
+    ],
+    [
+     "04-profile-adplist-web",
+     "Mentor profile"
+    ],
+    [
+     "11-mentor-signup-adplist-web",
+     "Mentor side: sign-up"
+    ]
+   ],
+   "device": "desktop"
+  },
+  {
+   "title": "Preply",
+   "code": "PR",
+   "dir": "preply",
+   "screens": [
+    [
+     "01-value-preply-web",
+     "Value proposition"
+    ],
+    [
+     "02-pricing-preply-web",
+     "Pricing and fees"
+    ],
+    [
+     "03-search-preply-web",
+     "Mentor search and filters"
+    ],
+    [
+     "04-profile-preply-web",
+     "Mentor profile"
+    ]
+   ],
+   "device": "desktop"
+  },
+  {
+   "title": "Codementor",
+   "code": "CM",
+   "dir": "codementor",
+   "screens": [
+    [
+     "01-value-codementor-web",
+     "Value proposition"
+    ],
+    [
+     "11-mentor-signup-codementor-web",
+     "Mentor side: sign-up"
+    ]
+   ],
+   "device": "desktop"
+  },
+  {
+   "title": "MentorX.me",
+   "code": "MX",
+   "dir": "mentorx",
+   "screens": [
+    [
+     "01-value-mentorx-web",
+     "Value proposition"
+    ],
+    [
+     "02-pricing-mentorx-web",
+     "Pricing and fees"
+    ],
+    [
+     "03-search-mentorx-web",
+     "Mentor search and filters"
+    ],
+    [
+     "05-signup-mentorx-web",
+     "Sign-up and onboarding"
+    ]
+   ],
+   "device": "desktop"
+  },
+  {
+   "title": "Trà Đá Mentor",
+   "code": "TD",
+   "dir": "trada",
+   "screens": [
+    [
+     "01-value-trada-web",
+     "Value proposition"
+    ],
+    [
+     "02-pricing-trada-web",
+     "Pricing and fees"
+    ]
+   ],
+   "device": "desktop"
+  }
+ ],
+ "levels": {
+  "captured": {
+   "n": "Captured (public web)",
+   "c": "#B7E3B0"
+  }
+ },
+ "notes": [
+  {
+   "n": 1,
+   "level": "captured",
+   "at": "AD-01",
+   "t": "Value proposition",
+   "rows": [
+    [
+     "What it shows",
+     "Headline \"Get unstuck\", free to start, about 3 min, Trustpilot 4.5"
+    ],
+    [
+     "URL",
+     "https://adplist.org/"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "AD-01",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "level": "captured",
+   "at": "AD-02",
+   "t": "Mentor search and filters",
+   "rows": [
+    [
+     "What it shows",
+     "Explore page: search box, Filters, category chips, mentor cards; header says free 1:1 sessions. Shows real mentors, not blurred (owner's call)"
+    ],
+    [
+     "URL",
+     "https://adplist.org/mentors"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "AD-02",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "level": "captured",
+   "at": "AD-03",
+   "t": "Mentor profile",
+   "rows": [
+    [
+     "What it shows",
+     "One profile: bio, expertise, languages, 25 reviews, 95 sessions, booking slots with \"Book Session\". No price shown; the search page says free 1:1 sessions. Real person, not blurred"
+    ],
+    [
+     "URL",
+     "https://adplist.org/mentors/adesh-bhansali"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "AD-03",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "level": "captured",
+   "at": "AD-04",
+   "t": "Mentor side: sign-up",
+   "rows": [
+    [
+     "What it shows",
+     "Application is reviewed by hand; page asks for 5+ years of experience and past mentoring. The video panel on the left is grey, a capture artefact"
+    ],
+    [
+     "URL",
+     "https://adplist.org/become-a-mentor"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "AD-04",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "level": "captured",
+   "at": "PR-01",
+   "t": "Value proposition",
+   "rows": [
+    [
+     "What it shows",
+     "Tutor-led progress promise; cookie banner on screen; stock photo models"
+    ],
+    [
+     "URL",
+     "https://preply.com/"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "PR-01",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "level": "captured",
+   "at": "PR-02",
+   "t": "Pricing and fees",
+   "rows": [
+    [
+     "What it shows",
+     "Subscription page shows plan wording (\"3 lessons per week\", \"Flexible Plan\") but no price in view. The currency selector reads \"English, undefined\", probably a capture artefact"
+    ],
+    [
+     "URL",
+     "https://preply.com/en/subscription"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "PR-02",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "level": "captured",
+   "at": "PR-03",
+   "t": "Mentor search and filters",
+   "rows": [
+    [
+     "What it shows",
+     "Landing for English tutors: a short questions prompt before the list, \"Show 47,448 tutors\". It is a landing page, not the results list"
+    ],
+    [
+     "URL",
+     "https://preply.com/en/online/english-tutors"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "PR-03",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "level": "captured",
+   "at": "PR-04",
+   "t": "Mentor profile",
+   "rows": [
+    [
+     "What it shows",
+     "One tutor profile: $52 per 50-min lesson, 25 reviews, 1020 lessons, \"Professional Tutor\" verified-certificate line, trial-lesson button, \"usually responds in 9 hrs\". Real person, not blurred"
+    ],
+    [
+     "URL",
+     "https://preply.com/en/tutor/1234893"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "PR-04",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "level": "captured",
+   "at": "CM-01",
+   "t": "Value proposition",
+   "rows": [
+    [
+     "What it shows",
+     "Positioned as programming help and freelance jobs, not general mentoring"
+    ],
+    [
+     "URL",
+     "https://www.codementor.io/"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "CM-01",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "level": "captured",
+   "at": "CM-02",
+   "t": "Mentor side: sign-up",
+   "rows": [
+    [
+     "What it shows",
+     "\"Set your own rate\", live 1:1 mentorship plus freelance projects, 5000+ vetted mentors"
+    ],
+    [
+     "URL",
+     "https://www.codementor.io/mentor/apply"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "CM-02",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "level": "captured",
+   "at": "MX-01",
+   "t": "Value proposition",
+   "rows": [
+    [
+     "What it shows",
+     "\"V1.2 BETA\" label; community platform. Post author's name blurred"
+    ],
+    [
+     "URL",
+     "https://mentorx.me/"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "MX-01",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "level": "captured",
+   "at": "MX-02",
+   "t": "Pricing and fees",
+   "rows": [
+    [
+     "What it shows",
+     "Business-model page: four money rails (tiers, offers, courses, library), a Free / Premium / VIP example (₫0, ₫490k, ₫2.9M a month) and seven offer types. The page labels its numbers \"Illustrative\"; every mentor sets their own prices. Full page down to the money-flow bar: the six-step booking lifecycle (checkout, inbox, accept, session, complete, payout by weekly bank transfer), a worked mentor example (approx. ₫34M a month after the platform fee) and a fixed 10% platform fee, mentor keeps 90%. The bottom is cut off by an install-app pop-up"
+    ],
+    [
+     "URL",
+     "https://mentorx.me/how-it-works"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "MX-02",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "level": "captured",
+   "at": "MX-03",
+   "t": "Mentor search and filters",
+   "rows": [
+    [
+     "What it shows",
+     "Discover page: search for communities or mentors, 16 communities with prices; includes a test-looking community \"pentest-198734-wtest\""
+    ],
+    [
+     "URL",
+     "https://mentorx.me/discover"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "MX-03",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "level": "captured",
+   "at": "MX-04",
+   "t": "Sign-up and onboarding",
+   "rows": [
+    [
+     "What it shows",
+     "\"Create your account\": email only, \"No password needed\", a sign-in link by email, or Continue with Google. Nothing was entered"
+    ],
+    [
+     "URL",
+     "https://mentorx.me/signup"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "MX-04",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "level": "captured",
+   "at": "TD-01",
+   "t": "Value proposition",
+   "rows": [
+    [
+     "What it shows",
+     "Mentee intake for the \"12+1\" season"
+    ],
+    [
+     "URL",
+     "https://www.tradamentor.com/"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "TD-01",
+     0.08,
+     0.05
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "level": "captured",
+   "at": "TD-02",
+   "t": "Pricing and fees",
+   "rows": [
+    [
+     "What it shows",
+     "Services page with the mentoring timeline; no price in view. The timeline heading says 8 weeks but the diagram runs to week 9"
+    ],
+    [
+     "URL",
+     "https://www.tradamentor.com/dich-vu"
+    ],
+    [
+     "Captured",
+     "2026-11-20, web, by AI"
+    ]
+   ],
+   "pins": [
+    [
+     "TD-02",
+     0.08,
+     0.05
+    ]
+   ]
+  }
+ ]
+}
