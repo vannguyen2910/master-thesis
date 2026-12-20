@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 740" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="tt dd">
+<title id="tt">System diagram of the learning-curve models</title>
+<desc id="dd">Four layers on one time axis: the learning curve, skill stages, learner support and the mentoring relationship phases, with what each could inform in the service and what to test.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2d3142"/></marker></defs>
+<rect width="1300" height="740" fill="#f5f5f5"/>
+<text x="30" y="38" font-size="22" font-weight="700" fill="#2d3142" text-anchor="start">Learning curve models: one time axis, four layers</text>
+<text x="30" y="60" font-size="12" font-weight="400" fill="#6b6f80" text-anchor="start">Layers line up for illustration only. No source read here places stages or phases on the curve. Sources: Howard et al. (2023), Purdue (2026), Wikipedia pages (pointers).</text>
+<text x="30" y="130" font-size="13.5" font-weight="700" fill="#2d3142" text-anchor="start">1  Measured curve</text>
+<text x="30" y="146" font-size="11.5" font-weight="400" fill="#6b6f80" text-anchor="start">(Howard et al., 2023)</text>
+<line x1="250" y1="280" x2="810" y2="280" stroke="#2d3142" stroke-width="1.5"/><line x1="250" y1="280" x2="250" y2="110" stroke="#2d3142" stroke-width="1.5"/>
+<text x="258" y="104" font-size="11.5" font-weight="400" fill="#6b6f80" text-anchor="start">Achievement</text>
+<text x="810" y="298" font-size="11.5" font-weight="400" fill="#6b6f80" text-anchor="end">Effort or experience over time</text>
+<line x1="250" y1="130" x2="810" y2="130" stroke="#bf4520" stroke-width="1.2" stroke-dasharray="6,4"/>
+<text x="810" y="124" font-size="11.5" font-weight="400" fill="#bf4520" text-anchor="end">Competency or mastery threshold (horizontal line)</text>
+<path d="M250,276 C340,274 400,268 450,236 C510,196 560,150 640,138 C720,130 770,129 810,128" fill="none" stroke="#2d3142" stroke-width="3"/>
+<text x="264" y="262" font-size="11.5" font-weight="700" fill="#2d3142" text-anchor="start">Slow start: orienting</text>
+<text x="480" y="190" font-size="11.5" font-weight="700" fill="#2d3142" text-anchor="end">Gains speed up</text>
+<text x="806" y="166" font-size="11.5" font-weight="700" fill="#2d3142" text-anchor="end">Diminishing returns</text>
+<line x1="560" y1="140" x2="560" y2="280" stroke="#6b6f80" stroke-width="1" stroke-dasharray="3,4"/>
+<text x="566" y="294" font-size="11" font-weight="400" fill="#6b6f80" text-anchor="start" font-style="italic">inflection point</text>
+<text x="30" y="342" font-size="13.5" font-weight="700" fill="#2d3142" text-anchor="start">2  Skill stages</text>
+<text x="30" y="358" font-size="11.5" font-weight="400" fill="#6b6f80" text-anchor="start">(Wikipedia, 2026)</text>
+<rect x="250.0" y="326" width="108.0" height="40" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="304.0" y="351" font-size="12" font-weight="700" fill="#2d3142" text-anchor="middle">Novice</text>
+<rect x="362.0" y="326" width="108.0" height="40" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="416.0" y="351" font-size="10.5" font-weight="700" fill="#2d3142" text-anchor="middle">Advanced beginner</text>
+<rect x="474.0" y="326" width="108.0" height="40" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="528.0" y="351" font-size="12" font-weight="700" fill="#2d3142" text-anchor="middle">Competence</text>
+<rect x="586.0" y="326" width="108.0" height="40" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="640.0" y="351" font-size="12" font-weight="700" fill="#2d3142" text-anchor="middle">Proficiency</text>
+<rect x="698.0" y="326" width="108.0" height="40" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="752.0" y="351" font-size="12" font-weight="700" fill="#2d3142" text-anchor="middle">Expertise</text>
+<text x="810" y="384" font-size="11" font-weight="400" fill="#6b6f80" text-anchor="end" font-style="italic">Optional sixth stage: mastery. Criticised for lacking empirical evidence for the stages.</text>
+<text x="30" y="444" font-size="13.5" font-weight="700" fill="#2d3142" text-anchor="start">3  Learner support</text>
+<text x="30" y="460" font-size="11.5" font-weight="400" fill="#6b6f80" text-anchor="start">(Wikipedia, 2026)</text>
+<path d="M250,424 L810,478 L810,484 L250,424 z" fill="#bf4520" fill-opacity="0.25" stroke="#bf4520" stroke-width="1.4"/>
+<text x="254" y="414" font-size="11.5" font-weight="700" fill="#bf4520" text-anchor="start">Help from a teacher or more knowledgeable peer</text>
+<text x="810" y="504" font-size="11" font-weight="400" fill="#2d3142" text-anchor="end">Scaffolding: help is withdrawn as the learner can do more alone (zone of proximal development)</text>
+<text x="30" y="562" font-size="13.5" font-weight="700" fill="#2d3142" text-anchor="start">4  Relationship phases</text>
+<text x="30" y="578" font-size="11.5" font-weight="400" fill="#6b6f80" text-anchor="start">(Purdue, 2026, after Kram)</text>
+<rect x="250" y="546" width="116" height="50" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="308.0" y="567" font-size="12" font-weight="700" fill="#2d3142" text-anchor="middle">Pre-mentoring</text>
+<text x="308.0" y="585" font-size="10" font-weight="400" fill="#6b6f80" text-anchor="middle">planning, selection</text>
+<rect x="370" y="546" width="296" height="50" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="518.0" y="567" font-size="12" font-weight="700" fill="#2d3142" text-anchor="middle">Mentoring</text>
+<text x="518.0" y="585" font-size="10" font-weight="400" fill="#6b6f80" text-anchor="middle">on-boarding, orientation, engagement</text>
+<rect x="670" y="546" width="136" height="50" rx="8" fill="#fff" stroke="#2d3142" stroke-width="1.4"/>
+<text x="738.0" y="567" font-size="12" font-weight="700" fill="#2d3142" text-anchor="middle">Continue or separate</text>
+<text x="738.0" y="585" font-size="10" font-weight="400" fill="#6b6f80" text-anchor="middle">repeat or end</text>
+<text x="810" y="616" font-size="11" font-weight="400" fill="#6b6f80" text-anchor="end" font-style="italic">Phases are not strictly linear nor identical for all mentees (Purdue, 2026).</text>
+<rect x="860" y="100" width="410" height="200" rx="12" fill="#fff" stroke="#bf4520" stroke-width="1.6"/>
+<text x="874" y="124" font-size="14.5" font-weight="700" fill="#bf4520" text-anchor="start">Could inform the service (inferred)</text>
+<text x="874" y="146.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">Cadence and length: a slow start suggests</text>
+<text x="874" y="163.5" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">one or two sessions may stop too early.</text>
+<text x="874" y="181.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">Stage-aware matching: ask where the mentee</text>
+<text x="874" y="198.5" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">is, next to what they want.</text>
+<text x="874" y="216.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">Review points: build in continue, change or</text>
+<text x="874" y="233.5" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">end instead of leaving it open-ended.</text>
+<text x="874" y="251.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">No source read tests this for mentoring.</text>
+<rect x="860" y="320" width="410" height="160" rx="12" fill="#fff" stroke="#2d3142" stroke-width="1.6"/>
+<text x="874" y="344" font-size="14.5" font-weight="700" fill="#2d3142" text-anchor="start">What to test</text>
+<text x="874" y="366.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">Retrospective interviews (step 1.4): how long the</text>
+<text x="874" y="383.5" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">longest and shortest relationships lasted, what</text>
+<text x="874" y="401.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">changed after a few sessions. Relates to T3.3</text>
+<text x="874" y="418.5" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">and RQ4. The survey asked nothing on progress</text>
+<text x="874" y="436.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">over time.</text>
+<rect x="860" y="500" width="410" height="120" rx="12" fill="#fff" stroke="#6b6f80" stroke-width="1.6"/>
+<text x="874" y="524" font-size="14.5" font-weight="700" fill="#6b6f80" text-anchor="start">Not known yet</text>
+<text x="874" y="546.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">Whether any model is tested for paid, online,</text>
+<text x="874" y="563.5" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">peer mentoring. Original papers not opened.</text>
+<text x="874" y="581.0" font-size="12" font-weight="400" fill="#2d3142" text-anchor="start">Which model the owner means: owner decides.</text>
+<path d="M816,200 L856,200" stroke="#2d3142" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M816,400 L856,400" stroke="#2d3142" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="30" y="700" font-size="11.5" font-weight="400" fill="#6b6f80" text-anchor="start">Draft, 2026-12-20. Drawn from work/learning-curve/index.md; the owner decides which model to build on.</text>
+</svg>
