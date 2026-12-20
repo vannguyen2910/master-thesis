@@ -46,6 +46,17 @@ supports: []
 
 ## Entries
 
+### 2026-12-20 · 1.5 Survey · Mentee survey closed, first counts (AI draft)
+- **Tags:** #global #vietnam #survey
+- **Goal of this session:** Turn the survey export into counts per question and see what it supports
+- **What I did:** Ran `work/survey/anonymise.py` (owner), counted all closed questions with `work/survey/summarise.py`, read and grouped the open answers (Q7, Q21, Q29), wrote [survey results](survey/results.md)
+- **Sources / data used:** `work/sources/anonymised/survey-mentees-2026-12.csv` (88 completed responses, S001 to S088; raw export in `_raw-private/`). Collected 2026-11-13 to 2026-12-20
+- **Findings:** Counts only, see the results page. Examples: 65 of 87 have had a mentor; 42 would pay, 35 only if there is no free option, 10 would not; identity verified, reviews and work examples are the strongest trust signs in Q23. All `stated` by respondents in this sample
+- **Decisions and why:** The owner decided no further anonymisation is needed (no sensitive information, respondents agreed to the use of their answers). 11 unfinished rows and 1 preview are not counted. Whether to exclude blank S017 is the owner's call
+- **Problems / open questions:** Channel unknown; Vietnam is 37 of 88; English-only questionnaire; the pilot was never logged; eight similar-sounding English answers from Vietnam (possible AI help, not proven); the 100 target was not reached after cleaning (88)
+- **Next step:** Owner reviews data-quality notes; propose insights from the results (`_ai/add-insights.md`); decide the exact n to report
+- **Time spent:**
+
 ### 2026-10-12 · Setup · Moving problem, objectives and key questions into the workspace files
 - **Tags:** #setup #global #vietnam
 - **Goal of this session:** Put the owner's raw notes (problem, objectives, why now, key questions) into the related files

@@ -7,7 +7,7 @@ summary: "Step 1.5: an anonymous worldwide survey of mentees that backs up the m
 takeaways:
   - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 7 minutes (a guess), 29 questions. Q11 and Q12 feed the competitor list (1.3); the learning-behaviour and journey questions feed personas (2.1) and the journey map (2.3). English questionnaire drafted; a Vietnamese version is not requested for now."
   - "Mentors are covered by their own interviews (1.4), not by this survey."
-  - "Not launched: the ethics confirmation is outstanding and the questionnaire is not yet piloted."
+  - "Closed on 2026-12-20 with 88 completed responses; see Survey results. The ethics confirmation and the pilot are still not logged."
 supports: []
 # source: "../../work/survey/index.md"
 ---
@@ -32,9 +32,9 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Ethics confirmation (no review needed) | Open: owner says not needed, no written source yet | Plan, open items |
 | Qualtrics setup (personal free account) | Built and previewed on 2026-11-12 as the draft project "Thesis 1.5 Mentee survey v2, 2026-11". All three paths, the consent exit, required answers, the paying logic and the number-only amount behaved as intended in Qualtrics' preview. Still open: the contact email in the consent text, and the thank-you message with the interview link (the form does not exist yet). Not published. An older "Mentee survey" project from an earlier import is still in the account | [Pilot and launch](launch.md), part 3 |
 | Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | [Pilot and launch](launch.md) |
-| Launch and close | Not started, proposed 19 Nov to early Dec. A distribution plan to reach 50 responses is drafted | [Pilot and launch](launch.md), part 4 |
+| Launch and close | Launched; first response 2026-11-13, export on 2026-12-20: 88 completed (target 100 not reached after cleaning). Distribution plan in | [Pilot and launch](launch.md), part 4 |
 | Link and community posts | Link given by the owner on 2026-11-22; posts drafted in English and Vietnamese | [Link and posts](posts.md) |
-| Cleaning and analysis | Not started | Output below |
+| Cleaning and analysis | First counts done 2026-12-20 | [Survey results](results.md) |
 
 ## Output
 Fill this when responses are in. One row per question, with the number of responses and the percentage, kept with the final n.
@@ -43,7 +43,7 @@ Fill this when responses are in. One row per question, with the number of respon
 |---|---|---|---|
 |  |  |  |  |
 
-Total responses (n): `unknown`. Countries and regions answering: `unknown`.
+Total responses (n): 88 completed, 87 usable. Countries: 24 values, Vietnam 37. Full tables and open answers are in [Survey results](results.md); this table is not repeated here.
 
 ## Source and limits
 Plan and questionnaire are my drafts from the owner's answers, with no external source for the questions. Results are not available yet, and nothing here is a finding.
