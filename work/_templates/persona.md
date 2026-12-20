@@ -13,19 +13,19 @@ supports: []
 # embed: false
 ---
 ## Who
-Tên, bối cảnh, một câu mô tả. Persona là đại diện dựng từ dữ liệu, không phải một người thật.
+Name, context, one descriptive sentence. A persona is a representative built from data, not a real person.
 
 ## Goals and motivations
 
 ## Frustrations and behaviours
 
 ## Evidence
-Dữ liệu và nguồn đứng sau persona này (khảo sát, phỏng vấn). Ghi cỡ mẫu.
+The data and sources behind this persona (survey, interviews). State the sample size.
 
 ## Quote
-> Một câu nói điển hình, kèm nguồn.
+> A typical quote, with its source.
 
 ## Design implications
-Persona này đòi hỏi gì ở sản phẩm.
+What this persona requires of the product.
 
-*Ảnh, video và PDF của tài liệu này: thả vào cùng folder với file này, báo cáo tự hiện. Xem `work/README.md`.*
+*Images, video and PDFs for this document: drop them into the same folder as this file and the report shows them by itself. See `work/README.md`.*

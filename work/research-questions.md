@@ -100,6 +100,10 @@ What each piece of work feeds, so nothing is done that answers no question.
 | Output | Feeds | Note |
 |---|---|---|
 | Desk research, PESTEL (1.1) | Main, T7.1, T5.1, T2.1 | Context and constraints: why now, Vietnam, regulation. The Technological page leads to T5.1 and T2.1 |
+| Context pages: [Challenge and Context](../context/challenge-and-context.md), [Reframing the Problem](../context/reframing-the-problem.md) | Main (context only) | Introduction for the Context library, restating the exposé, PESTEL and survey findings F1 to F4; answers no question |
+| Learning curve models (1.1) | T3.3, RQ4 (context only) | Compares three model families for how long guidance must last; no read source ties them to mentoring. See [learning curve models](learning-curve.md) |
+| Rich picture (1.1) | Main, T7.1 (context only) | One-page overview of the service and its surroundings, from existing pages and survey findings F1 to F4. See [rich picture](rich-picture/index.md) |
+| System map methods (1.1) | Main, T3.3, T7.1 (context only) | Compares other mapping methods for the Discover phase; recommends none until the owner chooses. See [system map methods](system-map-methods.md) |
 | Stakeholder map (1.1) | T1.1, T2.1, T3.4, T7.1, T7.2, Main | Who needs what, from the PESTEL sources; mentors' and mentees' needs stay `assumed` until interviews. See [stakeholder map](stakeholder-map.md) |
 | System map (1.1) | T1.1, T2.1, T3.4, T7.1, T7.2, Main | Value, money, information and trust flows between the stakeholders, drawn from the PESTEL sources; every mentor-mentee link stays `assumed` until interviews. See [system map](system-map.md) |
 | Lean UX Canvas (1.2) | Main, T1.1, T1.2, T3.2, T7.2, RQ1, RQ3, RQ8 as context | Boxes 1 to 4 drafted from the owner's answers and the exposé; every line is assumed. It supplies the hypotheses for 1.4 and 1.5. See [Lean UX Canvas](lean-ux-canvas.md) |

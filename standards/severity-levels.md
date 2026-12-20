@@ -1,51 +1,51 @@
 # Severity levels
 
-*Thang đo mức độ nghiêm trọng của một vấn đề usability, dùng khi bạn đánh giá thiết kế (Heuristic Evaluation) hoặc ghi findings từ một lần test với người dùng. Dựa trên thang 0 đến 4 của Nielsen. Dùng cùng một thang cho mọi finding để các mức có thể so sánh với nhau.*
+*A scale for how severe a usability problem is, used when you evaluate a design (Heuristic Evaluation) or record findings from a user test. Based on Nielsen's 0 to 4 scale. Use the same scale for every finding so the levels can be compared.*
 
-## Thang 0 đến 4
+## The 0 to 4 scale
 
-| Mức | Tên | Nghĩa | Ví dụ | Nên làm gì |
+| Level | Name | Meaning | Example | What to do |
 |---|---|---|---|---|
-| **0** | Không phải vấn đề | Bạn không đồng ý đây là vấn đề usability | Một người đánh giá thấy nhãn hơi lạ, nhưng người dùng thật hiểu ngay | Ghi lại và loại bỏ, kèm lý do |
-| **1** | Cosmetic | Chỉ là vấn đề về hình thức, không cản trở người dùng làm việc | Hai biểu tượng lệch nhau vài pixel; nhãn viết hoa không đồng nhất | Chỉ sửa nếu còn thời gian |
-| **2** | Minor | Vấn đề nhỏ: gây khó chịu hoặc chậm một chút, người dùng vẫn hoàn thành được | Nút nằm hơi xa nên phải cuộn thêm; thông báo lỗi chưa nói rõ cách sửa | Ưu tiên thấp; đưa vào backlog |
-| **3** | Major | Vấn đề lớn: nhiều người dùng bị chặn lại, mất nhiều thời gian hoặc phải đi đường vòng | Không tìm ra nơi chia sẻ; phải nhập lại dữ liệu sau khi gặp lỗi | Quan trọng, ưu tiên cao; sửa trước khi launch, hoặc ghi rõ lý do chấp nhận |
-| **4** | Catastrophe | Vấn đề nghiêm trọng đến mức người dùng không hoàn thành được việc chính, hoặc gây mất dữ liệu, mất tiền | Nút thanh toán không hoạt động; xoá nhầm mà không thể quay lại | **Bắt buộc sửa trước khi phát hành** |
+| **0** | Not a problem | You do not agree this is a usability problem | One evaluator finds a label slightly odd, but real users understand it at once | Record it and drop it, with the reason |
+| **1** | Cosmetic | Only a matter of appearance; it does not stop users from working | Two icons are a few pixels out of line; label capitalisation is inconsistent | Fix only if time allows |
+| **2** | Minor | A small problem: annoying or slightly slow, but users still finish | A button is a bit far away so users scroll more; an error message does not say how to fix it | Low priority; add to the backlog |
+| **3** | Major | A big problem: many users are blocked, lose a lot of time or must take a detour | Cannot find where to share; must re-enter data after an error | Important, high priority; fix before launch, or record why it is accepted |
+| **4** | Catastrophe | So serious that users cannot complete the main task, or it causes loss of data or money | The payment button does not work; an accidental delete cannot be undone | **Must be fixed before release** |
 
-## Cách quyết định một mức
+## How to decide a level
 
-Một vấn đề được chấm dựa trên ba yếu tố, nhìn chung chứ không cộng điểm:
+A problem is rated on three factors, taken together rather than added up:
 
-| Yếu tố | Câu hỏi | Nghiêng về mức cao khi |
+| Factor | Question | Leans to a higher level when |
 |---|---|---|
-| **Frequency** (tần suất) | Vấn đề này xảy ra thường xuyên đến đâu? Bao nhiêu người gặp? | Hầu hết người dùng gặp, hoặc gặp ở việc chính |
-| **Impact** (tác động) | Khi gặp, người dùng vượt qua dễ hay khó? | Họ bị chặn lại, mất dữ liệu, hoặc không biết cách tiếp tục |
-| **Persistence** (độ dai dẳng) | Chỉ gặp một lần, hay lặp lại mãi? | Người dùng không học được cách né, mỗi lần đều gặp lại |
+| **Frequency** | How often does this problem happen? How many people meet it? | Most users meet it, or meet it in the main task |
+| **Impact** | When users meet it, is it easy or hard to get past? | They are blocked, lose data, or do not know how to continue |
+| **Persistence** | Is it met once, or again and again? | Users cannot learn to avoid it and meet it every time |
 
-Ví dụ: một lỗi hiếm xảy ra nhưng làm mất toàn bộ dữ liệu có thể là mức 4. Một khó chịu xảy ra ở mọi lượt dùng nhưng chỉ tốn một giây có thể là mức 2.
+Example: a rare error that loses all the data can be level 4. An annoyance that happens in every session but costs one second can be level 2.
 
-## Cách chấm
+## How to rate
 
-1. **Chấm sau khi đã xem hết thiết kế,** không chấm giữa chừng. Bạn cần biết bức tranh tổng thể để so sánh các vấn đề với nhau.
-2. **Mỗi người chấm riêng,** rồi mới so sánh. Một người chấm đơn lẻ thường lệch; lấy mức trung bình của 3 người trở lên đáng tin hơn.
-3. **Chấm vấn đề, không chấm giải pháp.** Mức nghiêm trọng nói về tác động lên người dùng, không phải việc sửa dễ hay khó.
-4. **Ghi lý do ngắn** cho mức 3 và 4, để người khác hiểu vì sao.
+1. **Rate after you have seen the whole design,** not midway. You need the overall picture to compare problems with each other.
+2. **Each person rates alone,** then you compare. A single rater is often off; the average of 3 or more people is more reliable.
+3. **Rate the problem, not the solution.** Severity is about the impact on users, not about how easy the fix is.
+4. **Write a short reason** for levels 3 and 4, so others understand why.
 
-## Dùng thang này trong hub
+## Using this scale in the hub
 
-- Mỗi finding là một file trong `insights/findings/` với property `severity` (0 đến 4) và `principle` (xem [Principle checks](principle-checks.md)). Báo cáo tự xếp finding theo mức, và trang Findings trong Stages hiện danh sách.
-- Ở gate Deliver, check 4b yêu cầu findings được xếp theo mức độ quan trọng: dùng thang này.
-- Mức **4** chặn handoff: báo cáo cảnh báo khi còn finding mức 4 có `resolution: open`, và đánh dấu decision bị ảnh hưởng.
-- Mức **3** cần một quyết định rõ: sửa, hoặc chấp nhận như một trade-off và ghi vào `insights/case-log.md`.
-- Mức **0 đến 2** có thể đưa vào backlog sau launch.
+- Each finding is a file in `insights/findings/` with the properties `severity` (0 to 4) and `principle` (see [Principle checks](principle-checks.md)). The report sorts findings by level automatically, and the Findings page in Stages shows the list.
+- At the Deliver gate, check 4b requires findings to be ranked by importance: use this scale.
+- Level **4** blocks handoff: the report warns while a level-4 finding still has `resolution: open`, and marks the decision it affects.
+- Level **3** needs a clear decision: fix it, or accept it as a trade-off and record it in `insights/case-log.md`.
+- Levels **0 to 2** can go to the backlog after launch.
 
-## Cách ghi một finding
+## How to record a finding
 
-| Finding | Principle bị vi phạm | Severity (0 đến 4) | Bằng chứng | Việc cần làm |
+| Finding | Principle violated | Severity (0 to 4) | Evidence | Action |
 |---|---|---|---|---|
-| Một câu mô tả vấn đề, từ góc nhìn người dùng | Mã principle, ví dụ P1 | 0 đến 4, kèm lý do ngắn nếu là 3 hoặc 4 | Mã evidence hoặc bản ghi | Sửa / chấp nhận / hoãn |
+| One sentence describing the problem, from the user's point of view | The principle code, for example P1 | 0 to 4, with a short reason if 3 or 4 | An evidence code or a recording | Fix / accept / defer |
 
-## Nguồn
+## Source
 
 - Nielsen, J. (1994). *Severity Ratings for Usability Problems.* Nielsen Norman Group.
 - Nielsen, J. (1994). *How to Conduct a Heuristic Evaluation.* Nielsen Norman Group.

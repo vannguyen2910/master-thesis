@@ -1,16 +1,18 @@
 # Context
 
-Folder này giữ **thông tin nền của dự án**: sản phẩm là gì, người dùng là ai, quy tắc dữ liệu, design system, câu hỏi còn mở. Đây là thứ AI tool đọc trước tiên ở mọi bước, nên hãy viết cho một người chưa biết gì về dự án.
+This folder holds the **background information of the project**: what the product is, who the users are, data rules, the design system, and open questions. The AI tool reads it first at every step, so write it for someone who knows nothing about the project.
 
 | File | Nội dung |
 |---|---|
-| `product-and-users.md` | Sản phẩm, người dùng, hiện đang ở đâu, và điều bạn chưa biết |
-| `accessibility-rules.md` | Yêu cầu accessibility mà thiết kế phải đạt |
-| `data-rules.md` | Được đưa gì cho AI, không đưa gì, dùng công cụ nào cho việc gì |
-| `design-system-notes.md` | Ghi chú design system dành cho AI coding tool |
-| `glossary.md` | Thuật ngữ của dự án (tuỳ chọn) |
-| `open-questions.md` | Những câu AI cho là nó cần biết thêm |
+| `challenge-and-context.md` | The challenge, who is affected, why now, and the Vietnam lens |
+| `reframing-the-problem.md` | How the problem was first framed, how it was reframed, and the candidate framings |
+| `product-and-users.md` | The product, the users, where the project stands now, and what you do not yet know |
+| `accessibility-rules.md` | Accessibility requirements the design must meet |
+| `data-rules.md` | What you may give the AI, what you may not, and which tool is used for what |
+| `design-system-notes.md` | Design system notes for the AI coding tool |
+| `glossary.md` | Project terms (optional) |
+| `open-questions.md` | Questions the AI says it needs answered |
 
-Muốn thêm một trang nền mới (ví dụ brand voice), thả một file `.md` vào đây: nó tự hiện ở mục **Context** của báo cáo.
+To add a new background page (for example brand voice), drop a `.md` file here: it appears by itself in the **Context** section of the report.
 
-File `README.md` này không hiện trong báo cáo.
+This `README.md` does not appear in the report.

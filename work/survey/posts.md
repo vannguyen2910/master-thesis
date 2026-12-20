@@ -53,6 +53,7 @@ For Reddit r/SampleSize the plan says posts need a flair and a topic title, and 
 ### Post 3: Vietnamese group (Zalo, Facebook)
 Ask the group admin first. The survey itself is in English, so the post says so.
 
+<!-- lang:vi -->
 > **Khảo sát luận văn thạc sĩ: tìm mentor (khoảng 7 phút, ẩn danh)**
 >
 > Chào mọi người! Mình là học viên thạc sĩ UX và Service Design tại SRH Fernhochschule (Đức). Luận văn của mình nghiên cứu cách các dịch vụ mentoring kết nối người học với đúng mentor.
@@ -68,6 +69,7 @@ Ask the group admin first. The survey itself is in English, so the post says so.
 > Link khảo sát: https://qualtricsxm534n7gmtv.qualtrics.com/jfe/form/SV_8hINexMu8KFE0JM
 >
 > Có thắc mắc thì nhắn mình qua <your email> nhé. Nếu bạn biết ai phù hợp, nhờ bạn chia sẻ giúp mình. Cảm ơn mọi người!
+<!-- /lang:vi -->
 
 ## Source and limits
 Built from the consent text, the distribution plan and the owner's link. The "about 7 minutes" figure is the plan's estimate, not a measured time, and the pilot has not been recorded as done. I did not open the link or check that it is live and anonymous. No response rate is promised. Whether the consent page mentions the contact email is not checked here.

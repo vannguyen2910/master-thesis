@@ -1,6 +1,6 @@
 ---
 type: "test-report"
-title: "Báo cáo test"
+title: "Test report"
 stage: "Deliver"
 status: "draft"
 summary: ""
@@ -13,19 +13,19 @@ supports: []
 # embed: false
 ---
 ## Method
-Loại test, số người tham gia, **người thật hay mô phỏng**, công cụ.
+Type of test, number of participants, **real people or simulated**, tool.
 
 ## Results against the baseline
-| Metric | Baseline | Kết quả | Đạt? |
+| Metric | Baseline | Result | Met? |
 |---|---|---|---|
 | | | | |
 
 ## Findings
-| Phát hiện | Mức độ | Bằng chứng | Đề xuất |
+| Finding | Severity | Evidence | Recommendation |
 |---|---|---|---|
 | | | | |
 
 ## Limits
-Điều làm kết quả kém tin cậy.
+What makes the results less reliable.
 
-*Ảnh, video và PDF của tài liệu này: thả vào cùng folder với file này, báo cáo tự hiện. Xem `work/README.md`.*
+*Images, video and PDFs for this document: drop them into the same folder as this file and the report shows them by itself. See `work/README.md`.*

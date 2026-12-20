@@ -6,42 +6,42 @@ status: "draft"
 summary: "The business question, the outcome it should move, who you build for, and what you assume."
 supports: []
 ---
-*Giai đoạn Discover. Cùng xác định với PO và business, hoặc viết thành assumptions nếu bạn không liên hệ được họ.*
+*Discover stage. Define it together with the PO and business, or write it as assumptions if you cannot reach them.*
 
 ## Business question (in their words)
-Đây là đề tài thesis nên chủ dự án tự đặt câu hỏi (nguồn: `work/thesis-expose.md` §4):
+This is a thesis topic, so the project owner sets the question themselves (source: `work/thesis-expose.md` §4):
 
 > How can a peer-to-peer service be designed to match independent experts with learners based on expectations, and enable effective teaching, without relying on formal educator credentials?
 
-Mục tiêu một dòng: giúp chuyên gia chia sẻ và kiếm tiền từ chuyên môn qua mentoring và teaching mà không cần trở thành educator chuyên nghiệp.
+One-line goal: help experts share and earn from their expertise through mentoring and teaching without having to become professional educators.
 
 ## Outcome and success metric
-- Outcome: chuyên gia đóng gói và bán được kiến thức; mentee tìm được mentor đúng kỳ vọng và giữ mối quan hệ dài hạn.
-- Metric và baseline: chưa xác định (unknown)
-- Xác nhận bởi / ngày: chưa có
+- Outcome: experts can package and sell their knowledge; mentees find the mentor that matches their expectations and keep a long-term relationship.
+- Metric and baseline: not yet defined (unknown)
+- Confirmed by / date: not yet
 - Status: assumed
 
 ## Users and constraints
-- **Mentor:** chuyên gia có kinh nghiệm thực tế, không có bằng cấp sư phạm, chưa biết đóng gói offer.
-- **Mentee:** người học, nhiều người còn mới vào nghề và chưa có case study riêng.
-- **Phạm vi thị trường (quyết định D1, 2026-11-03):** đề tài scope global theo domain; Vietnam là lens cho nghiên cứu và cho service dự định chạy. Tuyển người ở Vietnam khi có thể nhưng không hứa kết quả riêng cho Vietnam.
-- **Constraints:** mẫu nhỏ và purposive qua 4 domain; recruitment ngoài domain design có rủi ro lịch; thời gian không đủ để quan sát mối quan hệ kết thúc, nên match quality so với thời lượng chỉ nghiên cứu qua kể lại hồi cứu (xem `work/thesis-expose.md` §9).
+- **Mentor:** an expert with real-world experience and no teaching qualification, who does not yet know how to package an offer.
+- **Mentee:** a learner, many of them new to their field and without a case study of their own.
+- **Market scope (decision D1, 2026-11-03):** the topic is global across domains; Vietnam is the lens for the research and for the service it is meant to run in. Recruit in Vietnam where possible but do not promise Vietnam-specific results.
+- **Constraints:** small purposive sample across 4 domains; recruitment outside the design domain carries scheduling risk; there is not enough time to observe relationships that end, so match quality against duration is studied only through retrospective accounts (see `work/thesis-expose.md` §9).
 
 ## What I already believe
-*Ba đến năm nhận định. Bạn sẽ kiểm tra chúng trong Discover. Tất cả là **assumed**, chưa có evidence từ nguồn đã ẩn danh.*
-1. Vấn đề là matching và enablement, không phải thiếu nguồn cung: nhiều chuyên gia có năng lực nhưng chưa được kiếm tiền, trong khi mentee khó tiếp cận mentor. (assumed)
-2. Mentoring ngắn hạn là triệu chứng của việc kỳ vọng, level và format không khớp ngay từ đầu; match đúng sẽ giữ mối quan hệ dài hơn. (assumed)
-3. Động lực của mentor vượt ra ngoài tiền: passion, community, reputation, recognition, an toàn nghề nghiệp. (assumed)
-4. AI có thể bỏ phần lớn công sức đóng gói kiến thức, nên chuyên gia không cần trở thành educator. (assumed)
-5. Tiêu chí chọn mentor có thể khác giữa hard skill và soft skill. (assumed)
+*Three to five statements. You will test them in Discover. All are **assumed**, with no evidence yet from anonymised sources.*
+1. The problem is matching and enablement, not a shortage of supply: many experts are capable but not yet earning, while mentees struggle to reach a mentor. (assumed)
+2. Short mentoring is a symptom of expectations, level and format not matching from the start; a right match keeps the relationship longer. (assumed)
+3. Mentor motivation goes beyond money: passion, community, reputation, recognition, career security. (assumed)
+4. AI can remove most of the effort of packaging knowledge, so experts do not need to become educators. (assumed)
+5. The criteria for choosing a mentor may differ between hard skills and soft skills. (assumed)
 
 ## Agreement status
 **not available**
-Đề tài do chủ dự án tự đề xuất; supervisor chưa xác nhận (xem `work/thesis-expose.md`, "to be confirmed").
+The topic was proposed by the project owner; the supervisor has not confirmed it (see `work/thesis-expose.md`, "to be confirmed").
 
 ## Open questions for the next conversation
-- Domain nào cho lần tiếp cận đầu tiên? Chủ dự án muốn quyết từ kết quả nghiên cứu (survey Q4, phỏng vấn đầu). Theo dõi ở [D3](../insights/decisions/D3.md).
-- Courses có nằm trong phạm vi không, hay chỉ mentoring? Chưa quyết; chờ survey Q6, Q7 và phỏng vấn. Theo dõi ở [D2](../insights/decisions/D2.md).
-- Mô hình giá và monetisation (ý tưởng subscription). Chưa quyết; theo dõi ở [D4](../insights/decisions/D4.md).
-- Metric thành công nào và baseline lấy từ đâu?
-- ~~Phạm vi thị trường: giữ global với lớp Vietnam, hay thu hẹp?~~ Đã quyết định: global, Vietnam là lens (xem `insights/decisions/D1.md`). Còn cần supervisor xác nhận.
+- Which domain for the first approach? The project owner wants to decide from research results (survey Q4, first interviews). Tracked in [D3](../insights/decisions/D3.md).
+- Are courses in scope, or only mentoring? Not decided; waiting for survey Q6, Q7 and the interviews. Tracked in [D2](../insights/decisions/D2.md).
+- Pricing and monetisation model (subscription idea). Not decided; tracked in [D4](../insights/decisions/D4.md).
+- Which success metric, and where does the baseline come from?
+- ~~Market scope: keep global with a Vietnam layer, or narrow it?~~ Decided: global, with Vietnam as the lens (see `insights/decisions/D1.md`). The supervisor still needs to confirm.

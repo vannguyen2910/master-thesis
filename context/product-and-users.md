@@ -1,39 +1,39 @@
 # Product and users
 
-*Nửa trang, đã ẩn danh. File này được đưa vào các bước AI trước tiên, nên hãy viết cho người đọc chưa biết gì về dự án.*
+*Half a page, anonymised. This file goes into the AI steps first, so write it for a reader who knows nothing about the project.*
 
 ## The product
-Một service peer-to-peer giúp các chuyên gia đóng gói và chia sẻ kiến thức qua mentoring và teaching, kiếm tiền từ chuyên môn của mình mà không cần trở thành educator chuyên nghiệp. Service ghép mentee với mentor theo kỳ vọng của mentee, và tạo môi trường để mối quan hệ mentoring kéo dài thay vì chỉ vài buổi. AI được dùng xuyên suốt hành trình (packaging, matching, onboarding), không chỉ như một xu hướng thị trường.
+A peer-to-peer service that helps experts package and share their knowledge through mentoring and teaching, earning from their expertise without having to become professional educators. The service matches mentees with mentors according to the mentee's expectations, and creates an environment where the mentoring relationship lasts rather than ending after a few sessions. AI is used across the whole journey (packaging, matching, onboarding), not only as a market trend.
 
-Đây là đề tài thesis (Master of UX and Service Design, SRH). Thị trường: global, tập trung vào Vietnam.
+This is a thesis topic (Master of UX and Service Design, SRH). Market: global, with a focus on Vietnam.
 
 ## The users
-**Mentor** (chuyên gia có kinh nghiệm thực tế, không có bằng cấp sư phạm). Job to be done: biến điều mình biết thành một offer có thể dạy và bán được, tìm mentee phù hợp lâu dài, và xây reputation, community, recognition cùng thu nhập. Pain point (assumed, chưa kiểm chứng bằng phỏng vấn):
-- Không biết bắt đầu từ đâu khi đóng gói offer.
-- Phải bỏ nhiều công sức chứng minh bản thân trên các platform cạnh tranh, không đảm bảo có mentee dài hạn.
+**Mentor** (an expert with real-world experience and no teaching qualification). Job to be done: turn what they know into an offer that can be taught and sold, find mentees who fit over the long term, and build reputation, community, recognition and income. Pain points (assumed, not yet checked by interviews):
+- They do not know where to start when packaging an offer.
+- They spend a lot of effort proving themselves on competing platforms, with no guarantee of a long-term mentee.
 
-**Mentee** (người học, nhiều người còn mới vào nghề). Job to be done: tìm mentor đúng với kỳ vọng của mình và được hướng dẫn đủ lâu để thực hành và tiến bộ. Pain point (assumed):
-- Chi phí tìm mentor cao.
-- Khó tìm mentor phù hợp, hoặc tìm được nhưng mentor không có lịch.
-- Không có case study riêng nên cần mentor hướng dẫn cụ thể.
-- Chương trình mentoring trên thị trường thường ngắn, trong khi kỳ vọng là dài hạn.
+**Mentee** (a learner, many of them new to their field). Job to be done: find a mentor who matches their expectations and be guided for long enough to practise and progress. Pain points (assumed):
+- Finding a mentor costs a lot.
+- It is hard to find a suitable mentor, or the mentor is found but has no time.
+- They have no case study of their own, so they need a mentor to guide them concretely.
+- Mentoring programmes on the market are usually short, while the expectation is long-term.
 
-Domain cho các comparative case (theo exposé): coding, ngôn ngữ, design, soft skill (leadership hoặc career coaching). Domain cho lần tiếp cận đầu tiên: chưa chọn.
+Domains for the comparative cases (per the exposé): coding, languages, design, soft skills (leadership or career coaching). Domain for the first approach: not chosen yet.
 
 ## Where it stands now
-Giai đoạn Discover: desk research và PESTEL (xem `work/research-log.md`, `work/pestel/index.md`), exposé ở dạng draft (`work/thesis-expose.md`). Chưa có phỏng vấn, chưa có flow hay màn hình được xác nhận, chưa có số liệu người dùng. Số liệu thị trường (nguồn 360iResearch, Circle, Gloat) nằm trong exposé.
+Discover stage: desk research and PESTEL (see `work/research-log.md`, `work/pestel/index.md`), exposé as a draft (`work/thesis-expose.md`). No interviews yet, no confirmed flow or screens, no user numbers. Market figures (sources 360iResearch, Circle, Gloat) are in the exposé.
 
 ## What success might look like
-*Đoán cũng được. Ghi **assumed** cho đến khi PO xác nhận.*
-- **assumed:** Mentee tìm được mentor đúng kỳ vọng và mối quan hệ kéo dài hơn các engagement ngắn hiện nay.
-- **assumed:** Mentor kiếm được thu nhập và còn nhận được reputation, community, recognition, không chỉ tiền.
-- **assumed:** Mentor không cần kỹ năng sư phạm vẫn dạy hiệu quả nhờ AI hỗ trợ đóng gói.
+*Guessing is fine. Write **assumed** until the PO confirms.*
+- **assumed:** Mentees find a mentor who matches their expectations, and the relationship lasts longer than today's short engagements.
+- **assumed:** Mentors earn income and also gain reputation, community and recognition, not only money.
+- **assumed:** Mentors without teaching skills can still teach effectively, thanks to AI help with packaging.
 
 ## What I do not know
-- Domain nào nên làm đầu tiên.
-- Mentee thực sự dùng tiêu chí nào để đánh giá "đúng mentor", và tiêu chí đó có khác giữa hard skill và soft skill không.
-- Điều gì ngăn chuyên gia đóng gói kiến thức thành offer có trả phí.
-- Có những mentee profile và mentor profile nào khác nhau giữa các domain (motivation, level, kỳ vọng, budget, style, availability, cách định giá).
-- Ngoài thu nhập, điều gì thúc đẩy chuyên gia chia sẻ (passion, community, reputation, recognition, job security) và nó định hình mong muốn với service ra sao.
-- AI giảm friction ở đâu trong hành trình, và ở đâu làm mất trust.
-- Match quality có liên quan đến thời gian kéo dài của mối quan hệ không (chỉ có thể nghiên cứu qua kể lại hồi cứu).
+- Which domain to do first.
+- What criteria mentees really use to judge "the right mentor", and whether those criteria differ between hard skills and soft skills.
+- What stops experts from packaging their knowledge into a paid offer.
+- What different mentee and mentor profiles exist across domains (motivation, level, expectations, budget, style, availability, how they price).
+- Beyond income, what motivates experts to share (passion, community, reputation, recognition, job security) and how that shapes what they want from the service.
+- Where AI reduces friction in the journey, and where it loses trust.
+- Whether match quality is related to how long the relationship lasts (this can only be studied through retrospective accounts).

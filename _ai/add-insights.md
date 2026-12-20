@@ -1,66 +1,66 @@
 # Workflow: Add insights from new research
 
-Biến một tài liệu nghiên cứu mới (phỏng vấn, khảo sát, kết quả test) thành các item trong `insights/`, để insight mới hiện ở trang Insights và nối được về nhu cầu, hypothesis, decision phía sau.
+Turn a new research document (interview, survey, test result) into items in `insights/`, so the new insight appears on the Insights page and can be linked to the needs, hypotheses and decisions behind it.
 
-*Trạng thái: bản nháp. Hãy thử trên một tài liệu thật và chỉnh theo cách bạn làm trước khi dựa vào nó.*
+*Status: draft. Try it on one real document and adjust it to how you work before relying on it.*
 
 | | |
 |---|---|
-| Khi nào | Sau khi bạn thêm một file nghiên cứu vào `work/` (hoặc `work/<tên>/index.md`) và muốn đưa điều học được vào hub |
-| Làm trước | Ẩn danh dữ liệu, lưu một mốc (commit hoặc copy folder) |
-| Working file | Không có. Kết quả ghi vào `insights/` và property `supports` của tài liệu |
-| Liên quan | `_ai/new-item.py` (tạo item), `_ai/refresh-hub.md` (kiểm tra warnings sau đó) |
+| When | After you add a research file to `work/` (or `work/<name>/index.md`) and want to bring what it taught into the hub |
+| Before | Anonymise the data, save a checkpoint (commit or copy the folder) |
+| Working file | None. The result is written into `insights/` and the `supports` property of the document |
+| Related | `_ai/new-item.py` (creates items), `_ai/refresh-hub.md` (checks the warnings afterwards) |
 
-Hub **không tự rút insight** từ file ở `work/`. Workflow này là bước làm việc đó, và bạn là người duyệt trước khi bất cứ file nào được tạo.
+The hub **does not draw insights by itself** from files in `work/`. This workflow is the step that does it, and you are the one who approves before any file is created.
 
 ## Step 1: Propose (AI)
 
 **Who:** AI
-**Input:** Tài liệu mới (một file duy nhất), danh sách item hiện có trong `insights/` (mã và title), `standards/principle-checks.md`
-**Output:** Một bảng đề xuất ngay trong chat. **Chưa tạo file nào.**
+**Input:** The new document (a single file), the list of existing items in `insights/` (code and title), `standards/principle-checks.md`
+**Output:** A table of proposals right in the chat. **No file is created yet.**
 
 **Instruction:**
-> Đọc tài liệu mới. Đề xuất các insight có trong chính tài liệu đó, mỗi insight một dòng của bảng gồm: (1) trích ngắn hoặc mã quote làm nguồn, (2) loại item đề xuất (evidence, opportunity, finding, hypothesis), (3) title một câu, (4) quan hệ với item đã có (`tests`, `serves`, `found_in`...) bằng mã có thật, (5) nó **củng cố**, **mâu thuẫn** hay **mới** so với item hiện có, (6) độ chắc chắn: một nguồn hay nhiều nguồn.
+> Read the new document. Propose the insights that are in the document itself, one table row per insight with: (1) a short excerpt or quote code as the source, (2) the proposed item type (evidence, opportunity, finding, hypothesis), (3) a one-sentence title, (4) the relation to existing items (`tests`, `serves`, `found_in`...) using real codes, (5) whether it **supports**, **contradicts** or is **new** compared with existing items, (6) the certainty: one source or several.
 >
-> Quy tắc: chỉ dùng điều có trong tài liệu, không suy diễn thêm. Một buổi phỏng vấn hay một cuộc test luôn là một evidence; chỉ đề xuất opportunity mới khi nhu cầu chưa có trong danh sách. Nếu insight mâu thuẫn một item đã có, nói rõ và đừng gộp. Đừng đặt decision nào thành `accepted`, và đừng tự chọn thứ hạng hay impact: để trống để tôi quyết.
+> Rules: use only what is in the document, with no extra inference. An interview or a test is always one evidence item; propose a new opportunity only when the need is not already in the list. If an insight contradicts an existing item, say so and do not merge them. Do not set any decision to `accepted`, and do not choose the rank or impact yourself: leave them blank for me to decide.
 
-**Check:** Mở tài liệu và đối chiếu ba dòng bất kỳ: nguồn có đúng ở đó không?
-**Failure sign:** Có insight không có nguồn trong tài liệu; mã item trong cột quan hệ không tồn tại; AI gộp một insight mâu thuẫn vào item cũ mà không nói.
+**Check:** Open the document and check any three rows: is the source really there?
+**Failure sign:** An insight has no source in the document; an item code in the relation column does not exist; the AI merged a contradicting insight into an old item without saying so.
 
 ## Step 2: Decide (YOU)
 
 **Who:** YOU
-**Input:** Bảng đề xuất ở step 1
-**Output:** Danh sách dòng được duyệt, kèm chỉnh sửa của bạn
+**Input:** The table of proposals from step 1
+**Output:** The list of approved rows, with your edits
 
-Với mỗi dòng chọn một: giữ, sửa title hoặc quan hệ, hoặc cắt. Với opportunity mới, tự nói `impact`, `confidence` và lý do xếp hạng (hoặc để trống và bổ sung sau).
+For each row choose one: keep, edit the title or relation, or cut. For a new opportunity, state the `impact`, `confidence` and the reason for the rank yourself (or leave them blank and add them later).
 
-**Check:** Bạn bảo vệ được từng dòng được giữ bằng cách chỉ vào đoạn trong tài liệu không?
-**Failure sign:** Giữ một dòng chỉ vì AI viết nghe hợp lý.
+**Check:** Can you defend each kept row by pointing to the passage in the document?
+**Failure sign:** Keeping a row only because the AI's wording sounded right.
 
 ## Step 3: Create the items (AI)
 
 **Who:** AI
-**Input:** Các dòng đã duyệt ở step 2
-**Output:** Các file mới trong `insights/<loại>/`
+**Input:** The rows approved in step 2
+**Output:** New files in `insights/<type>/`
 
 **Instruction:**
-> Với từng dòng đã duyệt, chạy `python3 _ai/new-item.py <loại> --title "..." <các quan hệ> --no-build`. Evidence của một buổi phỏng vấn hoặc test đã diễn ra: `--status run --participants <số người>`. Không ghi đè file. Sau khi tạo xong, điền phần nội dung của từng file bằng điều có trong tài liệu, kèm nguồn. Nếu lệnh báo mã không tồn tại, dừng và hỏi tôi, đừng đoán.
+> For each approved row, run `python3 _ai/new-item.py <type> --title "..." <relations> --no-build`. For the evidence of an interview or test that has taken place: `--status run --participants <number of people>`. Do not overwrite files. After creating them, fill in the body of each file with what is in the document, with the source. If the command says a code does not exist, stop and ask me; do not guess.
 
-**Check:** Mở hai file vừa tạo: title, quan hệ và nguồn khớp với dòng bạn đã duyệt?
-**Failure sign:** Số file tạo ra nhiều hơn số dòng được duyệt; item có `status: run` nhưng buổi test chưa từng chạy.
+**Check:** Open the two files just created: do the title, relations and source match the row you approved?
+**Failure sign:** More files were created than rows approved; an item has `status: run` but the test never ran.
 
 ## Step 4: Link the document (AI)
 
 **Who:** AI
-**Input:** Tài liệu mới và mã các item vừa tạo hoặc bị ảnh hưởng
-**Output:** Property `supports` trong phần đầu của tài liệu
+**Input:** The new document and the codes of the items just created or affected
+**Output:** The `supports` property at the top of the document
 
 **Instruction:**
-> Điền `supports` của tài liệu bằng mã các item vừa tạo và các item đã có mà tài liệu củng cố hoặc mâu thuẫn. Chỉ sửa property này; không sửa nội dung tài liệu.
+> Fill the document's `supports` with the codes of the items just created and the existing items that the document supports or contradicts. Edit only this property; do not edit the content of the document.
 
-**Check:** Mở tài liệu trong báo cáo: dòng "Hỗ trợ cho" liệt kê đúng các item?
-**Failure sign:** `supports` trỏ tới item không liên quan.
+**Check:** Open the document in the report: does the "Supports" line list the right items?
+**Failure sign:** `supports` points to an unrelated item.
 
 ## Step 5: Rebuild and read the warnings (YOU)
 
@@ -68,7 +68,7 @@ Với mỗi dòng chọn một: giữ, sửa title hoặc quan hệ, hoặc cắ
 **Input:** Toàn bộ hub
 **Output:** `index.html` mới
 
-Chạy `python3 _ai/export-hub.py`, mở trang **Insights** để xem item mới, rồi đọc mục warnings ở Overview: opportunity mới chưa có decision, hypothesis chưa có test, metric chưa có target là việc cần làm tiếp. Nếu muốn buổi nghiên cứu này hiện ở trang Evidence trong Stages, thêm tên file vào cột **Từ work** của dòng `evidence` trong `stages/README.md`.
+Run `python3 _ai/export-hub.py`, open the **Insights** page to see the new items, then read the warnings section on the Overview: a new opportunity with no decision, a hypothesis with no test, a metric with no target are the next jobs. If you want this research session to appear on the Evidence page in Stages, add the file name to the **From work** column of the `evidence` row in `stages/README.md`.
 
-**Check:** Mỗi insight bạn đã duyệt có thể tìm thấy ở Insights, và đi ngược được về tài liệu?
-**Failure sign:** Item mới không nối với gì (nằm trong nhóm "Chưa nối vào opportunity nào").
+**Check:** Can each insight you approved be found in Insights, and traced back to the document?
+**Failure sign:** A new item is linked to nothing (it sits in the group "Not linked to any opportunity").

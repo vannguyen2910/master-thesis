@@ -11,11 +11,11 @@ follows: []
 solutions: []
 pulls_against: []
 ---
-*Cách dùng: copy file này vào folder `insights/decisions/`, đặt tên theo mã tiếp theo (ví dụ `D1.md`), điền title, sửa `tests` về hypothesis có thật, rồi xoá dòng này. `follows` và `pulls_against` trỏ tới principle, ví dụ `"[[principle-checks|P1]]"`.*
+*How to use: copy this file into `insights/decisions/`, name it with the next code (for example `D1.md`), fill in the title, point `tests` at a real hypothesis, then delete this line. `follows` and `pulls_against` point to principles, for example `"[[principle-checks|P1]]"`.*
 
-*Cách dùng thêm: `solutions`: mã giải pháp (ví dụ A4, P3) mà decision này thực hiện; sơ đồ flow dùng nó để gắn mã decision lên node. `owner`: người chịu trách nhiệm về decision này. `decided_on`: ngày (YYYY-MM-DD). `state`: `proposed` (đề xuất), `accepted` (đã chấp nhận), `shipped`, `superseded` hoặc `dropped`.*
+*More notes: `solutions`: the solution codes (for example A4, P3) that this decision implements; flow diagrams use it to put the decision code on a node. `owner`: who is responsible for this decision. `decided_on`: date (YYYY-MM-DD). `state`: `proposed`, `accepted`, `shipped`, `superseded` or `dropped`.*
 
 ## Why
-[Lý do thiết kế, và nó trả lời nhu cầu nào.]
+[The design rationale, and which need it answers.]
 
-*Ảnh wireframe hoặc screenshot cho decision này: thả vào `work/<tên>/` rồi chèn bằng `![mô tả](../../work/<tên>/<ảnh>.png)`.*
+*Wireframe image or screenshot for this decision: drop it into `work/<name>/` and insert it with `![description](../../work/<name>/<image>.png)`.*

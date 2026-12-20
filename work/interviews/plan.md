@@ -25,16 +25,19 @@ Do not recruit people who depend on you (students you mentor, people who report 
 
 
 ### Screener (5 questions, by message or form)
+<!-- lang:vi -->
 1. Lĩnh vực chuyên môn chính của anh/chị là gì? (coding / ngôn ngữ / design / leadership hoặc career coaching / khác)
 2. Anh/chị có bao nhiêu năm kinh nghiệm trong lĩnh vực đó?
 3. Anh/chị đã từng mentor hoặc dạy kèm ai chưa? Nếu rồi: có trả phí không, ở đâu (nền tảng hay trực tiếp)?
 4. Anh/chị hiện sống ở đâu (quốc gia)?
 5. Anh/chị có từng học nghiệp vụ sư phạm không? (có / không)
+<!-- /lang:vi -->
 
 Record the answers under the participant code only. Pick the first five to cover the table above, then fill by availability.
 
 
 ### Recruitment message (Vietnamese, paste and adapt)
+<!-- lang:vi -->
 > Chào anh/chị <tên>,
 >
 > Mình là <tên của bạn>, học viên thạc sĩ UX và Service Design tại SRH Fernhochschule. Mình đang làm luận văn về cách thiết kế một dịch vụ mentoring để các chuyên gia đóng gói và chia sẻ kinh nghiệm, và kết nối với người học phù hợp.
@@ -46,6 +49,7 @@ Record the answers under the participant code only. Pick the first five to cover
 > Anh/chị có thể cho mình một khung giờ trong tuần 23 đến 29/11 không? Liên hệ: <email của bạn>.
 >
 > Cảm ơn anh/chị rất nhiều!
+<!-- /lang:vi -->
 
 
 ### Consent (Vietnamese version of ethics plan, 5.1)
@@ -67,7 +71,7 @@ Ghi âm: Nếu anh/chị đồng ý, mình ghi âm (và hình nếu gọi video)
 gỡ băng. Bản ghi sẽ được xóa sau <thời hạn lưu trữ>.
 
 Dữ liệu của anh/chị: Tên anh/chị không xuất hiện trong luận văn. Mình dùng
-mã (ví dụ P03) và chỉ mô tả anh/chị theo vai trò và lĩnh vực chung. Trích dẫn
+mã (ví dụ I03) và chỉ mô tả anh/chị theo vai trò và lĩnh vực chung. Trích dẫn
 được dùng ẩn danh. Bản gỡ băng đã ẩn danh có thể nằm trong phụ lục.
 
 Tự nguyện: Anh/chị có thể bỏ qua câu hỏi, dừng bất cứ lúc nào và rút lại dữ

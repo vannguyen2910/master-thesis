@@ -491,7 +491,7 @@ def collect(case):
         ref.append(Page(pid, os.path.join(ref_dir, st + ".md"), "ref", lab))
     # Context pages: every .md in context/ (README.md excluded), the usual ones first.
     ctx_dir = os.path.join(case, "context")
-    cfirst = ["product-and-users", "accessibility-rules", "data-rules", "design-system-notes", "glossary", "open-questions"]
+    cfirst = ["challenge-and-context", "reframing-the-problem", "product-and-users", "accessibility-rules", "data-rules", "design-system-notes", "glossary", "open-questions"]
     cstems = sorted(f[:-3] for f in os.listdir(ctx_dir) if f.endswith(".md") and f.lower() != "readme.md") if os.path.isdir(ctx_dir) else []
     for st in [x for x in cfirst if x in cstems] + [x for x in cstems if x not in cfirst]:
         ctx.append(Page(st, os.path.join(ctx_dir, st + ".md"), "ref", None))
@@ -1804,7 +1804,7 @@ class Artifact(object):
 
 METHOD_ORDER = [
     # Discover
-    "scope", "stakeholder-map", "assumptions-map", "evaluate-current-experience", "analytics-review", "field-observation",
+    "scope", "stakeholder-map", "system-map", "rich-picture", "learning-curve", "system-map-methods", "assumptions-map", "evaluate-current-experience", "analytics-review", "field-observation",
     "survey-results", "user-voice-synthesis", "competitor-analysis",
     # Define
     "affinity-map", "personas", "journey-map", "frame-opportunity", "prioritization", "design-principles", "problem-brief",
@@ -2568,7 +2568,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
     cdocs = "".join('<section class="doc" id="%s" data-title="%s"><a class="back" href="#/context">← Context</a><div class="reading">%s</div>%s</section>' % (
         p.id, esc(p.label), ref_html(p), srcfile(p.path)) for p in ctx)
     v_context = ('<section class="view reference" id="v-context"><div class="wrap"><div class="jlist"><h1>Context</h1>'
-                 '<p class="lede">Background for the project: product and users, rules, design system, open questions.</p>%s<div class="jcards">%s</div></div>%s</div></section>') % (
+                 '<p class="lede">Start with the Challenge and Context and the Reframing the Problem, then the product and users, rules, design system and open questions.</p>%s<div class="jcards">%s</div></div>%s</div></section>') % (
         where(["context/"], "drop a <code>.md</code> file into the folder and the page appears here. The AI tool reads this folder first."), ccards, cdocs) if ctx else ""
 
     # --- documents (artifacts)

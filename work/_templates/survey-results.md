@@ -1,6 +1,6 @@
 ---
 type: "survey-results"
-title: "Kết quả khảo sát"
+title: "Survey results"
 stage: "Discover"
 status: "draft"
 summary: ""
@@ -13,16 +13,16 @@ supports: []
 # embed: false
 ---
 ## Method and sample
-Công cụ, thời gian, số phản hồi hợp lệ, cách tuyển. Ghi rõ độ lệch của mẫu.
+Tool, dates, number of valid responses, how people were recruited. State the sample bias clearly.
 
 ## Key results
-| Câu hỏi | Kết quả | n |
+| Question | Result | n |
 |---|---|---|
 | | | |
 
 ## What surprised us
 
 ## Limits
-Mẫu nhỏ, độ lệch, câu hỏi nhiều lựa chọn có thể đánh giá thấp điều gì.
+Small sample, bias, and what multiple-choice questions may underestimate.
 
-*Ảnh, video và PDF của tài liệu này: thả vào cùng folder với file này, báo cáo tự hiện. Xem `work/README.md`.*
+*Images, video and PDFs for this document: drop them into the same folder as this file and the report shows them by itself. See `work/README.md`.*
