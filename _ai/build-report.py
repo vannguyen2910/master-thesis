@@ -124,6 +124,42 @@ def _is_sep(line):
     return s.startswith("|") and re.fullmatch(r"\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?", s) is not None
 
 
+CODE_LINK = None  # set by build(): callable(text, src) -> text; links question, assumption and item codes
+
+
+def _make_code_linker(case_root, G, principles, chip, by_path, esc):
+    """Link each registered code in running text to its definition. Ambiguous codes are left as text."""
+    import importlib.util
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "code-ids.py")
+    if not os.path.isfile(path):  # a copy of this script without code-ids.py still builds
+        return None
+    spec = importlib.util.spec_from_file_location("code_ids", path)
+    ci = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ci)
+    defs = ci.definitions(case_root)
+
+    def link(text, src):
+        if re.search(r"solution codes?", text, re.I):
+            return text
+        here = by_path.get(os.path.normcase(os.path.abspath(src)))
+        rel = os.path.relpath(src, case_root).replace(os.sep, "/")
+
+        def sub(m):
+            code = m.group(1)
+            if ci.classify(code, text, rel) in ("participant", "solution"):
+                return code
+            if code in G.items or code in principles:
+                return chip(code)
+            d = defs.get(code)
+            slug = d and by_path.get(os.path.normcase(os.path.abspath(os.path.join(case_root, d[1]))))
+            if not slug or slug == here:
+                return code
+            return '<a class="chip" href="#/%s" title="%s">%s</a>' % (slug, esc(d[2][:120]), code)
+        return ci.CODE.sub(sub, text)
+    link.undefined = ci.audit(case_root)["dangling"]
+    return link
+
+
 class Renderer(object):
     def __init__(self, src_path, resolver, problems):
         self.src = src_path
@@ -172,6 +208,8 @@ class Renderer(object):
 
         text = re.sub(r"!?\[([^\]]*)\]\(([^)\s]+)\)", stash_link, text)
         text = self._emph(text)
+        if CODE_LINK:
+            text = CODE_LINK(text, self.src)
         text = re.sub(r"\x00L(\d+)\x00", lambda m: links[int(m.group(1))], text)
         text = re.sub(r"\x00C(\d+)\x00", lambda m: codes[int(m.group(1))], text)
         return text
@@ -272,7 +310,9 @@ class Renderer(object):
             if not buf:
                 buf.append(lines[i].strip())
                 i += 1
-            out.append("<p>%s</p>" % self.inline(" ".join(buf)))
+            para = " ".join(buf)
+            cap = ' class="caption"' if re.match(r"\*\*(Table|Figure)\s+\d", para) else ""  # styled as a caption
+            out.append("<p%s>%s</p>" % (cap, self.inline(para)))
         return "\n".join(out)
 
     def _list(self, lines, i):
@@ -1364,6 +1404,21 @@ html[data-theme] th{background:none}
 """
 CSS += MIN_CSS
 
+# Type scale for every page (Overview, Context, Stages, Work, Insights, Standards, Guide): one clear step per
+# level, body 16px, captions smaller than body. Card headings (.acard, .jcard, .icard, .ovcard h3) keep their size.
+# Selectors are specific enough to beat the per-theme heading rules.
+CSS += r"""
+body{font-size:16px}
+main .ihead h1{font-size:2rem}
+main .reading p,main .reading li{font-size:1rem;line-height:1.7;color:var(--ink)}
+main h1{font-size:2rem;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+main .reading h2,main .doc>h2,main .wrap>h2,main .backlinks h2{font-size:1.625rem;line-height:1.3;font-weight:700;letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:56px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+main .reading h3{font-size:1.25rem;line-height:1.35;font-weight:700;letter-spacing:0;text-transform:none;color:var(--ink);margin:36px 0 8px}
+main .reading h4{font-size:1.0625rem;line-height:1.4;font-weight:700;color:var(--link);margin:26px 0 6px;padding-left:10px;border-left:3px solid var(--purple)}
+main .reading p.caption{font-size:.875rem;line-height:1.5;color:var(--muted);margin:26px 0 8px}
+main .reading p.caption strong{color:var(--ink);font-weight:600}
+"""
+
 # Item references (H1, D2, T1...) are plain underlined links, not badges.
 # The extra .chip repeats make this win over the per-theme badge colours.
 CSS += r"""
@@ -1605,7 +1660,7 @@ THEME_CSS = r"""
 [data-theme=minimal] .mcard{border:0;border-radius:16px;box-shadow:0 0 2px 0 rgba(145,158,171,.2),0 12px 24px -4px rgba(145,158,171,.12);background:#fff;overflow:hidden}
 [data-theme=minimal] .fig{border:0;border-radius:16px;box-shadow:0 0 2px 0 rgba(145,158,171,.2),0 12px 24px -4px rgba(145,158,171,.12)}
 [data-theme=minimal] .st{border:0;border-radius:6px;background:rgba(145,158,171,.16);color:#454f5b;font-weight:700;line-height:22px}
-[data-theme=minimal] .st-verified{background:rgba(34,197,94,.16);color:#118d57}
+[data-theme=minimal] .st-verified,[data-theme=minimal] .st-done{background:rgba(34,197,94,.16);color:#118d57}
 [data-theme=minimal] .st-draft{background:rgba(255,171,0,.16);color:#b76e00;border:0}
 [data-theme=minimal] .st-simulated,[data-theme=minimal] .st-planned{background:rgba(0,184,217,.16);color:#006c9c;border:0}
 [data-theme=minimal] .pn{border-top:1px dashed var(--line)}
@@ -1706,7 +1761,7 @@ ART_TYPES = {
     "assumptions-map": "Assumptions map", "heuristic-evaluation": "Heuristic evaluation", "opportunity-solution-tree": "Opportunity solution tree",
 }
 STAGES = ["Setup", "Discover", "Define", "Develop", "Deliver", "Learn"]
-ART_STATUS = {"verified": "Verified", "draft": "Draft", "simulated": "Simulated", "planned": "Planned"}
+ART_STATUS = {"done": "Done", "verified": "Verified", "draft": "Draft", "simulated": "Simulated", "planned": "Planned"}
 IMG_EXT = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif", ".bmp"}
 HEAVY_BYTES = 2500 * 1024  # an image above this makes the report slow to open and to send
 NOT_IN_BROWSERS = {".heic", ".heif", ".tif", ".tiff", ".psd", ".raw", ".ai", ".sketch", ".fig"}
@@ -1762,6 +1817,13 @@ METHOD_ORDER = [
 ]
 
 
+def _hidden(path):
+    """A file whose front matter says `hub: false` stays out of the report (working notes for the owner)."""
+    with open(path, encoding="utf-8") as f:
+        head = f.read(800)
+    return bool(re.match(r"---\n(?:.*\n)*?hub:\s*(?:false|\"false\"|\"hidden\")\s*\n(?:.*\n)*?---", head))
+
+
 def collect_artifacts(case):
     base = os.path.join(case, "work")
     out = []
@@ -1772,6 +1834,8 @@ def collect_artifacts(case):
             continue
         full = os.path.join(base, name)
         if os.path.isfile(full) and name.endswith(".md"):
+            if _hidden(full):
+                continue
             out.append(Artifact(name[:-3], full, None))
         elif os.path.isdir(full) and os.path.isfile(os.path.join(full, "index.md")):
             # a folder is a document only when it has an index.md (sources/, original-docs/ stay plain folders)
@@ -1996,6 +2060,12 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
         if i in principles:
             return '<a class="%s t-P" href="#/principles" title="%s">%s</a>' % (cls, esc(principles[i][0]), esc(item_name(i)))
         return '<span class="%s">%s</span>' % (cls, esc(i))
+
+    global CODE_LINK
+    CODE_LINK = _make_code_linker(case, G, principles, chip, by_path, esc)
+    for _code, _where in getattr(CODE_LINK, "undefined", []):  # one warning per code, not per mention
+        if _where != "template-only":
+            problems.append("Code %s is used (%s) but has no definition" % (_code, ", ".join(_where[:2])))
 
     def iref(i):
         """Where there is room: the item's full title as the link. Two items with the same title get their name appended."""

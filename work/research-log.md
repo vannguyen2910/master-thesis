@@ -46,13 +46,24 @@ supports: []
 
 ## Entries
 
+### 2026-12-20 · 1.5 Survey · Survey report for the thesis (AI draft)
+- **Tags:** #global #vietnam #survey
+- **Goal of this session:** Write a survey report for the thesis that follows published reporting standards
+- **What I did:** Read three sources (AAPOR disclosure standards, Eysenbach 2004 CHERRIES, AAPOR 2012 statement on margins of error), made a 21-row checklist, wrote [survey report](survey/report.md), added `work/survey/check-report.py`
+- **Sources / data used:** [AAPOR_2026_DisclosureStandards](literature/notes/AAPOR_2026_DisclosureStandards.md), [Eysenbach_2004_CHERRIES](literature/notes/Eysenbach_2004_CHERRIES.md), [AAPOR_2012_CredibilityInterval](literature/notes/AAPOR_2012_CredibilityInterval.md); the anonymised survey file
+- **Findings:** Corrected an earlier mistake: S017 is a consent decline marked finished, not a blank completed response. 87 usable responses; 98 agreed, 87 finished (completion 89%)
+- **Decisions and why:** No margin of error or significance tests, because AAPOR (2012) says valid margins cannot be built from opt-in surveys. The owner decided the report is for the thesis (supervisor and classmates)
+- **Problems / open questions:** The live Qualtrics questionnaire differs from `questionnaire.md` (Q4 options); export it for Appendix A. Ethics confirmation, pilot, duplicate-entry setting and channel are `unknown`. Thesis formatting rules unknown
+- **Next step:** Owner recomputes three figures, confirms excluding S017, supplies the Qualtrics export and the thesis rules
+- **Time spent:**
+
 ### 2026-12-20 · 1.5 Survey · Mentee survey closed, first counts (AI draft)
 - **Tags:** #global #vietnam #survey
 - **Goal of this session:** Turn the survey export into counts per question and see what it supports
 - **What I did:** Ran `work/survey/anonymise.py` (owner), counted all closed questions with `work/survey/summarise.py`, read and grouped the open answers (Q7, Q21, Q29), wrote [survey results](survey/results.md)
 - **Sources / data used:** `work/sources/anonymised/survey-mentees-2026-12.csv` (88 completed responses, S001 to S088; raw export in `_raw-private/`). Collected 2026-11-13 to 2026-12-20
 - **Findings:** Counts only, see the results page. Examples: 65 of 87 have had a mentor; 42 would pay, 35 only if there is no free option, 10 would not; identity verified, reviews and work examples are the strongest trust signs in Q23. All `stated` by respondents in this sample
-- **Decisions and why:** The owner decided no further anonymisation is needed (no sensitive information, respondents agreed to the use of their answers). 11 unfinished rows and 1 preview are not counted. Whether to exclude blank S017 is the owner's call
+- **Decisions and why:** The owner decided no further anonymisation is needed (no sensitive information, respondents agreed to the use of their answers). 11 unfinished rows and 1 preview are not counted. S017 declined consent and should be excluded (87 usable); the owner confirms
 - **Problems / open questions:** Channel unknown; Vietnam is 37 of 88; English-only questionnaire; the pilot was never logged; eight similar-sounding English answers from Vietnam (possible AI help, not proven); the 100 target was not reached after cleaning (88)
 - **Next step:** Owner reviews data-quality notes; propose insights from the results (`_ai/add-insights.md`); decide the exact n to report
 - **Time spent:**
@@ -206,7 +217,7 @@ supports: []
 - **What I did:** Read the SRH "Preparing for your Master Thesis" briefing and wrote `context/ethics-and-consent.md`: the 7 SRH principles applied to the project, a GDPR and Vietnam data plan, recruitment rules, three consent form templates and a checklist
 - **Sources / data used:** SRH briefing, work/thesis-brief/general-information-master-thesis.pdf (Tier B)
 - **Findings:** SRH expects ethics in the planning phase; typical empirical work is 100+ survey respondents and 5+ interviews
-- **Decisions and why:** Survey target set to 100+ and interviews to 5+ (SRH benchmark). No under-18 participants. Participants coded P01, P02…
+- **Decisions and why:** Survey target set to 100+ and interviews to 5+ (SRH benchmark). No under-18 participants. Participants coded I01, I02…
 - **Problems / open questions:** (1) Formal ethics review needed? (2) Retention period for recordings? (3) Is APA 7 required? Also decide the storage place and transcription tool. Vietnam legal references are marked `[verify]`
 - **Next step:** Send the three questions to the supervisor, then finalise the consent forms and Vietnamese versions
 - **Time spent:**

@@ -1,14 +1,15 @@
 ---
 type: "generic"
-title: "Survey link and community posts"
+title: "4. Survey link and community posts"
+order: 4
 stage: "Discover"
-status: "draft"
+status: "done"
 summary: "The live survey link and draft posts (English long, English short, Vietnamese) for sharing the mentee survey in communities."
 supports: []
 ---
 *Discover, step 1.5. AI draft on 2026-11-22 from the [consent text and distribution plan](launch.md) and the [survey card](index.md). Part of the survey folder. Owner decides what to post and where.*
 
-*Feeds research questions: the same as the survey, T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2 and RQ6. See [Research questions](../research-questions.md).*
+*Feeds themes T2, T3 and T7; the questions are listed once in [Survey](index.md). See [Research questions](../research-questions.md).*
 
 ## Purpose
 Keep the link the survey is shared with, and the post text, in one place so every channel says the same thing as the consent page.

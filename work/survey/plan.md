@@ -1,9 +1,9 @@
 ---
 type: "generic"
-title: "Survey plan"
+title: "1. Survey plan"
 order: 1
 stage: "Discover"
-status: "draft"
+status: "done"
 summary: "Plan for the mentee survey (step 1.5): what it must answer, who answers, the questionnaire items mapped to research questions, tool, ethics, timing and what the results can and cannot claim."
 takeaways:
   - "Mentees only, open worldwide, aim for 100+ responses (soft target), about 7 minutes (29 questions, to be timed in the pilot), Qualtrics, anonymous; it backs up the interviews."
@@ -14,7 +14,7 @@ supports: []
 ---
 *Discover, step 1.5. AI draft on 2026-11-12 from the owner's answers in chat and from `work/research-questions.md`, `work/thesis-expose.md`, `context/ethics-and-consent.md` and `work/research-timeline.md`. The questionnaire items are my design, not findings. The owner decides.*
 
-*Feeds research questions: T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2 and RQ6, with T3.3, RQ4, T4.1 and T5.1 only as pointers or cuts. It also feeds the competitor list (1.3), personas (2.1) and the journey map (2.3). See [Research questions](../research-questions.md).*
+*Feeds themes T2, T3 and T7; the questions are listed once in [Survey](index.md). It also feeds the competitor list (1.3), personas (2.1) and the journey map (2.3). See [Research questions](../research-questions.md).*
 
 ## Purpose
 Put numbers beside what the mentee interviews (1.4) will say, so the thesis can show which findings are common and which are rare in a wider group. It is exploratory and descriptive. Its sample will not be random, so it cannot claim to represent mentees in general (see Limits).

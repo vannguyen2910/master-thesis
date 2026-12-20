@@ -2,7 +2,7 @@
 type: "survey-results"
 title: "Mentee survey"
 stage: "Discover"
-status: "draft"
+status: "done"
 summary: "Step 1.5: an anonymous worldwide survey of mentees that backs up the mentor and mentee interviews. Plan, questionnaire and, later, results are in this folder."
 takeaways:
   - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 7 minutes (a guess), 29 questions. Q11 and Q12 feed the competitor list (1.3); the learning-behaviour and journey questions feed personas (2.1) and the journey map (2.3). English questionnaire drafted; a Vietnamese version is not requested for now."
@@ -35,6 +35,7 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Launch and close | Launched; first response 2026-11-13, export on 2026-12-20: 88 completed (target 100 not reached after cleaning). Distribution plan in | [Pilot and launch](launch.md), part 4 |
 | Link and community posts | Link given by the owner on 2026-11-22; posts drafted in English and Vietnamese | [Link and posts](posts.md) |
 | Cleaning and analysis | First counts done 2026-12-20 | [Survey results](results.md) |
+| Report for the thesis | AI draft 2026-12-20, owner checks three figures | [Survey report](report.md), [checklist](report-checklist.md) |
 
 ## Output
 Fill this when responses are in. One row per question, with the number of responses and the percentage, kept with the final n.

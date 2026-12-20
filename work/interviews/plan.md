@@ -8,7 +8,7 @@ supports: []
 ---
 *Discover, step 1.4. AI draft on 2026-11-21. Part of the [mentor interviews](index.md) card.*
 
-*Feeds research questions: T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T5.1, T7.1, T7.2, RQ1, RQ2, RQ3, RQ4, RQ6, RQ7, RQ8, RQ9 (mentor side), and T4.1 through the choice of domains. See [Research questions](../research-questions.md).*
+*Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
 ## Content
 ### Who to interview
@@ -101,7 +101,7 @@ If fewer than 5 are booked by Tuesday, send a second round using the snowball an
 ### Run sheet for each interview
 **Before (15 min)**
 - [ ] Consent sent and a reply received (or recorded yes at the start)
-- [ ] Participant code assigned (P01, P02...), code-to-name list kept in a separate protected file
+- [ ] Participant code assigned (I01, I02...), code-to-name list kept in a separate protected file
 - [ ] Recording tool tested; second device ready as a backup
 - [ ] Guide open, timer visible, notes template ready
 

@@ -1,23 +1,25 @@
 ---
 type: "survey-results"
-title: "Mentee survey: results"
+title: "5. Mentee survey: results"
+order: 5
 stage: "Discover"
-status: "draft"
+status: "done"
 summary: "88 completed responses (87 usable) to the mentee survey, counted per question from the anonymised file, with open answers grouped by theme and the limits of the sample. Counts only; no question is marked answered."
 takeaways:
   - "Most respondents have had a mentor (65 of 87) and many say they would pay: 42 yes, 35 only if there were no free option, 10 no (stated intent, not payment)."
   - "Trust: identity verified (78%), reviews (76%) and work examples (71%) score highest as signs to trust a mentor with no teaching qualification; employer shown scores lowest (53%)."
   - "The sample is a convenience sample, 37 of 88 from Vietnam, English-only questionnaire, channel unknown. It shows what is common in this group, not in all mentees."
-supports: []
+supports:
+  - "[[E1]]"
 ---
 *Discover, step 1.5. AI draft on 2026-12-20. Counts come from `work/survey/summarise.py` run on [the anonymised file](../sources/anonymised/survey-mentees-2026-12.csv); open answers were read and grouped by me in one pass and are not double-coded. Owner decides what they mean.*
 
-*Feeds research questions: T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2, RQ6 (T3.3, RQ4, T4.1, T5.1 as pointers only). See [Research questions](../research-questions.md). Questionnaire: [questionnaire](questionnaire.md). Plan: [plan](plan.md).*
+*Feeds themes T2, T3 and T7; the questions are listed once in [Survey](index.md). See [Research questions](../research-questions.md). Questionnaire: [questionnaire](questionnaire.md). Plan: [plan](plan.md).*
 
 ## Sample
 - **Collected:** 2026-11-13 to 2026-12-20, anonymous link, English questionnaire only (`UserLanguage` is EN for all, yet at least 10 people wrote open answers in Vietnamese).
-- **Export:** 100 rows = 88 completed + 11 unfinished (stopped at 4% to 36%) + 1 survey preview. Unfinished and preview rows are not counted.
-- **Usable:** 87. One completed response (S017, 31 seconds) is blank on every question, so each question below has at most 87 answers. I have not removed it from the file; the owner decides.
+- **Export:** 100 rows = 87 consenting completes + 1 consent decline marked finished (S017) + 11 unfinished (stopped at 4% to 36%) + 1 survey preview. Unfinished and preview rows are not counted.
+- **Usable:** 87. One response marked as finished (S017, 31 seconds) chose "I do not agree, or I am under 18." at the consent question and answered nothing else, so it is not a respondent and each question below has at most 87 answers. I have not removed it from the file; the owner decides.
 - **Country (Q1):** Vietnam 37 of 87 (43%); 22 other named countries and one "Other" make up the rest, the largest being the United States (12).
 - **Channel:** `unknown`. The export records every response as `anonymous`.
 - **Representativeness:** convenience sample; people who chose to answer. No weighting.
@@ -116,7 +118,7 @@ Questions Q7 (why that way of learning, 38 answers), Q21 (best or worst mentor e
 A trial or matching step shows up in Q29 (S061, S068, S077) and a verified, matched mentor in S077: "Verified mentors with real, recent work in my exact niche and a clear matching process before I pay."
 
 ## Data quality notes (owner decides)
-- **S017:** completed in 31 seconds with every question blank. Suggest excluding (n = 87).
+- **S017:** answered "I do not agree, or I am under 18." at consent, then the survey ended (Qualtrics counts that as finished). Not a respondent; suggest excluding (n = 87).
 - **S064:** open answers are "like", "two" and "make". Low effort; its closed answers may still be real.
 - **Very long durations:** S081 100,269 s (page left open), S022 5,719 s, S046 4,028 s. Not an error in the answers, only in the clock.
 - **Similar-sounding English answers:** eight open answers from Vietnam (S058, S060, S061, S065, S067, S068, S070, S077) are fluent, polished and share a form ("My best experience was..."). I cannot tell whether people wrote them with an AI tool, and I do not treat that as proven. If the owner knows the channel, check it.

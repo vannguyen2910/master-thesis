@@ -15,7 +15,7 @@ You have themes and need to decide which problem is worth solving.
 1. Write the need as: [user] needs [outcome] because [insight].
 2. Add evidence: sources and how many people.
 3. Write 1 to 3 How-might-we questions that do not contain a solution.
-4. Record the opportunity as an item (O1, O2...) with a rank and a reason.
+4. Record the opportunity as an item (O<n>) with a rank and a reason.
 
 ## Output
 | User | Need | Because (insight) | Evidence | How might we... |

@@ -8,7 +8,7 @@ supports: []
 ---
 *Discover, step 1.4. AI draft on 2026-11-21. Part of the [mentor interviews](index.md) card. Every question is my proposal, written from the research questions in [Research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the Monday pilot is how it gets tested.*
 
-*Feeds research questions: T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T5.1, T7.1, T7.2, RQ1, RQ2, RQ3, RQ4, RQ6, RQ7, RQ8, RQ9 (mentor side), and T4.1 through the choice of domains. See [Research questions](../research-questions.md).*
+*Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
 ## Content
 ### Interview guide (about 50 minutes in a 60-minute slot, Vietnamese)

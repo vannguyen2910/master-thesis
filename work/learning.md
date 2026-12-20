@@ -19,7 +19,7 @@ supports: []
 - [Điều học được 2]
 
 ## Opportunities to revisit
-*Opportunity nào cần xếp hạng lại, tách ra hoặc đóng, và vì sao. Ghi mã (O1, O2...) để dẫn ngược về nhu cầu.*
+*Opportunity nào cần xếp hạng lại, tách ra hoặc đóng, và vì sao. Ghi mã (O<n>) để dẫn ngược về nhu cầu.*
 
 - [O?]: [vì sao mở lại]
 

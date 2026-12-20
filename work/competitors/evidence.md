@@ -2,7 +2,7 @@
 
 Backup for the [competitor analysis](../competitor-analysis.md). Not a Work card. Moved here on 2026-11-29 at the owner's request; no line was changed. Facts come only from pages opened on 2026-11-20. `stated` means the page says it, `unknown` means not found or page not readable, `inferred` means my reading and not on a page.
 
-*Feeds research questions: Main question (positioning), T1.1, T2.1, T3.4, T5.1, T7.1, T7.2 and RQ1. See [Research questions](../research-questions.md).*
+*Feeds themes T1, T2, T3, T5 and T7, like the [competitor analysis](../competitor-analysis.md), which lists the questions. See [Research questions](../research-questions.md).*
 
 ## Competitors
 Up to seven, one or two lines each. Read = pages opened on 2026-11-20. Full evidence for each is in the backup at the bottom.

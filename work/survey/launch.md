@@ -1,8 +1,8 @@
 ---
 type: "generic"
-title: "Pilot and launch"
+title: "3. Pilot and launch"
 stage: "Discover"
-status: "draft"
+status: "done"
 summary: "How to pilot the questionnaire with 3 to 5 people, the clean copy to send them, and the steps to build and publish it in Qualtrics."
 takeaways:
   - "Pilot on the text first, one person at a time, thinking aloud; fix the wording, then build in Qualtrics."

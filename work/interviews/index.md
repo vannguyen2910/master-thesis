@@ -27,7 +27,7 @@ Run 5 to 8 mentor interviews in one week and leave with transcripts that [add-in
 
 ### Where the data goes
 - Raw recordings and anything not anonymised: `work/sources/_raw-private/` (I cannot read it, by design).
-- Anonymised transcripts: `work/sources/anonymised/`, named by participant code (P01, P02...). This is the only source for quotes. Do not copy transcripts into this folder.
+- Anonymised transcripts: `work/sources/anonymised/`, named by participant code (I01, I02...). This is the only source for quotes. Do not copy transcripts into this folder.
 - Insights: `insights/`, through the [add-insights](../../_ai/add-insights.md) workflow, with your approval first.
 
 ### Before the first interview: three blockers

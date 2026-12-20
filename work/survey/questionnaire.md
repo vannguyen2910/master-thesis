@@ -1,8 +1,8 @@
 ---
 type: "generic"
-title: "Questionnaire (English)"
+title: "2. Questionnaire (English)"
 stage: "Discover"
-status: "draft"
+status: "done"
 summary: "The English mentee survey, ready to paste into Qualtrics: consent, 29 questions with answer options and display rules, and the thank-you message. Version 2 adds learning behaviour and a journey section for personas and the journey map."
 takeaways:
   - "29 questions plus consent, about 7 minutes (a guess until the pilot); 9 minutes or more on the path for people who have had a mentor."
@@ -13,7 +13,7 @@ supports: []
 ---
 *Discover, step 1.5. Version 2, AI draft on 2026-11-12 from [survey plan](plan.md), after the owner said the survey should also feed mentee personas and the journey map. Copy the text into Qualtrics, or import [qualtrics-import.txt](qualtrics-import.txt). Square brackets are settings or placeholders, not text for respondents. The italic tag after each question names what it serves, for your reference only. Not piloted. Owner decides.*
 
-*Feeds research questions: T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2 and RQ6; T3.3, RQ4, T4.1 and T5.1 only as pointers or cuts. Also feeds the competitor list (step 1.3), personas (2.1) and the journey map (2.3). See [Research questions](../research-questions.md).*
+*Feeds themes T2, T3 and T7; the questions are listed once in [Survey](index.md). Also feeds the competitor list (step 1.3), personas (2.1) and the journey map (2.3). See [Research questions](../research-questions.md).*
 
 ## Purpose
 The mentee survey that backs up the interviews. It is open to anyone worldwide and is anonymous. Version 2 also records how people learn and what happened in their last mentoring, so the personas and the journey map have survey data beside the interviews.
