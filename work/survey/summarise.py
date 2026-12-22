@@ -6,7 +6,7 @@
 
 Source: work/sources/anonymised/survey-mentees-2026-12.csv. Free text is not counted here.
 """
-import csv, collections as C, statistics, sys
+import csv, collections as C, re, statistics, sys
 
 SRC = "work/sources/anonymised/survey-mentees-2026-12.csv"
 OPTS = {
@@ -27,7 +27,8 @@ META = {"StartDate", "EndDate", "Status", "Progress", "Duration (in seconds)", "
 
 
 def load(path=SRC):
-    return list(csv.DictReader(open(path, encoding="utf-8")))
+    rows = csv.DictReader(open(path, encoding="utf-8"))
+    return [r for r in rows if not r["Agree"].startswith("I do not")]  # consent declines are not respondents
 
 
 def split_multi(cell, options):
@@ -117,16 +118,47 @@ def cuts(rows):
 
 def check():
     rows = load()
-    assert len(rows) == 88, len(rows)
+    assert len(rows) == 121, len(rows)
+    assert all(r["Agree"].startswith("I am 18") for r in rows)
     t = tables(rows)
     for col, (k, items) in t.items():
         if col not in OPTS:
             assert sum(c for _, c in items) == k, col
-    assert dict(t["Q1"][1])["Vietnam"] == 37
-    assert dict(t["Q26"][1]) == {"Yes": 42, "Only if there were no free option": 35, "No, I would not pay": 10}
+    assert dict(t["Q1"][1])["Vietnam"] == 60
+    assert dict(t["Q26"][1]) == {"Yes": 59, "Only if there were no free option": 49, "No, I would not pay": 13}
     for col in OPTS:
         assert not [a for a, _ in t[col][1] if a.startswith("(unmatched")], (col, t[col][1])
+    assert price("1", "50.000vnd") == ("VND", 50000)
+    assert price("5", "50usd") == ("USD", 50) and price("1", "200-500k") is None
     print("check ok:", len(t), "closed questions, n =", len(rows))
+
+
+def price(amount, currency):
+    """One Q27 row -> (currency, number) or None. A number typed in the currency box wins over the amount box."""
+    t = currency.strip().lower()
+    cur = next((c for c, keys in (("VND", ("vnd", "vnđ", "₫")), ("USD", ("usd", "$")), ("EUR", ("eur", "€")))
+                if any(k in t for k in keys)), None)
+    if re.search(r"\d\s*-\s*\d", t):
+        return None  # a range
+    m = re.search(r"(\d[\d.,]*)\s*(k?)", t)
+    if m:
+        n = float(re.sub(r"[.,]", "", m[1])) * (1000 if m[2] else 1)
+        cur = cur or ("VND" if n >= 30000 else None)  # shortcut: assumed; a large bare number is read as dong
+    else:
+        a = amount.strip().replace(",", "")
+        if re.fullmatch(r"\d{1,3}(\.\d{3})+", a):
+            a = a.replace(".", "")  # dot as thousands separator
+        n = float(a) if re.fullmatch(r"\d+(\.\d+)?", a) else None
+    return (cur, n) if cur and n is not None else None
+
+
+def prices(rows):
+    d = C.defaultdict(list)
+    for r in rows:
+        p = price(r["Q27_1"], r["Q27_2"])
+        if p:
+            d[p[0]].append(p[1])
+    return {k: (len(v), statistics.median(v)) for k, v in d.items()}
 
 
 if __name__ == "__main__":
@@ -142,3 +174,4 @@ if __name__ == "__main__":
         r = load()
         print(md(r))
         print("\n" + extras(r))
+        print("Q27 price (count, median):", prices(r))

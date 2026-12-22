@@ -47,5 +47,10 @@ The stakeholder map says who matters. This page says what moves between them, so
 2. The first thing to ask a lawyer or the supervisor is whether the platform withholds tax and files cross-border transfers, since both change the model.
 3. Trust signals are the least-sourced flow, so interviews should spend time there (T2.1).
 
+### How the flows could change over time (draft)
+The four flows above are a snapshot. The [causal loop diagram](causal-loop-diagram/index.md) draws how they could reinforce or limit each other: trust and proof (the trust flow), mentor earnings and supply (the money flow), and mentor capacity. Every link in it is `assumed` or `inferred`.
+
+![Causal loop diagram, drawn from the system map and survey findings; see the diagram page for the evidence behind each link](causal-loop-diagram/causal-loop.svg)
+
 ## Source and limits
 Built from the stakeholder map and the PESTEL pages; no source was opened for this page. Mentor and mentee needs are the owner's exposé and not external evidence. Rows marked `unknown` are open questions, not findings. The diagram shows eight of the flows and leaves out channels, peers and the trust signals to mentees. No flow here was checked with a real mentor, mentee or lawyer.

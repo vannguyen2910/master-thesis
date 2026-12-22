@@ -46,5 +46,10 @@ The exposé treats short, transactional engagements as a symptom of mismatch, an
 - What the original sources say. They are listed here as leads, not sources: Ebbinghaus (1885) on forgetting; Wright (1936) on cost against cumulative output; Dreyfus and Dreyfus (1980) and Stuart Dreyfus (2004) on skill stages; Vygotsky on the zone of proximal development; Kram (1983) on mentor phases. Read them before citing in the thesis.
 - Which model the owner means.
 
+### Where it meets the causal loop diagram
+The link "better fit gives longer relationships" ([A8](../assumptions-map.md), [H3](../../insights/hypotheses/H3.md)) is the one the [causal loop diagram](../causal-loop-diagram/index.md) rests its capacity loop (B1) on. A learning-curve view would say what a longer relationship should deliver: progress that builds after a slow start. Both are `assumed` until the interviews.
+
+![Causal loop diagram; the match fit, relationship length and recommendations variables are the ones this card relates to](../causal-loop-diagram/causal-loop.svg)
+
 ## Open question for the owner
 "Learning Curve System / Model" could mean the measured curve, a stage model, or a model of learner support. This draft compares all three families. Tell me which one to build on and I will deepen that row with the original source.

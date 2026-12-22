@@ -1,6 +1,6 @@
 # Reframing the Problem
 
-*AI draft, 2026-12-20, written only from the [thesis exposé](../work/thesis-expose.md) (sections 1 and 4), [Scope](../work/scope.md), and the mentee survey findings [F1](../insights/findings/F1.md) to [F4](../insights/findings/F4.md) with the [survey report](../work/survey/report.md). It answers no research question and chooses no frame: the owner decides. Survey figures are stated answers from a convenience sample of 87 usable responses. Anything not in a source is marked `assumed`, `inferred` or `unknown`.*
+*AI draft, 2026-12-20, figures updated 2026-12-22, written only from the [thesis exposé](../work/thesis-expose.md) (sections 1 and 4), [Scope](../work/scope.md), and the mentee survey findings [F1](../insights/findings/F1.md) to [F4](../insights/findings/F4.md) with the [survey report](../work/survey/report.md). It answers no research question and chooses no frame: the owner decides. Survey figures are stated answers from a convenience sample of 121 usable responses. Anything not in a source is marked `assumed`, `inferred` or `unknown`.*
 
 ## The first framing
 Read quickly, the situation looks like a gap between supply and demand: learners cannot afford or reach established mentors, and experts cannot find mentees. The exposé starts there: "The demand on both sides is real. What sits between them is not." (exposé 1).
@@ -19,10 +19,10 @@ The survey is stated opinion from a convenience sample, not behaviour, and the m
 
 | Survey result | Source | What it suggests for the frame (`inferred`) |
 |---|---|---|
-| Of 71 who had or looked for a mentor, 39 are not sure about mentor quality and 35 name price as a difficulty; 25 say it feels awkward to ask | [F1](../insights/findings/F1.md), Q13 | Uncertainty about quality is the most chosen difficulty, so the problem may be trust as much as fit |
-| Identity verified, reviews and work examples are rated 4 or 5 by 68, 66 and 62 of 87 as signs to trust a mentor with no teaching qualification | [F2](../insights/findings/F2.md), Q23 | Credibility signals matter to this sample, which is the exposé's trust strand (Theoretical grounding, exposé 6) |
-| 42 of 87 would pay, 35 only if there were no free option, 10 would not | [F3](../insights/findings/F3.md), Q26 | A free option shapes willingness to pay, so price and monetisation are part of the problem |
-| A recommendation from someone they know is the most chosen way to find a mentor (29 of 87); a short questionnaire and AI suggestions are chosen by 9 each | [F4](../insights/findings/F4.md), Q24 | Matching by questionnaire or AI is not the first choice in this sample; word of mouth is |
+| Of 105 who had or looked for a mentor, 57 are not sure about mentor quality and 47 name price as a difficulty; 29 say it feels awkward to ask | [F1](../insights/findings/F1.md), Q13 | Uncertainty about quality is the most chosen difficulty, so the problem may be trust as much as fit |
+| Identity verified, reviews and work examples are rated 4 or 5 by 88, 86 and 82 of 121 as signs to trust a mentor with no teaching qualification | [F2](../insights/findings/F2.md), Q23 | Credibility signals matter to this sample, which is the exposé's trust strand (Theoretical grounding, exposé 6) |
+| 59 of 121 would pay, 49 only if there were no free option, 13 would not | [F3](../insights/findings/F3.md), Q26 | A free option shapes willingness to pay, so price and monetisation are part of the problem |
+| A recommendation from someone they know is the most chosen way to find a mentor (35 of 121); a short questionnaire is chosen by 19 and AI suggestions by 17 | [F4](../insights/findings/F4.md), Q24 | Matching by questionnaire or AI is not the first choice in this sample; word of mouth is |
 
 ## Candidate framings, side by side
 The sources allow more than one frame. None is chosen here.

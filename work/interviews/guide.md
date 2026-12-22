@@ -108,6 +108,11 @@ Start the recording only after a clear yes, and say the participant's code aloud
 - ★ Lần gần nhất có người hỏi giá hoặc anh/chị báo giá cho việc hướng dẫn, mức là bao nhiêu và người đó phản ứng thế nào? *[ngoài VN]* Cho mình biết mức anh/chị thu gần nhất, ở thị trường nào, và người học phản ứng thế nào.
 - Probe: có điều gì ở Việt Nam (cách thanh toán, niềm tin, quy định, thuế) khiến anh/chị khó hoặc ngại nhận mentee có trả phí không? *[ngoài VN]* Có điều gì ở nơi anh/chị sống khiến việc nhận phí khó hơn?
 - Probe: anh/chị đã từng dùng hoặc cân nhắc nền tảng mentoring nào chưa? Nền tảng đó thu phí thế nào và anh/chị thấy sao?
+- Probe (giá): anh/chị thích được trả theo từng buổi, theo gói nhiều buổi hay theo tháng? Vì sao?
+- Probe (phí nền tảng): nếu nền tảng giữ một phần thu nhập, mức nào anh/chị thấy hợp lý và mức nào là quá nhiều?
+- Probe (ai trả): theo anh/chị, ai nên trả tiền: người học, hay một bên khác như công ty hoặc trường?
+- Probe (nền tảng miễn phí): nếu trong lĩnh vực của anh/chị có một nền tảng mentoring miễn phí, anh/chị sẽ làm gì?
+- Probe (ý tưởng gói tháng): nếu người học tự chọn số buổi mỗi tháng trong một gói, anh/chị lo điều gì?
 <!-- /lang:vi -->
 
 **I. Closing (2 min)**
@@ -133,7 +138,7 @@ The checklist in [research-questions.md](../research-questions.md) asks for at l
 | T3.3, RQ4 | E (longest and ended-early stories) | Retrospective proxy only, as the exposé says |
 | RQ6 | E | Mentee profiles as seen by mentors; weak without mentees |
 | T5.1, RQ9 | G | Mentor side only |
-| T7.1, T7.2 | B, H | |
+| T7.1, T7.2 | B, H | H has five price probes from the [monetization plan](../monetization-plan/index.md) (added 2026-12-20, untested); they are probes, not ★. The mentee-side questions from that card have no guide yet |
 | T4.1 | Sample across domains | No question; compare answers by domain when coding |
 
 Branches: mentors who have not mentored yet answer the "*[chưa mentor]*" versions, so RQ1, T3.3 and RQ4 rest on the others. T7.1 rests on Vietnamese participants only, because the "*[ngoài VN]*" answers do not describe Vietnam.

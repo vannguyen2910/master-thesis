@@ -23,8 +23,8 @@ A one-page overview of the situation for someone new to the thesis. The stakehol
 ### How to read it
 - **Solid boxes** hold something a source says. **Dashed clouds** are outside pressures. **Orange question marks** are open.
 - **Mentors** are drawn in orange because every line there is `assumed`: it comes from the exposé, not from interviews.
-- **Mentees** carry survey numbers (n = 87, convenience sample, stated answers): 39 of 71 unsure of mentor quality, 35 name price, 25 feel awkward asking (F1); 42 would pay, 35 only if nothing free is available (F3); a recommendation from someone known is the most chosen way to find a mentor, 29 of 87 (F4).
-- **Trust signals** show what the survey rated highest: identity verified 78%, reviews 76%, work examples 71% (F2).
+- **Mentees** carry survey numbers (n = 121, convenience sample, stated answers): 57 of 105 unsure of mentor quality, 47 name price, 29 feel awkward asking (F1); 59 would pay, 49 only if nothing free is available (F3); a recommendation from someone known is the most chosen way to find a mentor, 35 of 121 (F4).
+- **Trust signals** show what the survey rated highest: identity verified 73%, reviews 71%, work examples 68% (F2).
 - **Vietnam rules** summarise the system map's rows; whether each applies to this service is `unknown`.
 
 ### What the picture shows that the other maps do not (`inferred`)

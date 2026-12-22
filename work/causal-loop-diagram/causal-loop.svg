@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 840" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="tt dd">
+<title id="tt">Causal loop diagram of the planned mentoring service</title>
+<desc id="dd">Nine variables and three outside drivers joined by plus and minus links, forming two reinforcing loops (proof and trust; mentor earnings and supply) and one balancing loop (capacity, fit, relationship length and recommendations). Most links are assumed.</desc>
+<defs><marker id="mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2d3142"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b6f80"/></marker></defs>
+<rect width="1240" height="840" fill="#f5f5f5"/>
+<text x="30" y="38" font-size="22" font-weight="700" fill="#2d3142">Causal loop diagram: the planned mentoring service (draft)</text>
+<text x="30" y="60" font-size="12.5" fill="#6b6f80">Every link is a hypothesis. Solid = a survey answer points the same way (stated, not behaviour). Dashed = assumed or inferred. No interview data yet.</text>
+<path d="M629,371 Q732,330 801,244" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="723" cy="319" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="723" y="324" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M871,244 Q921,328 1009,371" fill="none" stroke="#2d3142" stroke-width="2.2" marker-end="url(#mk)"/>
+<circle cx="930" cy="318" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="930" y="323" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M941,400 Q815,372 689,400" fill="none" stroke="#2d3142" stroke-width="2.2" marker-end="url(#mk)"/>
+<circle cx="815" cy="386" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="815" y="391" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M549,371 Q476,285 371,244" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="468" cy="296" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="468" y="301" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M300,244 Q215,287 170,371" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="225" cy="297" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="225" y="302" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M239,400 Q365,428 491,400" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="365" cy="414" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="365" y="419" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M548,429 Q429,477 342,571" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="437" cy="488" r="11" fill="#f5f5f5" stroke="#bf4520" stroke-width="1.5"/><text x="437" y="493" font-size="16" font-weight="700" text-anchor="middle" fill="#bf4520">–</text>
+<path d="M358,629 Q397,680 462,681" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="404" cy="668" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="404" y="673" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M619,710 Q655,738 691,710" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="655" cy="724" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="655" y="729" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M851,681 Q917,680 959,629" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="911" cy="668" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="911" y="673" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M958,571 Q817,475 652,429" fill="none" stroke="#2d3142" stroke-width="2.2" marker-end="url(#mk)"/>
+<circle cx="811" cy="487" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="811" y="492" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M590,124 Q562,248 590,371" fill="none" stroke="#2d3142" stroke-width="2.2" marker-end="url(#mk)"/>
+<circle cx="576" cy="248" r="11" fill="#f5f5f5" stroke="#bf4520" stroke-width="1.5"/><text x="576" y="252" font-size="16" font-weight="700" text-anchor="middle" fill="#bf4520">–</text>
+<path d="M140,154 Q112,300 140,371" fill="none" stroke="#6b6f80" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#mg)"/>
+<circle cx="126" cy="281" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="126" y="286" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<path d="M1082,244 Q1038,300 1048,371" fill="none" stroke="#2d3142" stroke-width="2.2" marker-end="url(#mk)"/>
+<circle cx="1051" cy="304" r="11" fill="#f5f5f5" stroke="#2a6f97" stroke-width="1.5"/><text x="1051" y="309" font-size="16" font-weight="700" text-anchor="middle" fill="#2a6f97">+</text>
+<rect x="495.0" y="375.0" width="190" height="50" rx="10" fill="#fbe9e2" stroke="#bf4520" stroke-width="2.2"/>
+<text x="590" y="404" font-size="12.5" font-weight="700" text-anchor="middle" fill="#bf4520">Paid bookings</text>
+<rect x="745.0" y="190.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="840" y="211" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Visible proof from</text>
+<text x="840" y="227" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">completed sessions</text>
+<rect x="945.0" y="375.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="1040" y="396" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Mentee trust in</text>
+<text x="1040" y="412" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">mentor quality</text>
+<rect x="235.0" y="190.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="330" y="219" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Mentor earnings</text>
+<rect x="45.0" y="375.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="140" y="396" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Active mentors</text>
+<text x="140" y="412" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">(choice for mentees)</text>
+<rect x="205.0" y="575.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="300" y="596" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Mentor availability</text>
+<text x="300" y="612" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">per mentee</text>
+<rect x="425.0" y="685.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="520" y="714" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Match fit</text>
+<rect x="695.0" y="685.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="790" y="714" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Relationship length</text>
+<rect x="925.0" y="575.0" width="190" height="50" rx="10" fill="#fff" stroke="#2d3142" stroke-width="1.5"/>
+<text x="1020" y="596" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Recommendations</text>
+<text x="1020" y="612" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">from people they know</text>
+<rect x="495.0" y="70.0" width="190" height="50" rx="10" fill="#f3efe6" stroke="#6b6f80" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="590" y="91" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Free alternatives exist</text>
+<text x="590" y="107" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">(for example ADPList)</text>
+<rect x="45.0" y="100.0" width="190" height="50" rx="10" fill="#f3efe6" stroke="#6b6f80" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="140" y="121" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">AI tools reduce</text>
+<text x="140" y="137" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">packaging effort</text>
+<rect x="995.0" y="190.0" width="190" height="50" rx="10" fill="#f3efe6" stroke="#6b6f80" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="1090" y="211" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">Identity check,</text>
+<text x="1090" y="227" font-size="12.5" font-weight="600" text-anchor="middle" fill="#2d3142">work examples, reviews</text>
+<circle cx="815" cy="335" r="24" fill="#fff" stroke="#2a6f97" stroke-width="2"/><text x="815" y="340" font-size="15" font-weight="700" text-anchor="middle" fill="#2a6f97">R1</text>
+<circle cx="365" cy="335" r="24" fill="#fff" stroke="#2a6f97" stroke-width="2"/><text x="365" y="340" font-size="15" font-weight="700" text-anchor="middle" fill="#2a6f97">R2</text>
+<circle cx="660" cy="590" r="24" fill="#fff" stroke="#bf4520" stroke-width="2"/><text x="660" y="595" font-size="15" font-weight="700" text-anchor="middle" fill="#bf4520">B1</text>
+<text x="30" y="770" font-size="12.5" font-weight="700" fill="#2d3142">Loops</text>
+<text x="30" y="790" font-size="12" fill="#2d3142">R1 proof and trust: more bookings, more reviewed sessions, more trust, more bookings.   R2 supply: more bookings, more earnings, more active mentors, more bookings.</text>
+<text x="30" y="808" font-size="12" fill="#2d3142">B1 capacity (balancing): more bookings, less availability per mentee, worse fit, shorter relationships, fewer recommendations, fewer bookings.   + same direction, – opposite direction.</text>
+</svg>

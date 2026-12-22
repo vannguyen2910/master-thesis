@@ -44,7 +44,7 @@ You asked whether other system maps would make the research stronger. This page 
 - Any source that applies one of these methods to mentoring or a peer-to-peer service: none found.
 
 ## Decision
-On 2026-12-20 the owner chose the **rich picture**: see [Rich picture](rich-picture/index.md). The causal loop diagram stays a candidate for after the interviews.
+On 2026-12-20 the owner chose the **rich picture**: see [Rich picture](rich-picture/index.md). The owner then asked for the causal loop diagram too: see [Causal loop diagram](causal-loop-diagram/index.md), drafted now with every link marked `assumed` or `inferred`, to be rebuilt after the interviews.
 
 ## Earlier question (answered)
 Which map should I build: the causal loop diagram, the rich picture, both, or none? I will draw only the one you pick. If you choose the CLD, tell me whether to draft it now from existing sources with every link marked `assumed`, or wait for the interviews.

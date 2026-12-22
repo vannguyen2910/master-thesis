@@ -1804,7 +1804,7 @@ class Artifact(object):
 
 METHOD_ORDER = [
     # Discover
-    "scope", "stakeholder-map", "system-map", "rich-picture", "learning-curve", "system-map-methods", "assumptions-map", "evaluate-current-experience", "analytics-review", "field-observation",
+    "scope", "stakeholder-map", "system-map", "rich-picture", "learning-curve", "system-map-methods", "causal-loop-diagram", "monetization-plan", "assumptions-map", "evaluate-current-experience", "analytics-review", "field-observation",
     "survey-results", "user-voice-synthesis", "competitor-analysis",
     # Define
     "affinity-map", "personas", "journey-map", "frame-opportunity", "prioritization", "design-principles", "problem-brief",
@@ -2142,7 +2142,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
         if a.folder:
             for fn in sorted(os.listdir(a.folder), key=_natkey):
                 ab = os.path.abspath(os.path.join(a.folder, fn))
-                if os.path.isfile(ab) and ab != os.path.abspath(a.path) and not fn.startswith(".") and not fn.endswith(".md") and ab not in seen_ and not _is_private(ab):
+                if os.path.isfile(ab) and ab != os.path.abspath(a.path) and not fn.startswith(".") and not fn.endswith((".md", ".py", ".txt")) and ab not in seen_ and not _is_private(ab):
                     seen_.add(ab)
                     out.append((media_kind(ab), ab, fn))
         for kind_, ab, nm in out:

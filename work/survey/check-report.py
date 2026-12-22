@@ -19,7 +19,7 @@ for i, line in enumerate(lines):
         ok = re.search(r"n = \d+|\bof \d+\b", line)
     if not ok:
         bad.append((i + 1, line[:90]))
-need = ["100 rows", "11 stopped early", "S017", "unweighted", "87"]
+need = ["135 responses", "12 stopped early", "S017", "S121", "unweighted", "121"]
 missing = [t for t in need if t not in body]
 if re.search(r'status:\s*"verified"', s):
     bad.append((0, "status verified"))

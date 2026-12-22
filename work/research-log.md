@@ -46,6 +46,28 @@ supports: []
 
 ## Entries
 
+### 2026-12-20 · 1.1 Desk research · Monetization plan (AI draft)
+- **Tags:** #economic #competitor #vietnam #legal
+- **Goal of this session:** Collect sourced evidence on who could pay, pricing models, fees and the free benchmark for decision D4
+- **What I did:** Re-read the pricing pages of seven services, read two abstracts (Wang 2025; Rochet and Tirole 2003), Sharetribe's take-rate guidance, GrowthMentor, one opinion piece on Plato, and the English text of Decree 117/2025 (partly) plus two commentaries on Decree 252/2026. Wrote [monetization plan](monetization-plan/index.md) with an interview question block (not yet in the guide).
+- **Sources / data used:** the `_Pricing` rows, Wang_2025_TutoringPayment, Rochet_2003_TwoSidedMarkets, Sharetribe_2024_TakeRate, LuatVietnam_2025_Decree117Text, KPMG_2026_Decree252, EY_2026_Decree252 in [the library](literature/index.md)
+- **Findings:** Mentor-side fees 10% to 33% (plus 100% on a Preply trial); mentee-side fees rarely printed; no peer-reviewed study of willingness to pay for mentoring found; Decree 117 rates (5% VAT, 2% PIT on services) may be superseded by Decree 252 from 1 July 2026, unconfirmed
+- **Decisions and why:** None. D4 stays proposed; the owner decides
+- **Problems / open questions:** MentorCruise fees (403), the full Rochet and Tirole paper, the J-PAL study and Decree 252 text could not be read; the current withholding rates are `unknown`
+- **Next step:** Owner approved the mentor questions (added to guide block H as probes, 2026-12-20); mentee questions still need a mentee guide; check Decree 252 with a lawyer or the supervisor
+- **Time spent:**
+
+### 2026-12-22 · 1.5 Survey · Survey figures refreshed to 121 usable responses (AI draft)
+- **Tags:** #global #vietnam #survey
+- **Goal of this session:** Replace the 2026-12-20 figures with the latest export
+- **What I did:** Owner ran `anonymise.py`; updated `summarise.py` (consent declines left out, repeatable price parsing), the results page, the report, E1, F1 to F4 and the files that cite them
+- **Sources / data used:** `work/sources/anonymised/survey-mentees-2026-12.csv` (123 rows, S001 to S123). Collected 2026-11-13 to 2026-12-21
+- **Findings:** 121 usable; Vietnam 60; 97 of 121 have had a mentor; 59 would pay, 49 only with no free option, 13 would not. All stated answers
+- **Decisions and why:** None
+- **Problems / open questions:** More open answers look alike (possible AI help, not proven); several responses started close together; channel `unknown`
+- **Next step:** Owner recomputes the three figures in the report's "Owner check"
+- **Time spent:**
+
 ### 2026-12-20 · 1.5 Survey · Survey report for the thesis (AI draft)
 - **Tags:** #global #vietnam #survey
 - **Goal of this session:** Write a survey report for the thesis that follows published reporting standards

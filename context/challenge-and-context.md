@@ -1,6 +1,6 @@
 # Challenge and Context
 
-*AI draft, 2026-12-20, written only from the [thesis exposé](../work/thesis-expose.md) (sections 1 and 2), [Product and users](product-and-users.md), the [PESTEL analysis](../work/pestel/index.md) and the [mentee survey results](../work/survey/results.md). It adds no new research and answers no research question; it only gives context. The owner decides what stays. Anything not in those sources is marked `assumed`, `inferred` or `unknown`.*
+*AI draft, 2026-12-20, figures updated 2026-12-22, written only from the [thesis exposé](../work/thesis-expose.md) (sections 1 and 2), [Product and users](product-and-users.md), the [PESTEL analysis](../work/pestel/index.md) and the [mentee survey results](../work/survey/results.md). It adds no new research and answers no research question; it only gives context. The owner decides what stays. Anything not in those sources is marked `assumed`, `inferred` or `unknown`.*
 
 ## The challenge in one paragraph
 Experts in coding, languages, design, leadership or career coaching increasingly want to earn from mentoring or teaching, and learners want exactly this kind of individual, practical guidance. Demand exists on both sides, but what sits between them does not work well (exposé 1). Mentors compete for visibility on crowded platforms with no guarantee of a mentee they can work with over time, and many do not know how to turn what they know into something teachable or sellable. Learners have the mirror problem: established mentors are expensive, and a mentor who seems right is often unavailable (exposé 1).
@@ -25,7 +25,7 @@ The thesis is scoped globally with Vietnam as the lens (decision [D1](../insight
 - design phone-first, because connectivity is high but digital skills and computer ownership are low (National Statistics Office, 2025; World Bank, 2021);
 - keep humans in the loop: AI supports the mentor and does not replace the mentor (Chang et al., 2024; OECD, 2026).
 
-In the mentee survey (n = 87, convenience sample, stated answers), 37 respondents live in Vietnam and 23 of those 37 said they would pay for a mentor (finding [F3](../insights/findings/F3.md)). The Vietnam group is small, so this is a lead, not a result.
+In the mentee survey (n = 121, convenience sample, stated answers), 60 respondents live in Vietnam and 34 of those 60 said they would pay for a mentor (finding [F3](../insights/findings/F3.md)). The Vietnam group is small, so this is a lead, not a result.
 
 ## What is still unknown
 - Which domain to start with ([D3](../insights/decisions/D3.md)), and whether courses are in scope ([D2](../insights/decisions/D2.md)).
