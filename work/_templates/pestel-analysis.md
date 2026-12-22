@@ -1,6 +1,6 @@
 ---
 type: "pestel-analysis"
-title: "Phân tích PESTEL"
+title: "PESTEL analysis"
 stage: "Discover"
 status: "draft"
 summary: ""

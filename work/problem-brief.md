@@ -22,7 +22,7 @@ supports: []
 *We believe that [decision] for [users] will [change what], and we will know by [test and metric]. Each hypothesis is a file in `insights/hypotheses/` (H1, H2 ...), with a `Serves` line pointing to an opportunity and a `Metric` line.*
 
 ## Principle checks to apply
-(Dẫn tới `standards/principle-checks.md`)
+(Points to `standards/principle-checks.md`)
 
 ## Agreement
 Status: agreed / pending / not available. Who, when, and what they said:

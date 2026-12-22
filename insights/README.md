@@ -11,7 +11,7 @@ This folder holds the **linked items**: user needs, what the team believes, desi
 | `findings/` | Finding | F1... | A usability problem, with severity 0 to 4 |
 | `metrics/` | Metric | M1... | A number that shows whether a hypothesis is right or wrong |
 
-## Thêm một item
+## Adding an item
 
 1. Copy a file from `_templates/` into the folder of the matching type.
 2. Name the file with the next code (for example `D4.md`). A code is unique across the whole project.

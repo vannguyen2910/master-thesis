@@ -10,7 +10,7 @@ supports: []
 
 ## Scope
 - Question:
-- Cần nghe từ ai:
+- Who we need to hear from:
 - What I already believed:
 
 ## Sources and guide

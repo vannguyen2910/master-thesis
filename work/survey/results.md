@@ -79,7 +79,7 @@ Groups are small; no significance test was run, so read differences as leads. Ea
 Vietnam versus other countries is a different mix of people (age, work stage) as well as location; the counts do not separate these.
 
 ## Open answers
-Questions Q7 (why that way of learning, 45 answers), Q21 (best or worst mentor experience, 43) and Q29 (one thing that would make you try a new service, 44). Themes can overlap, so counts do not add to the number of answers. Quotes are verbatim.
+Questions Q7 (why that way of learning, 45 answers), Q21 (best or worst mentor experience, 43) and Q29 (one thing that would make you try a new service, 44). Themes can overlap, so counts do not add to the number of answers. Quotes are verbatim, except those marked as translated, which the AI tool translated; the originals are in the anonymised file.
 
 ### Q7: why that way of learning (45)
 | Theme | People | Examples |
@@ -87,9 +87,9 @@ Questions Q7 (why that way of learning, 45 answers), Q21 (best or worst mentor e
 | Both formats help in different ways | 14 | S032: "Having a class helps me with learning from other students, seeing how we approach a topic in different ways. Having a mentor helps me with untangling and solving specific questions from an seasoned perspective." |
 | Personal, focused feedback and guidance | 10 | S029: "Its more focused they can point out what im doing right and wrong" |
 | Prefer learning alone, by doing, own pace | 5 | S010: "I tend to learn best by doing." |
-| Group energy, structure and exchange of views | 6 | S087: "có thể trao đổi nhiều ý kiến với mọi người" |
+| Group energy, structure and exchange of views | 6 | S087: "can exchange many opinions with everyone" (translated from Vietnamese) |
 | Comfort, less pressure | 2 | S047: "Lessens pressure." |
-| Price | 1 | S081: "giá cả sẽ rẻ hơn" |
+| Price | 1 | S081: "the price will be cheaper" (translated from Vietnamese) |
 | Short, unclear or other (S019, S045, S064, S066, S069, S074, S078) | 7 | S064: "like" |
 
 ### Q21: best or worst mentor experience (43)
@@ -97,10 +97,10 @@ Questions Q7 (why that way of learning, 45 answers), Q21 (best or worst mentor e
 |---|---|---|
 | Clear or honest feedback, step-by-step guidance | 20 | S061: "My best experience was when my mentor gave me clear, honest feedback and encouraged me to keep going when I wanted to give up. It helped me stay confident and reach my goal." |
 | Confidence, motivation, safe to ask | 14 | S070: "My best mentor always created a safe to ask questions and guided me to find answers myself instead of just giving them away." |
-| Shared interests or personality made it easier | 4 | S085: "vô tình phát hiện mình có chung sở thích và tính cách với mentor, sau đấy bọn mình đã nói chuyện rất vui" |
+| Shared interests or personality made it easier | 4 | S085: "I happened to find that I shared interests and personality with the mentor, and after that we had a very enjoyable talk" (translated from Vietnamese) |
 | Something bad (S029, S030, S036, S038, S043, S048, S097, S110) | 8 | S036: "Bad when they just give critical feedback. Good when they make the process collaborative and offer validation, guidance, and corrective feedback" |
 | It ended or faded (S038, S048) | 2 | S048: "It was nice that my mentor gave me help for a topic I was unsure of, but after awhile we lost touch naturally." |
-| Progress to a goal, good fit or regular meetings (S100, S106, S109, S114) | 4 | S114: "Tôi sắp đạt mục tiêu đặt ra nhờ người cố vấn" |
+| Progress to a goal, good fit or regular meetings (S100, S106, S109, S114) | 4 | S114: "I am close to reaching my goal thanks to the mentor" (translated from Vietnamese) |
 | Off topic or unclear (S023, S064) | 2 | S064: "two" |
 
 ### Q29: what would make you try a new service (44)
@@ -111,7 +111,7 @@ Questions Q7 (why that way of learning, 45 answers), Q21 (best or worst mentor e
 | Recommendation, reviews or verification | 10 | S029: "Recommendation from a trusted friend or family" |
 | Personal motive or need | 5 | S043: "teaching something i do not know" |
 | Free trial, intro call or matching first | 10 | S068: "A short intro call or trial session to make sure the mentor understands my career goals before committing" |
-| Fit of personality | 3 | S086: "sự phù hợp giữa tính cách" |
+| Fit of personality | 3 | S086: "a match between personalities" (translated from Vietnamese) |
 | Link to an institution | 2 | S056: "Not being able to find a mentor through my university." |
 | Flexible schedule or support (S098, S123) | 2 | S098: "Having experienced mentors, clear guidance, and flexible support that meets my needs." |
 | Unclear (S026, S064, S094, S122) | 4 | S064: "make" |

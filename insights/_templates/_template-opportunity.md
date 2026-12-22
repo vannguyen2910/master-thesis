@@ -6,7 +6,7 @@ rank: 1
 impact: "high"
 confidence: "medium"
 rank_reason: ""
-evidence: "quote ID hoặc nguồn (xem trang Evidence)"
+evidence: "quote ID or source (see the Evidence page)"
 ---
 *How to use: copy this file into `insights/opportunities/`, name it with the next code (for example `O1.md`), fill in the title and content, then delete this line.*
 

@@ -3,7 +3,7 @@
 *Write this when you start building the prototype, in a form an AI coding tool can read. Short, specific, with no paragraph that needs interpreting.*
 
 ## Where the source of truth lives
-(file, link hoặc folder)
+(file, link or folder)
 
 ## Tokens
 - Colour: (name = value, and what it is used for)

@@ -4,7 +4,7 @@ This folder holds the **yardsticks** for checking work: the criteria that decisi
 
 Every `.md` file in this folder appears by itself in the **Standards** section of the `index.html` report, with a one-line description taken from the first line under the title. To add your own yardstick (for example a brand checklist or your company's accessibility criteria), drop a `.md` file here.
 
-| File | Nội dung |
+| File | What it covers |
 |---|---|
 | `gates.md` | The four gates and checks 1a to 4d |
 | `principle-checks.md` | Nielsen's 10 usability heuristics, used for Heuristic Evaluation |

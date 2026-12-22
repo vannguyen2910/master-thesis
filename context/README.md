@@ -2,7 +2,7 @@
 
 This folder holds the **background information of the project**: what the product is, who the users are, data rules, the design system, and open questions. The AI tool reads it first at every step, so write it for someone who knows nothing about the project.
 
-| File | Nội dung |
+| File | What it covers |
 |---|---|
 | `challenge-and-context.md` | The challenge, who is affected, why now, and the Vietnam lens |
 | `reframing-the-problem.md` | How the problem was first framed, how it was reframed, and the candidate framings |

@@ -12,7 +12,7 @@ supports: []
 A link or folder. This is a reference document, not production code.
 
 ## Decisions and reasons
-(Dẫn tới decision log trong `insights/case-log.md`)
+(Points to the decision log in `insights/case-log.md`)
 
 ## Acceptance notes
 *What must be true when the product is built.*

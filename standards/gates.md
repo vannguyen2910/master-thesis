@@ -4,7 +4,7 @@ The four gates (checkpoints) that the project passes through. Each check has a s
 
 ## Gate 1: Discover (Question + evidence)
 
-| Check | Nội dung | Status |
+| Check | What is checked | Status |
 |---|---|---|
 | 1a | The business question and outcome are agreed with the product owner, or written as **assumed** with an agreement status | open |
 | 1b | Every insight can be traced back to an origin you can open | open |
@@ -12,7 +12,7 @@ The four gates (checkpoints) that the project passes through. Each check has a s
 
 ## Gate 2: Define (Evidence + agreement)
 
-| Check | Nội dung | Status |
+| Check | What is checked | Status |
 |---|---|---|
 | 2a | Each opportunity points to the evidence behind it | open |
 | 2b | The problem brief is co-signed by product and business, or the agreement status is recorded | open |
@@ -21,7 +21,7 @@ The four gates (checkpoints) that the project passes through. Each check has a s
 
 ## Gate 3: Develop (Alignment)
 
-| Check | Nội dung | Status |
+| Check | What is checked | Status |
 |---|---|---|
 | 3a | At least three different directions were explored; the choice and the reason are recorded | open |
 | 3b | Each decision traces back to an opportunity with evidence and a hypothesis (no decision without a user need, no opportunity overlooked) | open |
@@ -30,7 +30,7 @@ The four gates (checkpoints) that the project passes through. Each check has a s
 
 ## Gate 4: Deliver (Real users + buildability)
 
-| Check | Nội dung | Status |
+| Check | What is checked | Status |
 |---|---|---|
 | 4a | Real users have tested the hypotheses; results are set next to the baseline | open |
 | 4b | Findings trace back to the original notes or recordings and are ranked by importance | open |
