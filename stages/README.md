@@ -12,7 +12,7 @@ To change the content: edit the file in `work/` or the item in `insights/`, then
 | Id | Page | Stage | Content | From work | Item tables |
 |---|---|---|---|---|---|
 | `scope` | Scope | Discover | Business question, outcome, agreement | `scope.md` | |
-| `evidence` | Evidence | Discover | What was learned from sources, one source per claim | `user-voice-synthesis.md`, `competitor-analysis.md` | |
+| `evidence` | Evidence | Discover | What was learned from sources, one source per claim | `survey/results.md`, `competitor-analysis.md`, `user-voice-synthesis.md` | |
 | `problem-brief` | Problem brief | Define | Opportunity, hypothesis, metric, principle | `problem-brief.md` | opportunities, hypotheses, metrics |
 | `develop` | Options, flows, prototype | Develop | The directions explored, decisions | `options.md`, `prototype/` | decisions |
 | `alignment` | Alignment check | Develop | Principle audit, verdict | `alignment.md` | |

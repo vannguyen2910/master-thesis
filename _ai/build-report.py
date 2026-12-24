@@ -1402,6 +1402,18 @@ html[data-theme] th{background:none}
 .gst-failed{color:#a33}
 .gst-failed::before{background:#a33}
 .dash{color:var(--muted)}
+.asec{margin:0 0 36px}
+.asec[hidden]{display:none}
+.asec h2{margin:0 0 2px;font-size:1.125rem;color:var(--ink)}
+.asec .aq{margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.asec .acards{margin-top:12px}
+.asec>summary{cursor:pointer;font-weight:600;color:var(--muted);padding:12px 0}
+.acard .ain{font-size:.8rem;color:var(--ink);margin-top:4px}
+.rnav{border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;margin:0 0 20px;font-size:.9rem;max-width:72ch}
+.rnav p{margin:0;font-weight:600}
+.rnav dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 16px;margin:8px 0 0}
+.rnav dt{color:var(--muted)}
+.rnav dd{margin:0}
 """
 CSS += MIN_CSS
 
@@ -1564,6 +1576,10 @@ JS = r"""
     cards.forEach(function(c){
       var ok=(!q||c.getAttribute('data-text').indexOf(q)>-1)&&(!Object.keys(ft).length||ft[c.getAttribute('data-type')])&&(!Object.keys(fs).length||fs[c.getAttribute('data-stage')]);
       c.hidden=!ok; if(ok){n++}
+    });
+    $$('#acards .asec').forEach(function(x){
+      x.hidden=!x.querySelector('.acard:not([hidden])');
+      if(x.tagName==='DETAILS'){x.open=!!q}
     });
     var c=$('#dcount'); if(c){c.textContent=(q||Object.keys(ft).length||Object.keys(fs).length)?(n+' documents match'):''}
   }
@@ -1795,6 +1811,7 @@ class Artifact(object):
         self.summary = str(self.meta.get("summary") or "").strip()
         self.takeaways = [str(x) for x in _aslist(self.meta.get("takeaways"))]
         self.parent = str(self.meta.get("parent") or "").strip()  # id of a parent document: the back link goes there
+        self.seq = 99  # place among the pages inside the same parent, when the Reading order table gives one
         self.supports = _ids(_aslist(self.meta.get("supports")))
         self.source = str(self.meta.get("source") or "").strip()
         self.links = [str(x) for x in _aslist(self.meta.get("links"))]
@@ -1823,6 +1840,60 @@ def _hidden(path):
     with open(path, encoding="utf-8") as f:
         head = f.read(800)
     return bool(re.match(r"---\n(?:.*\n)*?hub:\s*(?:false|\"false\"|\"hidden\")\s*\n(?:.*\n)*?---", head))
+
+
+def reading_order(case):
+    """Rows of the "Reading order" table in work/README.md: Group | Question | Document | Inside | Read before.
+    The table is the only place that says how the Work page is grouped, so changing the order needs no script change."""
+    path = os.path.join(case, "work", "README.md")
+    rows, on = [], False
+    if not os.path.isfile(path):
+        return rows
+    for line in open(path, encoding="utf-8").read().split("\n"):
+        if line.startswith("## "):
+            on = line.strip().lower() == "## reading order"
+            continue
+        if not on or not line.strip().startswith("|") or _is_sep(line):
+            continue
+        c = _split_row(line)
+        docs = [re.findall(r"`([^`]+)`", x) for x in c]
+        if len(c) < 5 or not docs[2]:
+            continue  # the header row
+        rows.append({"group": c[0].strip(), "question": c[1].strip(), "doc": docs[2][0], "inside": docs[3], "before": docs[4]})
+    return rows
+
+
+def doc_id(rel):
+    """Path in work/ -> document id: scope.md -> scope, survey/ -> survey, competitors/evidence.md -> competitors-evidence"""
+    return re.sub(r"(/index)?\.md$", "", rel.strip().strip("/")).replace("/", "-")
+
+
+def nest_artifacts(base, arts, rows, problems):
+    """Give the documents in the Inside column their parent. A file that is not a document yet (it sits in a folder
+    without an index.md) is added here, so a link to it opens a page of the report."""
+    by_id = {a.id: a for a in arts}
+    grouped = {doc_id(r["doc"]) for r in rows}
+    for r in rows:
+        par = by_id.get(doc_id(r["doc"]))
+        if not par:
+            problems.append("Reading order: document %s not found in work/" % r["doc"])
+            continue
+        for n, rel in enumerate(r["inside"]):
+            kid = by_id.get(doc_id(rel))
+            full = os.path.normpath(os.path.join(base, rel))
+            if not kid and rel.endswith(".md") and full.startswith(base + os.sep) and os.path.isfile(full) and not _is_private(full):
+                kid = Artifact(doc_id(rel), full, None)
+                arts.append(kid)
+                by_id[kid.id] = kid
+            if not kid:
+                problems.append("Reading order: document %s not found in work/" % rel)
+            elif kid.id in grouped:
+                problems.append("Reading order: %s has its own row, so it cannot also sit inside %s" % (rel, r["doc"]))
+            else:
+                kid.parent, kid.seq = par.id, n
+        for rel in r["before"]:
+            if doc_id(rel) not in by_id:
+                problems.append("Reading order: document %s not found in work/" % rel)
 
 
 def collect_artifacts(case):
@@ -1916,6 +1987,8 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
     for p_ in weekly:  # a stage page and a Work file can share a file name (scope.md): the stage id gets a prefix
         p_.slug, p_.id = p_.id, "stage-" + p_.id
     arts = collect_artifacts(case)
+    order_rows = reading_order(case)
+    nest_artifacts(os.path.join(os.path.abspath(case), "work"), arts, order_rows, problems)
     A = {a.id: a for a in arts}
     used_media = set()
     name, agreement = case_info(overview.md, case)
@@ -2629,6 +2702,46 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
             out += '<div class="figs">%s</div>' % "".join(figs)
         return out + "".join(parts)
 
+    kids_of = {}
+    for k in arts:
+        if k.parent:
+            kids_of.setdefault(k.parent, []).append(k)
+    for v in kids_of.values():
+        v.sort(key=lambda k: (k.seq, int(re.sub(r"\D", "", str(k.meta.get("order", ""))) or 99), k.title.lower()))
+
+    # Reading order (the table in work/README.md): the path is every grouped document of the main stages, one after another.
+    SHELF = "reference shelf"
+    order_rows[:] = [r for r in order_rows if doc_id(r["doc"]) in A]
+    path_ids = [doc_id(r["doc"]) for r in order_rows if r["group"].lower() != SHELF and A[doc_id(r["doc"])].stage != "Setup"]
+    before = {doc_id(r["doc"]): [doc_id(x) for x in r["before"] if doc_id(x) in A] for r in order_rows}
+    feeds = {}
+    for i_, bs in before.items():
+        for b_ in bs:
+            feeds.setdefault(b_, []).append(i_)
+    group_of = {doc_id(r["doc"]): r["group"] for r in order_rows}
+
+    def next_of(a):
+        """The next document to read. After the last one: the first document of the following stage."""
+        if a.id not in path_ids:
+            return None
+        n = path_ids.index(a.id) + 1
+        if n < len(path_ids):
+            return A[path_ids[n]]
+        later = [x for x in arts if not x.parent and x.stage in STAGES and a.stage in STAGES and STAGES.index(x.stage) > STAGES.index(a.stage)]
+        return later[0] if later else None
+
+    def read_nav(a):
+        """Where the document sits in the reading order: what to read before, what comes next, what uses it."""
+        if a.id not in group_of:
+            return ""
+        lk = lambda ids: ", ".join('<a href="#/%s">%s</a>' % (i, esc(A[i].title)) for i in ids)
+        nx = next_of(a)
+        rows_ = [("Read before", lk(before.get(a.id, []))), ("Read next", lk([nx.id]) if nx else ""), ("Used by", lk(feeds.get(a.id, [])))]
+        rows_ = ["<dt>%s</dt><dd>%s</dd>" % r for r in rows_ if r[1]]
+        place = "Read %d of %d · " % (path_ids.index(a.id) + 1, len(path_ids)) if a.id in path_ids else ""
+        return '<nav class="rnav" aria-label="Reading order"><p>%s%s</p>%s</nav>' % (
+            place, esc(group_of[a.id]), ("<dl>%s</dl>" % "".join(rows_)) if rows_ else "")
+
     def art_card(a):
         thumb = ""
         for kind, ab, nm in media_of(a):
@@ -2637,10 +2750,14 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
                 break
         n_media = len(media_of(a)) + len(a.links)
         badge = ('<span class="st st-%s">%s</span>' % (a.status, esc(ART_STATUS.get(a.status, a.status)))) if a.status else ""
-        return ('<a class="acard" href="#/%s" data-type="%s" data-stage="%s" data-text="%s">%s<h3>%s</h3><p>%s</p>'
+        kids = kids_of.get(a.id, [])
+        inside = ('<span class="ain">Inside: %s</span>' % (esc(", ".join(k.title for k in kids)) if len(kids) <= 3 else "%d pages" % len(kids))) if kids else ""
+        num = '<span class="atype">Read %d of %d</span>' % (path_ids.index(a.id) + 1, len(path_ids)) if a.id in path_ids else ""
+        words = " ".join(" ".join((x.title, x.summary, x.type)) for x in [a] + kids)  # a search also finds the pages inside
+        return ('<a class="acard" href="#/%s" data-type="%s" data-stage="%s" data-text="%s">%s%s<h3>%s</h3><p>%s</p>%s'
                 '<span class="ameta">%s%s%s</span></a>') % (
-            a.id, esc(a.type), esc(a.stage), esc((a.title + " " + a.summary + " " + a.type).lower()), thumb,
-            esc(a.title), esc(a.summary),
+            a.id, esc(a.type), esc(a.stage), esc(words.lower()), thumb, num,
+            esc(a.title), esc(a.summary), inside,
             esc(a.stage) if a.stage else "", (" · " + badge) if badge else "", (" · %d files/links" % n_media) if n_media else "")
 
     adocs = ""
@@ -2659,7 +2776,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
         med = media_html(a)
         med = ("<h2>Media</h2>%s" % med) if med else ""
         src_note = ('<p class="srcnote">Source: <code>%s</code></p>' % esc(a.source)) if a.source else ""
-        kids = sorted((k for k in arts if k.parent == a.id), key=lambda k: (int(re.sub(r"\D", "", str(k.meta.get("order", ""))) or 99), k.title.lower()))
+        kids = kids_of.get(a.id, [])
         kid_html = ('<h2>Sections</h2><div class="acards">%s</div>' % "".join(art_card(k) for k in kids)) if kids else ""
         own = re.sub(r"^\s*#\s+.*\n", "", a.body, count=1)
         body_html = render_md(own, a.path, resolver, problems, team) if own.strip() else ""
@@ -2676,19 +2793,45 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
                   '<header class="ahead"><p class="kind">%s%s</p><h1>%s</h1>%s</header>%s%s%s%s<div class="reading">%s</div>%s</section>') % (
             esc(a.id), esc(a.title), back, esc(label), (" · " + esc(a.stage)) if a.stage else "", esc(a.title),
             ('<p class="sum">%s</p>' % esc(a.summary)) if a.summary else "", ('<p>%s</p>' % badge) if (badge and not warn) else "", warn, sup,
-            take + med + kid_html, body_html, src_note + srcfile(a.path))
+            read_nav(a) + take + med + kid_html, body_html, src_note + srcfile(a.path))
 
     stage_order = {s: i for i, s in enumerate(STAGES)}
     _seq = {k: n for n, k in enumerate(METHOD_ORDER)}
-    arts_sorted = sorted(arts, key=lambda a: (stage_order.get(a.stage, 99), _seq.get(a.id, 999), a.title.lower()))
+    arts_sorted = sorted((a for a in arts if not a.parent), key=lambda a: (stage_order.get(a.stage, 99), _seq.get(a.id, 999), a.title.lower()))
     types_present = sorted({a.type for a in arts})
     stages_present = [s for s in STAGES if any(a.stage == s for a in arts)]
     dfilters = "".join('<button type="button" aria-pressed="false" data-ftype="%s">%s</button>' % (esc(x), esc(ART_TYPES.get(x, x.replace("-", " ").capitalize()))) for x in types_present)
-    sfilters = '<button type="button" role="tab" aria-selected="true" data-fstage="">All<span class="n">%d</span></button>' % len(arts)
+    sfilters = '<button type="button" role="tab" aria-selected="true" data-fstage="">All<span class="n">%d</span></button>' % len(arts_sorted)
     sfilters += "".join('<button type="button" role="tab" aria-selected="false" data-fstage="%s">%s<span class="n">%d</span></button>' % (
-        esc(s), esc(s), sum(1 for a in arts if a.stage == s)) for s in stages_present)
+        esc(s), esc(s), sum(1 for a in arts_sorted if a.stage == s)) for s in stages_present)
     if arts_sorted:
-        grid = '<div class="acards" id="acards">%s</div>' % "".join(art_card(a) for a in arts_sorted if not a.parent)
+        # Sections: the groups of the Reading order table, then one per stage for the rest. In a stage that has groups,
+        # cards nobody has started are folded, so they do not interrupt the reading path. The reference shelf closes the page.
+        secs = []  # [title, question, cards, folded, rank]
+        for r in order_rows:
+            if not secs or secs[-1][0] != r["group"]:
+                secs.append([r["group"], r["question"], [], False, None])
+            secs[-1][2].append(A[doc_id(r["doc"])])
+        for x in secs:
+            first = min(stage_order.get(a.stage, 99) for a in x[2])
+            x[4] = (99, 0) if x[0].lower() == SHELF else (first, 0)
+        with_groups = {A[i_].stage for i_ in path_ids}
+        for s in stages_present + [""]:
+            rest = [a for a in arts_sorted if a.id not in group_of and (a.stage == s or (not s and a.stage not in STAGES))]
+            idle = [a for a in rest if s in with_groups and a.status == "planned"]
+            rest = [a for a in rest if a not in idle]
+            if rest:
+                secs.append([("More in " + s) if s in with_groups else (s or "Other"), "", rest, False, (stage_order.get(s, 98), 1)])
+            if idle:
+                secs.append(["Not started in " + s, "", idle, True, (stage_order.get(s, 98), 2)])
+        secs.sort(key=lambda x: x[4])
+
+        def sec_html(x):
+            cards = '<div class="acards">%s</div>' % "".join(art_card(a) for a in x[2])
+            if x[3]:
+                return '<details class="asec"><summary>%s (%d)</summary>%s</details>' % (esc(x[0]), len(x[2]), cards)
+            return '<section class="asec"><h2>%s</h2>%s%s</section>' % (esc(x[0]), ('<p class="aq">%s</p>' % esc(x[1])) if x[1] else "", cards)
+        grid = '<div id="acards">%s</div>' % "".join(sec_html(x) for x in secs)
     else:
         grid = '<div class="empty"><p><strong>No documents yet.</strong></p><p>Drop images, PDFs or a <code>.md</code> file into <code>work/</code>, or ask the AI tool to "add this document to the project" (see <code>work/README.md</code>).</p></div>'
     v_docs = ('<section class="view docs" id="v-docs"><div class="wrap"><div class="jlist"><h1>Work</h1>'
@@ -2850,7 +2993,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
     def nlink(target, inner, cls=""):
         return '<a%s href="#/%s" data-nav="%s">%s</a>' % ((' class="%s"' % cls) if cls else "", esc(target), esc(target), inner)
 
-    sec_counts = {"context": len(ctx), "journey": len(weekly), "docs": len(arts), "trace": len(items), "reference": len(ref)}
+    sec_counts = {"context": len(ctx), "journey": len(weekly), "docs": len(arts_sorted), "trace": len(items), "reference": len(ref)}
     nav = "".join('<a href="#/%s" data-nav="%s">%s%s</a>' % (
         k, k, t, ('<span class="nm">%d</span>' % sec_counts[k]) if k in sec_counts else "")
         for k, t in [("overview", "Overview")] + ([("context", "Context")] if ctx else []) + [("journey", "Stages"), ("docs", "Work"), ("trace", "Insights"), ("reference", "Standards")] + ([("guide", "Guide")] if v_guide else []))

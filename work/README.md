@@ -6,6 +6,36 @@ Each file, or folder with an `index.md`, here becomes a card in the **Work** sec
 
 Two subfolders do not become cards: `sources/` (research data, including `_raw-private/`, which is never given to the AI) and `original-docs/` if present. A subfolder becomes a card only when it has an `index.md`.
 
+## Reading order
+
+The report builds the **Work** page from this table: the groups, the order of the cards, which pages sit inside another card, and the "Read before", "Read next" and "Used by" links on each page. To change any of it, edit the table and rebuild the report. No file has to move.
+
+| Group | Question | Document | Inside | Read before |
+|---|---|---|---|---|
+| Start here | What is the thesis about, and what does it ask? | `thesis-expose.md` | | |
+| Start here | | `research-questions.md` | | `thesis-expose.md` |
+| 1. Frame | What do we believe the problem is? | `scope.md` | | `thesis-expose.md` |
+| 1. Frame | | `lean-ux-canvas.md` | | `scope.md` |
+| 2. Look outside | What is already out there? | `pestel/` | | `research-questions.md` |
+| 2. Look outside | | `competitor-analysis.md` | `competitors/evidence.md` | `thesis-expose.md` |
+| 3. Map the service | Who is involved, and what moves between them? | `stakeholder-map.md` | | `scope.md`, `pestel/` |
+| 3. Map the service | | `system-map.md` | `rich-picture/`, `causal-loop-diagram/`, `system-map-methods.md` | `stakeholder-map.md`, `pestel/` |
+| 4. Ask people | What do mentees and mentors say? | `survey/` | `survey/report.md` | `research-questions.md`, `pestel/` |
+| 4. Ask people | | `interviews/` | `interviews/plan.md`, `interviews/guide.md`, `user-voice-synthesis.md` | `research-questions.md`, `lean-ux-canvas.md` |
+| 5. Make sense | What does it mean for the service? | `learning-curve/` | | `survey/` |
+| 5. Make sense | | `monetization-plan/` | | `competitor-analysis.md`, `system-map.md`, `survey/` |
+| 5. Make sense | | `assumptions-map.md` | | `pestel/`, `competitor-analysis.md`, `survey/` |
+| Reference shelf | Look things up here; no need to read in order. | `research-timeline.md` | | |
+| Reference shelf | | `research-log.md` | | |
+| Reference shelf | | `literature/` | | |
+| Reference shelf | | `thesis-brief/` | | |
+| Reference shelf | | `research-process-map/` | | |
+
+- **Question** is shown once per group, from the group's first row.
+- **Inside** lists pages that open from the card and have no card of their own. The other pages in a document's own folder are added after them by themselves.
+- A document that is not in the table still appears, under its stage. In a stage that has groups, documents with `status: planned` are folded under "Not started".
+- The "Read 1 of 11" numbers are only the reading order. They are not the step numbers (1.1 to 1.5) of `research-timeline.md`.
+
 ## Adding a file or document
 
 Choose your situation:

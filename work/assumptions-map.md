@@ -51,7 +51,7 @@ Importance 5 and evidence 2 or lower:
 5. **A12:** mentees will pay for matched mentoring. → [H5](../insights/hypotheses/H5.md)
 6. **A14:** learners trust a mentor without formal credentials when other signs of ability are shown. → [H6](../insights/hypotheses/H6.md)
 
-**Gap:** the research plan includes mentee interviews (`work/thesis-expose.md`), but [the interview plan](interviews/index.md) covers mentors only, and the survey is for mentees. A3 and A10 need mentee interviews or survey questions.
+**Gap:** the research plan includes mentee interviews (`work/thesis-expose.md`), and [the interview plan](interviews/index.md) covers mentors and mentees since 2026-12-24. A3 and A10 stay untested until those interviews are run.
 
 ## Ask the AI tool
 > Read context/product-and-users.md and work/scope.md. List the assumptions hidden in them, group them, and rank by importance and uncertainty. Propose first.

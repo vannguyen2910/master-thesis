@@ -46,6 +46,7 @@ supports: []
 
 ## Entries
 
+<<<<<<< HEAD
 ### 2026-12-24 · 1.4 Interviews · Mentee interview guide (AI draft)
 - **Tags:** #global #vietnam #interviews
 - **Goal of this session:** Draft questions that find the reasons the survey did not ask for
@@ -88,6 +89,17 @@ supports: []
 - **Decisions and why:** No hypothesis is called confirmed: stated answers, a convenience sample, and no threshold set before the data. Vietnam differences, price medians and the coded open answers were left out as too weak or not yet checked
 - **Problems / open questions:** The concept test needs targets for M1 to M3 before it runs
 - **Next step:** Owner accepts or changes the ratings, sets rank, impact and confidence for O1 to O3, severity for F1 to F8, targets for M1 to M3, and decides whether to close D5
+=======
+### 2026-12-24 · 1.4 Interviews · Re-planned, mentee guide added (AI draft)
+- **Tags:** #vietnam #setup
+- **Goal of this session:** Restart the interviews that were planned for November
+- **What I did:** Claude proposed new dates (pilots 4 to 6 January, interviews 7 to 17 January 2027), added survey-based probes to the mentor guide, and drafted a [mentee guide](interviews/mentee-guide.md), mentee recruitment texts and a [supervisor message](interviews/supervisor-message.md)
+- **Sources / data used:** [survey results](survey/results.md), findings F1 to F4, assumptions map, monetization plan, ethics plan
+- **Findings:** None. No interview has been run
+- **Decisions and why:** None; the dates and the target of 4 to 6 mentees are proposals
+- **Problems / open questions:** Supervisor's answer on ethics and retention, contact details in the consent, and the recording tool are still open
+- **Next step:** Owner sends the supervisor message and the invitations
+>>>>>>> origin/main
 - **Time spent:**
 
 ### 2026-12-24 · 1.5 Survey · Survey report reworked (AI draft)

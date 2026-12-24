@@ -1,3 +1,11 @@
+---
+type: "generic"
+title: "Competitor evidence"
+stage: "Discover"
+status: "draft"
+summary: "Backup for the competitor analysis: the full checklist, SWOT, verification rounds and sources behind each claim."
+supports: []
+---
 # Competitor evidence
 
 Backup for the [competitor analysis](../competitor-analysis.md). Not a Work card. Moved here on 2026-11-29 at the owner's request; no line was changed. Facts come only from pages opened on 2026-11-20. `stated` means the page says it, `unknown` means not found or page not readable, `inferred` means my reading and not on a page.
