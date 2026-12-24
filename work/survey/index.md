@@ -35,7 +35,8 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Launch and close | Launched; first response 2026-11-13, latest export 2026-12-22: 123 completed, 121 usable (target of 100 reached). Distribution plan in | [Pilot and launch](launch.md), part 4 |
 | Link and community posts | Link given by the owner on 2026-11-22; posts drafted in English and Vietnamese | [Link and posts](posts.md) |
 | Cleaning and analysis | First counts done 2026-12-20 | [Survey results](results.md) |
-| Report for the thesis | AI draft 2026-12-20, owner checks three figures | [Survey report](report.md), [checklist](report-checklist.md) |
+| Report for the thesis | Reworked 2026-12-24 (AI draft); owner recomputes three figures and recodes 15 open answers | [Survey report](report.md), [coded open answers](coding.md), [full tables](tables.md), [checklist](report-checklist.md) |
+| Defence slide | One-page summary with speaker notes, 2026-12-24 (AI draft) | [Defence slide](defence-slide.md) |
 
 ## Output
 Fill this when responses are in. One row per question, with the number of responses and the percentage, kept with the final n.
@@ -47,7 +48,7 @@ Fill this when responses are in. One row per question, with the number of respon
 Total responses (n): 123 completed, 121 usable. Countries: 28 values, Vietnam 60. Full tables and open answers are in [Survey results](results.md); this table is not repeated here.
 
 ## Source and limits
-Plan and questionnaire are my drafts from the owner's answers, with no external source for the questions. Results are not available yet, and nothing here is a finding.
+Plan and questionnaire are my drafts from the owner's answers, with no external source for the questions. Results are in the [survey report](report.md); this card holds no findings.
 
 ## Ask the AI tool
 > Summarize this anonymised survey export per question with counts and percentages. List the limits (sample, bias). Do not draw conclusions the data cannot support.

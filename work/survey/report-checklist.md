@@ -26,30 +26,30 @@ Status: `ready` = I can write it from files in the project; `partial` = some of 
 
 | # | Item | Source | Where in the report | Status |
 |---|---|---|---|---|
-| 1 | Who conducted the research and any sponsor | AAPOR A2 | Method | ready: student thesis, no sponsor |
-| 2 | Exact questionnaire wording and tool, version | AAPOR A3; CHERRIES development | Method; Appendix A | ready: `questionnaire.md`, version 2 |
-| 3 | Population, sample frame, and a statement that it is a convenience sample | AAPOR A4, A5; CHERRIES design | Method; Limits | ready |
-| 4 | How people were recruited; open versus closed; where it was advertised (announcement as appendix) | AAPOR A5; CHERRIES recruitment | Method; Appendix C | partial: posts are in `posts.md`; channel per respondent `unknown` |
-| 5 | Mode, language, context | AAPOR A6; CHERRIES web, context | Method | ready: anonymous web link, Qualtrics, English only |
-| 6 | Dates of data collection | AAPOR A7; CHERRIES time/date | Method | ready: 2026-11-13 to 2026-12-20 |
-| 7 | Number of completed responses, and a statement on precision for a non-probability sample (no margin of error) | AAPOR A8; MOE | Sample; Limits | ready |
-| 8 | Weighting, or an explicit statement that none was used | AAPOR A9; CHERRIES statistical correction | Method | ready: none |
-| 9 | Processing and data-quality checks: exclusions with counts, incomplete rows, atypical timestamps | AAPOR A10; CHERRIES handling of incomplete, atypical timestamp, completeness check | Method; Data quality | partial: owner confirms excluding S017 (declined consent) and whether to flag fast or slow rows |
-| 10 | A general statement of limitations of the design and data | AAPOR A11; CHERRIES (convenience sample qualified in the discussion) | Limits | ready |
-| 11 | Disclosure of AI use: task and human oversight | AAPOR A12 | Method | ready: AI counted closed questions with a script and grouped open answers; the owner checks three figures |
-| 12 | Ethics approval, informed consent, data protection | CHERRIES IRB, consent, data protection | Method | owner: consent text is in the questionnaire; ethics confirmation is still open (`unknown`); IP and location were not stored (the export has no such column) |
-| 13 | Pre-testing and usability testing | CHERRIES development and testing | Method | owner: the pilot with 3 to 5 people was never logged (`unknown`) |
-| 14 | Mandatory or voluntary, incentives, number of items and screens, conditional questions, randomisation, review step | CHERRIES administration | Method | partial: from `questionnaire.md`; Qualtrics screen count and randomisation `unknown` |
-| 15 | Completion rate and its definition; view and participation rates, or why they cannot be given | CHERRIES response rates; AAPOR B5 | Sample | partial: completion can be computed from the export; unique visitors are not in the export, so view rate is `unknown` |
-| 16 | How duplicate entries were prevented or checked | CHERRIES preventing multiple entries | Method | owner: Qualtrics setting `unknown` |
-| 17 | Subgroup results show their own n | AAPOR B6 | Results | ready |
+| 1 | Who conducted the research and any sponsor | AAPOR A2 | Method and data quality (10) | ready: student thesis, no sponsor |
+| 2 | Exact questionnaire wording and tool, version | AAPOR A3; CHERRIES development | Method and data quality (10); Appendix A | ready: `questionnaire.md`, version 2 |
+| 3 | Population, sample frame, and a statement that it is a convenience sample | AAPOR A4, A5; CHERRIES design | Method and data quality (10); Limitations (11) | ready |
+| 4 | How people were recruited; open versus closed; where it was advertised (announcement as appendix) | AAPOR A5; CHERRIES recruitment | Method and data quality (10); Appendix C | partial: posts are in `posts.md`; channel per respondent `unknown` |
+| 5 | Mode, language, context | AAPOR A6; CHERRIES web, context | Method and data quality (10) | ready: anonymous web link, Qualtrics, English only |
+| 6 | Dates of data collection | AAPOR A7; CHERRIES time/date | Method and data quality (10) | ready: 2026-11-13 to 2026-12-21 |
+| 7 | Number of completed responses, and a statement on precision for a non-probability sample (no margin of error) | AAPOR A8; MOE | About this survey (2); Limitations (11) | ready |
+| 8 | Weighting, or an explicit statement that none was used | AAPOR A9; CHERRIES statistical correction | Method and data quality (10) | ready: none |
+| 9 | Processing and data-quality checks: exclusions with counts, incomplete rows, atypical timestamps | AAPOR A10; CHERRIES handling of incomplete, atypical timestamp, completeness check | Method and data quality (10) | partial: owner confirms excluding S017 (declined consent) and whether to flag fast or slow rows |
+| 10 | A general statement of limitations of the design and data | AAPOR A11; CHERRIES (convenience sample qualified in the discussion) | Limitations (11) | ready |
+| 11 | Disclosure of AI use: task and human oversight | AAPOR A12 | Method and data quality (10) | ready: AI counted closed questions with a script and grouped open answers; the owner checks three figures |
+| 12 | Ethics approval, informed consent, data protection | CHERRIES IRB, consent, data protection | Method and data quality (10) | owner: consent text is in the questionnaire; ethics confirmation is still open (`unknown`); IP and location were not stored (the export has no such column) |
+| 13 | Pre-testing and usability testing | CHERRIES development and testing | Method and data quality (10) | owner: the pilot with 3 to 5 people was never logged (`unknown`) |
+| 14 | Mandatory or voluntary, incentives, number of items and screens, conditional questions, randomisation, review step | CHERRIES administration | Method and data quality (10) | partial: from `questionnaire.md`; Qualtrics screen count and randomisation `unknown` |
+| 15 | Completion rate and its definition; view and participation rates, or why they cannot be given | CHERRIES response rates; AAPOR B5 | About this survey (2) | partial: completion can be computed from the export; unique visitors are not in the export, so view rate is `unknown` |
+| 16 | How duplicate entries were prevented or checked | CHERRIES preventing multiple entries | Method and data quality (10) | owner: Qualtrics setting `unknown` |
+| 17 | Subgroup results show their own n | AAPOR B6 | Results and groups (4 to 6) | ready |
 | 18 | Questionnaire and announcement available in an appendix | AAPOR A3; CHERRIES advertising | Appendices A and C | ready |
 | 19 | Every figure carries its n; percentages sit beside their n | House | All sections | ready: checked by `check-report.py` |
-| 20 | Limits written down, including what multiple-choice questions under-report | House | Limits | ready |
+| 20 | Limits written down, including what multiple-choice questions under-report | House | Limitations (11) | ready |
 | 21 | The owner recomputes three figures from the export | House | Owner check box | owner |
 
-## Audit of report.md (2026-12-20)
-All 21 rows are addressed in the report. Rows marked `partial` or `owner` in the table above are listed as `unknown` in section 3 or 7 of the report (Method is now a table in 3.1 and a funnel in 3.2): 4 (channel), 9 (S017 and flags), 12 (ethics), 13 (pilot), 14 (screens, randomisation), 15 (view and participation rates), 16 (duplicates). Row 11 is covered in section 3.4. Checks: `python3 work/survey/check-report.py` gives `report ok`; `python3 work/survey/summarise.py --check` gives `check ok`.
+## Audit of report.md (2026-12-20, section numbers updated 2026-12-24)
+All 21 rows are addressed in the report. Rows marked `partial` or `owner` in the table above are listed as `unknown` in section 10 or 11 of the report (method table in 10.1, exclusions in 10.2): 4 (channel), 9 (S017 and flags), 12 (ethics), 13 (pilot), 14 (screens, randomisation), 15 (view and participation rates), 16 (duplicates). Row 11 is covered in section 10.4. Checks: `python3 work/survey/check-report.py` gives `report ok`; `python3 work/survey/summarise.py --check` gives `check ok`.
 
 ## Where sources disagree or say nothing
 - AAPOR asks for sampling-error reporting for probability samples only (A8) and says valid margins of error cannot be built for opt-in surveys (MOE); CHERRIES asks only that self-selection and statistical correction be described. All three agree on stating that the sample is non-probability.

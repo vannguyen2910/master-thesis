@@ -21,7 +21,7 @@ Explains that a margin of sampling error belongs to probability samples and that
 From 2012, about public-opinion polls, not small academic surveys. It supports not reporting a margin of error for this survey; it does not say what to report instead.
 
 ## How I use it in the thesis
-- Justification for reporting counts, not margins of error or significance claims, for the 87 usable responses.
+- Justification for reporting counts, not margins of error or significance claims, for the usable responses (121 since the 2026-12-22 export).
 
 ## Notes
 - The page does not use the words "self-selected" or "convenience sample"; it speaks of "nonprobability", "opt-in" and "opt-in online". Applying it to this survey is my reading (`inferred`).
