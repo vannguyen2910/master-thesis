@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Four stages of a mentoring session. Before: no observation study found. During: tutors asked 80 percent of questions and students started 5 to 10 percent of subtopics. Checking: 92 percent of checks just asked whether the student understood. Between sessions: no observation study found.">
+<rect width="800" height="300" fill="#fff"/>
+<text x="16" y="28" font-size="18" fill="#1c252e" font-weight="700">Studies cover the session, not what surrounds it</text>
+<text x="16" y="50" font-size="13" fill="#5a6772">What the observation studies read so far can and cannot tell you.</text>
+<rect x="16" y="72" width="180" height="172" rx="8" fill="#fff" stroke="#8a96a3" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="30" y="98" font-size="15" fill="#1c252e" font-weight="700">Before</text>
+<text x="30" y="117" font-size="12.5" fill="#5a6772">Preparation, notes, files</text>
+<text x="30" y="162" font-size="13" fill="#1c252e" font-weight="700">No observation</text>
+<text x="30" y="180" font-size="13" fill="#1c252e" font-weight="700">study found</text>
+<path d="M200 154 l7 4 l-7 4 z" fill="#5a6772"/>
+<rect x="212" y="72" width="180" height="172" rx="8" fill="#e8f4f2" stroke="#007867" stroke-width="1.5"/>
+<text x="226" y="98" font-size="15" fill="#1c252e" font-weight="700">During</text>
+<text x="226" y="117" font-size="12.5" fill="#5a6772">Who steers the session</text>
+<text x="226" y="162" font-size="13" fill="#1c252e">Tutors asked 80% of</text>
+<text x="226" y="180" font-size="13" fill="#1c252e">the questions. Students</text>
+<text x="226" y="198" font-size="13" fill="#1c252e">started 5% to 10% of</text>
+<text x="226" y="216" font-size="13" fill="#1c252e">the subtopics.</text>
+<path d="M396 154 l7 4 l-7 4 z" fill="#5a6772"/>
+<rect x="408" y="72" width="180" height="172" rx="8" fill="#e8f4f2" stroke="#007867" stroke-width="1.5"/>
+<text x="422" y="98" font-size="15" fill="#1c252e" font-weight="700">Checking</text>
+<text x="422" y="117" font-size="12.5" fill="#5a6772">Is it understood?</text>
+<text x="422" y="162" font-size="13" fill="#1c252e">92% of checks just asked</text>
+<text x="422" y="180" font-size="13" fill="#1c252e">whether the student</text>
+<text x="422" y="198" font-size="13" fill="#1c252e">understood.</text>
+<path d="M592 154 l7 4 l-7 4 z" fill="#5a6772"/>
+<rect x="604" y="72" width="180" height="172" rx="8" fill="#fff" stroke="#8a96a3" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="618" y="98" font-size="15" fill="#1c252e" font-weight="700">Between</text>
+<text x="618" y="117" font-size="12.5" fill="#5a6772">Messages, practice,</text>
+<text x="618" y="133" font-size="12.5" fill="#5a6772">workarounds</text>
+<text x="618" y="162" font-size="13" fill="#1c252e" font-weight="700">No observation</text>
+<text x="618" y="180" font-size="13" fill="#1c252e" font-weight="700">study found</text>
+<text x="16" y="269" font-size="12" fill="#5a6772">Dashed boxes are the gaps your own observation could fill. "Not found" does not mean none exist.</text>
+<text x="16" y="286" font-size="12" fill="#5a6772">Source: Graesser et al. (1995), 13 tutors, US, in person.</text>
+</svg>

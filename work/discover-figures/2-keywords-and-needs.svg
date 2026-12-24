@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 554" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Dot chart of nine needs. English answers found by an English keyword, then Vietnamese answers found. Price 6 of 6, 0 of 3; Trial session 4 of 4, 0 of 1; Experienced mentor 8 of 8, 0 of 4; Feedback on my work 9 of 9, 0 of 1; Reviews and proof 7 of 8, 0 of 2; Match to my goals or personality 5 of 6, 0 of 3; Confidence, motivation 8 of 10, none written; Asks questions, not answers 3 of 4, 0 of 1; Patient, friendly, safe to ask 3 of 5, 0 of 6.">
+<rect width="800" height="554" fill="#fff"/>
+<text x="16" y="28" font-size="18" fill="#1c252e" font-weight="700">English keywords suit practical needs, and miss every Vietnamese answer</text>
+<text x="16" y="50" font-size="13" fill="#5a6772">One dot is one open answer that names the need.</text>
+<text x="16" y="84" font-size="12.5" fill="#5a6772" font-weight="700">Need, and the word searched</text>
+<text x="290" y="84" font-size="12.5" fill="#5a6772" font-weight="700">English answers</text>
+<text x="560" y="84" font-size="12.5" fill="#5a6772" font-weight="700">Vietnamese answers</text>
+<line x1="16" y1="94" x2="784" y2="94" stroke="#c4cdd5"/>
+<text x="16" y="111" font-size="13.5" fill="#1c252e" font-weight="700">Price</text>
+<text x="16" y="127" font-size="12" fill="#5a6772">price, pricing</text>
+<circle cx="297" cy="115" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="115" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="115" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="115" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="365" cy="115" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="382" cy="115" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/>
+<text x="540" y="120" font-size="13" fill="#1c252e" text-anchor="end">6 of 6</text>
+<circle cx="567" cy="115" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="584" cy="115" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="601" cy="115" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="120" font-size="13" fill="#1c252e" text-anchor="end">0 of 3</text>
+<line x1="16" y1="136" x2="784" y2="136" stroke="#c4cdd5"/>
+<text x="16" y="153" font-size="13.5" fill="#1c252e" font-weight="700">Trial session</text>
+<text x="16" y="169" font-size="12" fill="#5a6772">trial, free</text>
+<circle cx="297" cy="157" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="157" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="157" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="157" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/>
+<text x="540" y="162" font-size="13" fill="#1c252e" text-anchor="end">4 of 4</text>
+<circle cx="567" cy="157" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="162" font-size="13" fill="#1c252e" text-anchor="end">0 of 1</text>
+<line x1="16" y1="178" x2="784" y2="178" stroke="#c4cdd5"/>
+<text x="16" y="195" font-size="13.5" fill="#1c252e" font-weight="700">Experienced mentor</text>
+<text x="16" y="211" font-size="12" fill="#5a6772">experience</text>
+<circle cx="297" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="365" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="382" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="399" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="416" cy="199" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/>
+<text x="540" y="204" font-size="13" fill="#1c252e" text-anchor="end">8 of 8</text>
+<circle cx="567" cy="199" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="584" cy="199" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="601" cy="199" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="618" cy="199" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="204" font-size="13" fill="#1c252e" text-anchor="end">0 of 4</text>
+<line x1="16" y1="220" x2="784" y2="220" stroke="#c4cdd5"/>
+<text x="16" y="237" font-size="13.5" fill="#1c252e" font-weight="700">Feedback on my work</text>
+<text x="16" y="253" font-size="12" fill="#5a6772">feedback</text>
+<circle cx="297" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="365" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="382" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="399" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="416" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="433" cy="241" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/>
+<text x="540" y="246" font-size="13" fill="#1c252e" text-anchor="end">9 of 9</text>
+<circle cx="567" cy="241" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="246" font-size="13" fill="#1c252e" text-anchor="end">0 of 1</text>
+<line x1="16" y1="262" x2="784" y2="262" stroke="#c4cdd5"/>
+<text x="16" y="279" font-size="13.5" fill="#1c252e" font-weight="700">Reviews and proof</text>
+<text x="16" y="295" font-size="12" fill="#5a6772">review, verified</text>
+<circle cx="297" cy="283" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="283" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="283" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="283" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="365" cy="283" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="382" cy="283" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="399" cy="283" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="416" cy="283" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="540" y="288" font-size="13" fill="#1c252e" text-anchor="end">7 of 8</text>
+<circle cx="567" cy="283" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="584" cy="283" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="288" font-size="13" fill="#1c252e" text-anchor="end">0 of 2</text>
+<line x1="16" y1="304" x2="784" y2="304" stroke="#c4cdd5"/>
+<text x="16" y="321" font-size="13.5" fill="#1c252e" font-weight="700">Match to my goals or personality</text>
+<text x="16" y="337" font-size="12" fill="#5a6772">match</text>
+<circle cx="297" cy="325" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="325" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="325" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="325" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="365" cy="325" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="382" cy="325" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="540" y="330" font-size="13" fill="#1c252e" text-anchor="end">5 of 6</text>
+<circle cx="567" cy="325" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="584" cy="325" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="601" cy="325" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="330" font-size="13" fill="#1c252e" text-anchor="end">0 of 3</text>
+<line x1="16" y1="346" x2="784" y2="346" stroke="#c4cdd5"/>
+<text x="16" y="363" font-size="13.5" fill="#1c252e" font-weight="700">Confidence, motivation</text>
+<text x="16" y="379" font-size="12" fill="#5a6772">confident, confidence</text>
+<circle cx="297" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="365" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="382" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="399" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="416" cy="367" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="433" cy="367" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="450" cy="367" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="540" y="372" font-size="13" fill="#1c252e" text-anchor="end">8 of 10</text>
+<text x="560" y="372" font-size="12.5" fill="#5a6772">none written</text>
+<line x1="16" y1="388" x2="784" y2="388" stroke="#c4cdd5"/>
+<text x="16" y="405" font-size="13.5" fill="#1c252e" font-weight="700">Asks questions, not answers</text>
+<text x="16" y="421" font-size="12" fill="#5a6772">question</text>
+<circle cx="297" cy="409" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="409" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="409" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="409" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="540" y="414" font-size="13" fill="#1c252e" text-anchor="end">3 of 4</text>
+<circle cx="567" cy="409" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="414" font-size="13" fill="#1c252e" text-anchor="end">0 of 1</text>
+<line x1="16" y1="430" x2="784" y2="430" stroke="#c4cdd5"/>
+<text x="16" y="447" font-size="13.5" fill="#1c252e" font-weight="700">Patient, friendly, safe to ask</text>
+<text x="16" y="463" font-size="12" fill="#5a6772">patient, friendly</text>
+<circle cx="297" cy="451" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="314" cy="451" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="331" cy="451" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/><circle cx="348" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="365" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="540" y="456" font-size="13" fill="#1c252e" text-anchor="end">3 of 5</text>
+<circle cx="567" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="584" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="601" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="618" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="635" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/><circle cx="652" cy="451" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="784" y="456" font-size="13" fill="#1c252e" text-anchor="end">0 of 6</text>
+<line x1="16" y1="472" x2="784" y2="472" stroke="#c4cdd5"/>
+<circle cx="22" cy="494" r="5.5" fill="#007867" stroke="#007867" stroke-width="2"/>
+<text x="34" y="498" font-size="12.5" fill="#5a6772">keyword finds the answer</text>
+<circle cx="207" cy="494" r="5.5" fill="#fff" stroke="#8a96a3" stroke-width="2"/>
+<text x="219" y="498" font-size="12.5" fill="#5a6772">keyword misses it</text>
+<text x="16" y="523" font-size="12" fill="#5a6772">Very small groups: read as examples, not rates. Words were picked after reading the answers.</text>
+<text x="16" y="540" font-size="12" fill="#5a6772">Source: mentee survey, December 2026, questions Q21 and Q29 (43 answers each).</text>
+</svg>

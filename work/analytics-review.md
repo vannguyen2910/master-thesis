@@ -19,6 +19,10 @@ The survey records what people say. This card collects what people were seen to 
 
 ## Content
 ### What the behaviour shows
+![Paired bars from one tutoring platform: 66% of surveyed learners (340 of 519) say they prefer a fixed tutor, while 16% of 15,959 learners in the platform logs keep one](discover-figures/1-say-and-do.svg)
+
+*Two different samples from the same study (Xia et al., 2022), so read it as a contrast, not a measured gap.*
+
 | Theme | Observed | Setting | How far it carries (`inferred`) |
 |---|---|---|---|
 | Staying with one person | Only 16% of learners had a fixed tutor; about 40% spread sessions over many (278,191 sessions). Surveyed learners gave two reasons: still exploring, and schedule conflicts with the tutor they prefer ([Xia et al., 2022](https://arxiv.org/pdf/2112.03500)) | Ringle, online English tutoring; survey mean age about 32 | Medium: adult, paid, one-to-one, but short interchangeable lessons |

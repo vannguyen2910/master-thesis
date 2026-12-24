@@ -25,6 +25,10 @@ If a service lets people search or filter for a mentor, it assumes they name the
 - **No embedding model was run.** The groups come from reading, because the sample is too small for software to lead (see Method note).
 
 ### Would a keyword find the need?
+![Dot chart of nine needs, one dot per answer: English keywords find most English answers, such as price 6 of 6, fewer for patient and safe to ask, 3 of 5, and none of the Vietnamese answers](discover-figures/2-keywords-and-needs.svg)
+
+The same counts as a table:
+
 | Need (theme) | Question | Search word | English answers found | Vietnamese answers found |
 |---|---|---|---|---|
 | Feedback on my work | Q21 | feedback | 9 of 9 | 0 of 1 |

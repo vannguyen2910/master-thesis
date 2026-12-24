@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 246" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Paired bars. 66 percent of surveyed learners (340 of 519) say they prefer a fixed tutor; 16 percent of the 15,959 learners in the platform logs actually keep one.">
+<rect width="800" height="246" fill="#fff"/>
+<text x="16" y="28" font-size="18" fill="#1c252e" font-weight="700">Learners say they want one tutor. Few keep one.</text>
+<text x="16" y="50" font-size="13" fill="#5a6772">Fixed tutor: what learners said, next to what the platform recorded.</text>
+<text x="240" y="95" font-size="13.5" fill="#1c252e" font-weight="700" text-anchor="end">Say they prefer a fixed tutor</text>
+<path d="M250 78 h286.4 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-286.4 z" fill="#8a96a3"/>
+<text x="548.4" y="95" font-size="15" fill="#1c252e" font-weight="700">66%</text>
+<text x="256" y="120" font-size="12.5" fill="#5a6772">340 of 519 surveyed learners</text>
+<text x="240" y="159" font-size="13.5" fill="#1c252e" font-weight="700" text-anchor="end">Actually keep a fixed tutor</text>
+<path d="M250 142 h66.4 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-66.4 z" fill="#007867"/>
+<text x="328.4" y="159" font-size="15" fill="#1c252e" font-weight="700">16%</text>
+<text x="256" y="184" font-size="12.5" fill="#5a6772">of 15,959 learners in the platform logs</text>
+<line x1="250" y1="70" x2="250" y2="190" stroke="#c4cdd5"/>
+<text x="16" y="215" font-size="12" fill="#5a6772">Two different samples from one study, so this is a contrast, not a measured gap.</text>
+<text x="16" y="232" font-size="12" fill="#5a6772">Source: Xia et al. (2022), Ringle, online English tutoring.</text>
+</svg>
