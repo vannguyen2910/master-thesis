@@ -1,17 +1,17 @@
 ---
 type: "generic"
-title: "Interview plan: mentors"
+title: "Interview plan: mentors and mentees"
 stage: "Discover"
 status: "draft"
-summary: "Who to interview, screener, recruitment message, Vietnamese consent, week plan and run sheet for the mentor interviews."
+summary: "Who to interview, screener, recruitment message, Vietnamese consent, schedule and run sheet for the mentor and mentee interviews."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21. Part of the [mentor interviews](index.md) card.*
+*Discover, step 1.4. AI draft on 2026-11-21, updated 2026-12-24 with new dates and mentees. Part of the [interviews](index.md) card.*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
 ## Content
-### Who to interview
+### Mentors: who to interview
 Target 6 to 8 mentors, at least 5 completed.
 
 | Dimension | Aim | Why |
@@ -46,7 +46,7 @@ Record the answers under the participant code only. Pick the first five to cover
 >
 > Nếu anh/chị đồng ý, mình xin ghi âm để làm bản gỡ băng, và sẽ xóa bản ghi sau khi gỡ băng xong. Sau đó mình sẵn lòng gửi anh/chị bản tóm tắt kết quả.
 >
-> Anh/chị có thể cho mình một khung giờ trong tuần 23 đến 29/11 không? Liên hệ: <email của bạn>.
+> Anh/chị có thể cho mình một khung giờ trong khoảng 7 đến 17/1/2027 không? Liên hệ: <email của bạn>.
 >
 > Cảm ơn anh/chị rất nhiều!
 <!-- /lang:vi -->
@@ -89,17 +89,57 @@ Mã: ______  Ngày: ______  Chữ ký hoặc "Tôi đồng ý" (email / ghi âm)
 ```
 
 
-### Week plan (proposal)
-Step 1.4 runs 9 to 29 November in the [timeline](../research-timeline.md) and recruitment is overdue, so the week is compressed.
+### Mentee interviews: what changes
+Target 4 to 6 mentees, about 45 minutes, with the [mentee guide](mentee-guide.md). The number is a proposal.
 
-| Day | Do |
+| Dimension | Aim | Why |
+|---|---|---|
+| Experience of mentoring | At least 1 who looked but did not find a mentor, at least 1 who has paid, at least 1 who used only free mentoring | RQ1, T7.2, A3 |
+| Domain | At least 1 learning a hard skill (such as coding) and 1 learning a soft skill (such as leadership) | RQ2, A11 |
+| Work stage | Students and people already working | RQ6; the two largest groups in the survey |
+| Where they are | At least 3 in Vietnam | T7.1 |
+
+Do not recruit your own mentees or students, current or past if they may still feel dependent on you. Survey answers are anonymous, so respondents cannot be contacted from the survey file; recruit through communities or the separate invitation form, if you made one.
+
+**Screener (4 questions)**
+<!-- lang:vi -->
+1. Bạn từ 18 tuổi trở lên chứ? (có / không; nếu không, dừng ở đây)
+2. Hiện bạn đang đi học hay đi làm, trong lĩnh vực nào, và sống ở đâu (quốc gia)?
+3. Bạn đã từng có mentor hoặc người dạy kèm chưa? (đã có, có trả phí / đã có, miễn phí / đã tìm nhưng chưa có / chưa từng tìm)
+4. Bạn muốn hoặc đã được hướng dẫn về lĩnh vực gì?
+<!-- /lang:vi -->
+
+**Recruitment message**
+<!-- lang:vi -->
+> Chào bạn,
+>
+> Mình là <tên của bạn>, học viên thạc sĩ UX và Service Design tại SRH Fernhochschule. Mình đang làm luận văn về cách người học tìm và làm việc với mentor.
+>
+> Mình muốn trò chuyện khoảng 45 đến 60 phút với bạn, qua Zoom hoặc Google Meet, trong khoảng 7 đến 17/1/2027. Bạn chưa từng có mentor cũng tham gia được. Không có câu trả lời đúng hay sai, bạn có thể bỏ qua câu hỏi hoặc dừng bất cứ lúc nào, và tên bạn sẽ không xuất hiện trong luận văn. Buổi trò chuyện là tự nguyện và không có thù lao.
+>
+> Nếu bạn đồng ý, mình xin ghi âm để làm bản gỡ băng, và sẽ xóa bản ghi sau khi gỡ băng xong. Nếu bạn quan tâm, nhắn mình qua <email của bạn> nhé. Cảm ơn bạn!
+<!-- /lang:vi -->
+
+**Consent:** use the form above with these two lines changed.
+<!-- lang:vi -->
+- Diễn ra thế nào: Một cuộc trò chuyện khoảng 45 đến 60 phút về trải nghiệm tìm và làm việc với mentor của bạn.
+- Dữ liệu của bạn: thêm câu "Bạn không cần nêu tên mentor; nếu có, mình sẽ xóa tên đó khỏi bản gỡ băng."
+<!-- /lang:vi -->
+
+
+### Schedule (proposal, re-planned on 2026-12-24)
+The first plan (23 to 29 November) was not run. The new window ends well before Tết (6 February 2027). It overlaps the first two weeks of Develop in the [timeline](../research-timeline.md), so Define and Develop start with partial evidence or move.
+
+| Dates | Do |
 |---|---|
-| Sat 21 to Sun 22 Nov | Ask the supervisor the three blocker questions; fill the placeholders; send the recruitment message to 10 to 12 people; set up the recording tool and the encrypted folder |
-| Mon 23 Nov | Pilot interview with one friendly mentor who does not depend on you; fix unclear questions; count it only if the guide did not change |
-| Tue 24 to Sat 28 Nov | Run 1 to 2 interviews a day; write the debrief note within 30 minutes of each |
-| Sun 29 Nov | Transcribe, anonymise, log in `work/research-log.md`; decide whether more interviews are needed |
+| Thu 24 Dec to Sun 3 Jan | Send the [supervisor message](supervisor-message.md); fill in the placeholders; choose the recording and transcription tool; invite 10 to 12 mentors and 8 to 10 mentees |
+| Mon 4 to Wed 6 Jan | Follow up with the supervisor if there is no reply. Pilot one mentor and one mentee who do not depend on you; fix unclear questions; count a pilot only if its guide did not change |
+| Thu 7 to Sun 17 Jan | Run 5 to 8 mentor and 4 to 6 mentee interviews, 1 to 2 a day; write the debrief note within 30 minutes of each |
+| Mon 18 to Thu 21 Jan | Finish transcribing and anonymising; log in `work/research-log.md`; start the synthesis |
 
-If fewer than 5 are booked by Tuesday, send a second round using the snowball answers from block I.
+**Check on Sun 10 Jan:** if fewer than 5 mentors or 4 mentees are booked, send a second round using the referrals from the closing block.
+
+**Stop on Sun 17 Jan.** If fewer than 5 mentor interviews are done, record the real number as a limitation and ask the supervisor whether it is enough.
 
 
 ### Run sheet for each interview
@@ -110,8 +150,8 @@ If fewer than 5 are booked by Tuesday, send a second round using the snowball an
 - [ ] Guide open, timer visible, notes template ready
 
 **During**
-- [ ] Block 0 read, recording started after a clear yes
-- [ ] ★ questions asked; time checked at the end of C and E
+- [ ] Block 0 read, recording started after a clear yes; mentor or mentee guide chosen from the screener
+- [ ] ★ questions asked; time checked at the end of C and E (mentor) or C and D (mentee)
 - [ ] Short notes only: quote candidates with a time mark, surprises, what you did not ask
 
 **After (within 30 minutes)**

@@ -67,7 +67,7 @@ supports: []
 | 1.1 | Desk research (PESTEL, stakeholder map, system map) | 12 Oct – 25 Oct | 2026-10-08 | | 🟨 |
 | 1.2 | Lean UX Canvas | 26 Oct – 1 Nov | 2026-11-12 | | 🟨 |
 | 1.3 | Competitor analysis | 2 Nov – 8 Nov | 2026-11-20 | | 🟨 |
-| 1.4 | Qualitative research: expert interviews | 9 Nov – 29 Nov | | | ⬜ |
+| 1.4 | Qualitative research: mentor and mentee interviews | 7 Jan – 17 Jan 2027 (was 9 Nov – 29 Nov) | | | ⬜ |
 | 1.5 | Quantitative research: survey | 9 Nov – 29 Nov (in parallel with 1.4) | 2026-11-12 | | 🟨 |
 
 ### 1.1 Desk research
@@ -101,12 +101,12 @@ Draft: [Competitor analysis](competitor-analysis.md).
 - **Notes:** Started 2026-11-20, behind the 2 – 8 Nov plan. Pages read on 2026-11-20; evidence is what the platforms state, not outcomes. The survey is the way to test who people actually use.
 
 ### 1.4 Expert interviews (qualitative)
-- [ ] Write the interview guide, with questions linked to the hypotheses from 1.2
+- [ ] Finalise the [mentor guide](interviews/guide.md) and [mentee guide](interviews/mentee-guide.md) after one pilot each (both drafted, untested)
 - [ ] Recruit 6 to 10 participants (SRH thesis information, p. 23: in most cases 5+ interviews, typical and not a stated minimum) (mentors from different domains, some mentees, ideally some from Vietnam). **Start recruiting by 26 Oct.**
 - [ ] Get consent, run, record and transcribe the interviews
 - [ ] Code the transcripts and cluster the themes (affinity map)
 - **Output:** Guide, transcripts, coded themes, key quotes
-- **Notes:** Not started. Recruitment should have started by 26 Oct, so it is overdue. Mentors are covered by interviews only, since the survey is mentees only.
+- **Notes:** No interview run yet. Re-planned on 2026-12-24: recruit from 24 Dec, pilots 4 to 6 Jan, interviews 7 to 17 Jan ([plan](interviews/plan.md)). This overlaps Develop (4 to 24 Jan); the other phases are not re-planned yet.
 
 ### 1.5 Survey (quantitative)
 Files: [survey card](survey/index.md), [plan](survey/plan.md), [questionnaire](survey/questionnaire.md), [pilot and launch](survey/launch.md).
@@ -269,3 +269,4 @@ Update this line every time you finish something.
 | 2026-11-03 | Scope decision D1 recorded (global across domains, Vietnam as the lens). PESTEL pages, stakeholder map and system map drafted (1.1, still 🟨). Research-question tracker added |
 | 2026-11-12 | Survey (1.5) started 🟨: mentee-only plan, 29-question questionnaire with three paths, Qualtrics draft built and previewed. Not published. Corrected the earlier note: SRH's 100+ respondents and 5+ interviews are typical ("in most cases", "and/or"), not a stated minimum |
 | 2026-11-20 | Competitor analysis (1.3) started 🟨: seven services read from official pages, five not readable, Vietnam-local players found by search. Survey distribution plan drafted; paid recruitment left open as D5 |
+| 2026-12-24 | Interviews (1.4) re-planned to 7 – 17 Jan 2027, mentee interviews added. Other dates in this file not updated |

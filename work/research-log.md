@@ -46,6 +46,17 @@ supports: []
 
 ## Entries
 
+### 2026-12-24 · 1.4 Interviews · Re-planned, mentee guide added (AI draft)
+- **Tags:** #vietnam #setup
+- **Goal of this session:** Restart the interviews that were planned for November
+- **What I did:** Claude proposed new dates (pilots 4 to 6 January, interviews 7 to 17 January 2027), added survey-based probes to the mentor guide, and drafted a [mentee guide](interviews/mentee-guide.md), mentee recruitment texts and a [supervisor message](interviews/supervisor-message.md)
+- **Sources / data used:** [survey results](survey/results.md), findings F1 to F4, assumptions map, monetization plan, ethics plan
+- **Findings:** None. No interview has been run
+- **Decisions and why:** None; the dates and the target of 4 to 6 mentees are proposals
+- **Problems / open questions:** Supervisor's answer on ethics and retention, contact details in the consent, and the recording tool are still open
+- **Next step:** Owner sends the supervisor message and the invitations
+- **Time spent:**
+
 ### 2026-12-20 · 1.1 Desk research · Monetization plan (AI draft)
 - **Tags:** #economic #competitor #vietnam #legal
 - **Goal of this session:** Collect sourced evidence on who could pay, pricing models, fees and the free benchmark for decision D4

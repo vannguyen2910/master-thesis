@@ -6,7 +6,7 @@ status: "draft"
 summary: "Vietnamese interview guide for mentors, about 50 minutes, with nine must-ask questions and a coverage check."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21. Part of the [mentor interviews](index.md) card. Every question is my proposal, written from the research questions in [Research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the Monday pilot is how it gets tested.*
+*Discover, step 1.4. AI draft on 2026-11-21. Part of the [mentor interviews](index.md) card. Every question is my proposal, written from the research questions in [Research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Updated on 2026-12-24 with probes from the survey findings. Not tested: the pilot is how it gets tested.*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
@@ -47,7 +47,7 @@ A story question usually takes 3 to 4 minutes, so the budget is about 50 minutes
 > Cảm ơn anh/chị đã dành thời gian. Trước tiên, anh/chị muốn mình xưng hô thế nào cho thoải mái ạ? Buổi này khoảng 45 đến 60 phút. Mình không đánh giá anh/chị và cũng không giới thiệu hay bán sản phẩm nào; mình chỉ muốn nghe trải nghiệm thật của anh/chị, không có đúng hay sai. Anh/chị có thể bỏ qua câu hỏi hoặc dừng bất cứ lúc nào. Mình xin phép ghi âm để gỡ băng; bản ghi sẽ được xóa sau <thời hạn>, và tên anh/chị không xuất hiện trong luận văn. Anh/chị đồng ý cho mình ghi âm chứ?
 <!-- /lang:vi -->
 
-Start the recording only after a clear yes, and say the participant's code aloud ("Đây là buổi phỏng vấn P0x") instead of their name. Use the form of address they chose for the rest of the interview (the questions below use "anh/chị").
+Start the recording only after a clear yes, and say the participant's code aloud ("Đây là buổi phỏng vấn I0x") instead of their name. Use the form of address they chose for the rest of the interview (the questions below use "anh/chị").
 
 **A. Background (3 min, warm-up)**
 <!-- lang:vi -->
@@ -61,6 +61,8 @@ Start the recording only after a clear yes, and say the participant's code aloud
 - Hãy kể về lần gần nhất anh/chị nhận một mentee mới: người đó đến với anh/chị bằng cách nào? *[chưa mentor]* Hãy kể về lần gần nhất có ai nhờ anh/chị hướng dẫn hoặc xin lời khuyên chuyên môn. Chuyện gì đã xảy ra?
 - Probe: anh/chị dùng công cụ hoặc kênh nào để tìm người, hẹn lịch, nhận tiền? (Chỉ gợi ý Zalo, Facebook, nền tảng nếu họ bí.)
 - ★ Anh/chị có thu phí cho việc này không? Nếu có, thu như thế nào và mức bao nhiêu? Nếu không, vì sao? *[chưa mentor]* Anh/chị đã bao giờ nghĩ đến việc thu phí khi hướng dẫn người khác chưa? Điều gì khiến anh/chị chưa làm?
+- Probe: người đó có được ai giới thiệu không? Họ đã biết gì về anh/chị trước khi liên hệ?
+- Probe: lần gần nhất anh/chị từ chối một mentee là khi nào, và vì sao?
 - Probe: điều gì trong cách làm hiện tại khiến anh/chị mất công nhất?
 - Probe: anh/chị đã tự nghĩ ra cách xử lý (workaround) nào cho việc đó chưa?
 <!-- /lang:vi -->
@@ -84,6 +86,7 @@ Start the recording only after a clear yes, and say the participant's code aloud
 - ★ Hãy kể về mối quan hệ mentor – mentee kéo dài lâu nhất của anh/chị. Điều gì khiến nó kéo dài? *[chưa mentor]* Hãy kể về mối quan hệ hướng dẫn kéo dài lâu nhất mà anh/chị từng có, kể cả khi anh/chị là người được hướng dẫn.
 - ★ Còn một mối quan hệ kết thúc sớm hơn mong đợi thì sao? Điều gì đã xảy ra? (Cùng cách hỏi cho *[chưa mentor]*.)
 - ★ Khi nhận một mentee mới, anh/chị muốn biết điều gì về họ ngay từ đầu? *[chưa mentor]* Nếu nhận một mentee, anh/chị sẽ muốn biết điều gì về họ ngay từ đầu?
+- Probe: có giai đoạn nào anh/chị quá bận để gặp mentee không? Mối quan hệ đó sau này ra sao?
 - Probe: anh/chị dựa vào đâu để thấy "đây là người phù hợp"?
 - Probe: anh/chị nghĩ mentee dựa vào tiêu chí nào để chọn anh/chị?
 - Probe: điều gì cần thống nhất ngay buổi đầu và điều gì để sau? (Chỉ gợi ý mục tiêu, trình độ, hình thức học, phong cách, ngân sách, lịch rảnh nếu họ bí.)
@@ -93,6 +96,7 @@ Start the recording only after a clear yes, and say the participant's code aloud
 **F. Trust (3 min)**
 <!-- lang:vi -->
 - ★ Khi người ta chưa biết anh/chị, điều gì khiến họ tin vào anh/chị? Anh/chị thể hiện điều đó bằng cách nào?
+- Probe, chỉ sau khi họ đã tự trả lời: trong các cách sau, anh/chị đã từng làm cách nào: xác minh danh tính, xin đánh giá từ người học, đưa ra sản phẩm đã làm, dạy thử một buổi? Có cách nào anh/chị ngại làm không, vì sao?
 - Probe: anh/chị đã gặp trường hợp nào mentee nghi ngờ anh/chị chưa? Chuyện gì đã xảy ra?
 <!-- /lang:vi -->
 
@@ -123,6 +127,18 @@ Start the recording only after a clear yes, and say the participant's code aloud
 <!-- /lang:vi -->
 
 
+### If there is time for only one probe
+Added on 2026-12-24 from the mentee survey (n = 121, stated answers, convenience sample). Do not tell participants these results; they would steer the answers.
+
+| Block | Ask first | Why |
+|---|---|---|
+| B | Did someone recommend you to them? | A recommendation is the most chosen way to find a mentor ([F4](../../insights/findings/F4.md)); this checks it from the mentor's side |
+| E | A period when you were too busy | Tests whether limited time shortens relationships (links 7 to 9 of the [causal loop diagram](../causal-loop-diagram/index.md)) |
+| F | Which trust signs have you used, and which would you avoid? | Mentees rate identity checks, reviews and work examples highest ([F2](../../insights/findings/F2.md)); whether mentors will provide them is `unknown` |
+| H | What platform fee feels fair? | A13 has no mentor evidence yet |
+
+The probe in B about turning a mentee away tests A3 and A10 (is the problem fit, time or supply). Ask it second.
+
 ### Coverage check against the guide
 The checklist in [research-questions.md](../research-questions.md) asks for at least one question each for T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T7.1, T7.2 and RQ1 to RQ4, RQ6 to RQ9.
 
@@ -132,19 +148,19 @@ The checklist in [research-questions.md](../research-questions.md) asks for at l
 | T1.2, RQ8 | B (fees), D | |
 | RQ1 | B | |
 | RQ7 | A, E (last probe) | Profiles come from coding the answers, not from one question |
-| T2.1 | F | Mentor side only; mentee view needs the mentee interviews |
-| T3.1, RQ2 | E | Mentor's view of what mentees use; mentee side needs mentee interviews |
+| T2.1 | F | Mentor side only; the [mentee guide](mentee-guide.md) covers the mentee view |
+| T3.1, RQ2 | E | Mentor's view of what mentees use; mentee side is in the [mentee guide](mentee-guide.md) |
 | T3.2 | E | |
 | T3.3, RQ4 | E (longest and ended-early stories) | Retrospective proxy only, as the exposé says |
 | RQ6 | E | Mentee profiles as seen by mentors; weak without mentees |
 | T5.1, RQ9 | G | Mentor side only |
-| T7.1, T7.2 | B, H | H has five price probes from the [monetization plan](../monetization-plan/index.md) (added 2026-12-20, untested); they are probes, not ★. The mentee-side questions from that card have no guide yet |
+| T7.1, T7.2 | B, H | H has five price probes from the [monetization plan](../monetization-plan/index.md) (added 2026-12-20, untested); they are probes, not ★. The mentee-side questions from that card are in the [mentee guide](mentee-guide.md) |
 | T4.1 | Sample across domains | No question; compare answers by domain when coding |
 
 Branches: mentors who have not mentored yet answer the "*[chưa mentor]*" versions, so RQ1, T3.3 and RQ4 rest on the others. T7.1 rests on Vietnamese participants only, because the "*[ngoài VN]*" answers do not describe Vietnam.
 
-Gaps: mentee-side T2.1, T3.1, RQ2 and RQ6 stay open until mentee interviews. T3.4, T6.1 and RQ5 are not served by this guide.
+Gaps: mentee-side T2.1, T3.1, RQ2 and RQ6 rest on the [mentee guide](mentee-guide.md) and stay open until those interviews are run. T3.4, T6.1 and RQ5 are not served by this guide.
 
 
 ## Source and limits
-See [index.md](index.md). No external source was opened; the wording is untested and mentor answers are self-reports.
+See [index.md](index.md). The survey-based probes use findings F2 and F4. No external source was opened; the wording is untested and mentor answers are self-reports.
