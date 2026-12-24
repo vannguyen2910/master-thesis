@@ -18,31 +18,35 @@ Target 6 to 8 mentors, at least 5 completed.
 |---|---|---|
 | Domain | At least 1 each from coding, a language, design, leadership or career coaching; no domain is chosen first (decision [D3](../../insights/decisions/D3.md)) | T4.1, RQ2, RQ7 |
 | Where they are | At least 3 in Vietnam, the rest anywhere | T7.1 |
-| Mentoring experience | A mix: paid, unpaid or volunteer, and experts who have not mentored yet but could | RQ1, RQ3, T1.2 |
-| Teaching qualification | Not required, and note whether they have one | Main question |
+| Mentoring experience | A mix: paid, and unpaid or volunteer | RQ1, T1.2 |
+| Packaging | At least 2 experts who have never made a structured offer and never charged; they may not have mentored yet | [H1](../../insights/hypotheses/H1.md), RQ3: people who already sell an offer cannot show why others do not start |
+| Teaching qualification | At least 4 without one | Main question and H1 are about experts without credentials |
+
+One person can fill several rows. The two minimums were approved by the owner on 2026-12-24; if they are not met, say so as a limitation when reading H1.
 
 Do not recruit people who depend on you (students you mentor, people who report to you). Voluntary, no payment (ethics plan, section 4).
 
 
-### Screener (5 questions, by message or form)
+### Screener (6 questions, by message or form)
 <!-- lang:vi -->
 1. Lĩnh vực chuyên môn chính của anh/chị là gì? (coding / ngôn ngữ / design / leadership hoặc career coaching / khác)
 2. Anh/chị có bao nhiêu năm kinh nghiệm trong lĩnh vực đó?
 3. Anh/chị đã từng mentor hoặc dạy kèm ai chưa? Nếu rồi: có trả phí không, ở đâu (nền tảng hay trực tiếp)?
 4. Anh/chị hiện sống ở đâu (quốc gia)?
 5. Anh/chị có từng học nghiệp vụ sư phạm không? (có / không)
+6. Anh/chị đã từng soạn một khóa học, chương trình hoặc gói hướng dẫn chưa? (có / không)
 <!-- /lang:vi -->
 
-Record the answers under the participant code only. Pick the first five to cover the table above, then fill by availability.
+Record the answers under the participant code only. Pick the first five to cover the table above, starting with the two minimums, then fill by availability.
 
 
 ### Recruitment message (Vietnamese, paste and adapt)
 <!-- lang:vi -->
 > Chào anh/chị <tên>,
 >
-> Mình là <tên của bạn>, học viên thạc sĩ UX và Service Design tại SRH Fernhochschule. Mình đang làm luận văn về cách thiết kế một dịch vụ mentoring để các chuyên gia đóng gói và chia sẻ kinh nghiệm, và kết nối với người học phù hợp.
+> Mình là <tên của bạn>, học viên thạc sĩ UX và Service Design tại SRH Fernhochschule. Mình đang làm luận văn về trải nghiệm hướng dẫn và mentoring của những người có kinh nghiệm chuyên môn.
 >
-> Mình muốn trò chuyện khoảng 45 đến 60 phút với anh/chị về trải nghiệm làm mentor hoặc dạy kèm của anh/chị, qua Zoom hoặc Google Meet. Không có câu trả lời đúng hay sai, và anh/chị có thể bỏ qua bất kỳ câu hỏi nào hoặc dừng bất cứ lúc nào. Tên anh/chị sẽ không xuất hiện trong luận văn.
+> Mình muốn trò chuyện khoảng 45 đến 60 phút với anh/chị về những lần anh/chị hướng dẫn hoặc chỉ dẫn cho người khác, qua Zoom hoặc Google Meet. Anh/chị chưa từng làm mentor chính thức cũng tham gia được. Không có câu trả lời đúng hay sai, và anh/chị có thể bỏ qua bất kỳ câu hỏi nào hoặc dừng bất cứ lúc nào. Tên anh/chị sẽ không xuất hiện trong luận văn.
 >
 > Nếu anh/chị đồng ý, mình xin ghi âm để làm bản gỡ băng, và sẽ xóa bản ghi sau khi gỡ băng xong. Sau đó mình sẵn lòng gửi anh/chị bản tóm tắt kết quả.
 >
@@ -50,6 +54,9 @@ Record the answers under the participant code only. Pick the first five to cover
 >
 > Cảm ơn anh/chị rất nhiều!
 <!-- /lang:vi -->
+
+
+The message leaves out packaging and matching on purpose: naming them would hint at H1 and H4 before the interview.
 
 
 ### Consent (Vietnamese version of ethics plan, 5.1)
@@ -151,7 +158,7 @@ The first plan (23 to 29 November) was not run. The new window ends well before 
 
 **During**
 - [ ] Block 0 read, recording started after a clear yes; mentor or mentee guide chosen from the screener
-- [ ] ★ questions asked; time checked at the end of C and E (mentor) or C and D (mentee)
+- [ ] ★ questions asked; time checked at the end of C and D (mentor) or C and D (mentee)
 - [ ] Short notes only: quote candidates with a time mark, surprises, what you did not ask
 
 **After (within 30 minutes)**
