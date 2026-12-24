@@ -28,7 +28,7 @@ One-line goal: help experts share and earn from their expertise through mentorin
 - **Constraints:** small purposive sample across 4 domains; recruitment outside the design domain carries scheduling risk; there is not enough time to observe relationships that end, so match quality against duration is studied only through retrospective accounts (see `work/thesis-expose.md` §9).
 
 ## What I already believe
-*Three to five statements. You will test them in Discover. All are **assumed**, with no evidence yet from anonymised sources.*
+*Three to five statements. You will test them in Discover. All are still **assumed**. The [mentee survey](survey/results.md) (121 usable responses) touches on 1 and 2 but confirms none of them, and no mentor has been interviewed yet. Scores are in the [assumptions map](assumptions-map.md).*
 1. The problem is matching and enablement, not a shortage of supply: many experts are capable but not yet earning, while mentees struggle to reach a mentor. (assumed)
 2. Short mentoring is a symptom of expectations, level and format not matching from the start; a right match keeps the relationship longer. (assumed)
 3. Mentor motivation goes beyond money: passion, community, reputation, recognition, career security. (assumed)
@@ -40,8 +40,8 @@ One-line goal: help experts share and earn from their expertise through mentorin
 The topic was proposed by the project owner; the supervisor has not confirmed it (see `work/thesis-expose.md`, "to be confirmed").
 
 ## Open questions for the next conversation
-- Which domain for the first approach? The project owner wants to decide from research results (survey Q4, first interviews). Tracked in [D3](../insights/decisions/D3.md).
-- Are courses in scope, or only mentoring? Not decided; waiting for survey Q6, Q7 and the interviews. Tracked in [D2](../insights/decisions/D2.md).
+- Which domain for the first approach? The project owner wants to decide from research results. Survey Q4 is in (n = 121): design 23, a language 18, leadership and soft skills 16, business 12, with no clear majority ([full tables](survey/tables.md)). Still waiting for the first interviews. Tracked in [D3](../insights/decisions/D3.md).
+- Are courses in scope, or only mentoring? Not decided. Survey Q6 is in (n = 121): a mix of both 35, it depends 28, one-to-one 26, a group class 26, alone 6. In Q7 (45 answers) the most common reason is that both formats help in different ways, 14 ([survey results](survey/results.md)). Still waiting for the interviews. Tracked in [D2](../insights/decisions/D2.md).
 - Pricing and monetisation model (subscription idea). Not decided; tracked in [D4](../insights/decisions/D4.md).
 - Which success metric, and where does the baseline come from?
 - ~~Market scope: keep global with a Vietnam layer, or narrow it?~~ Decided: global, with Vietnam as the lens (see `insights/decisions/D1.md`). The supervisor still needs to confirm.
