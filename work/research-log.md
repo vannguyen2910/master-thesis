@@ -46,11 +46,10 @@ supports: []
 
 ## Entries
 
-<<<<<<< HEAD
 ### 2026-12-24 · 1.4 Interviews · Mentee interview guide (AI draft)
 - **Tags:** #global #vietnam #interviews
 - **Goal of this session:** Draft questions that find the reasons the survey did not ask for
-- **What I did:** Wrote a [mentee guide](interviews/mentee-guide.md) with seven must-ask questions and one optional in English and Vietnamese, a screener and a proposed sample
+- **What I did:** Wrote a second mentee guide in English and Vietnamese, then added its questions on teaching style (F5) and poor fit (F6) to the [mentee guide](interviews/mentee-guide.md) and removed the second draft (still in git, commit 1093373)
 - **Sources / data used:** Insights F1 to F8, [survey questionnaire](survey/questionnaire.md), [mentor guide](interviews/guide.md)
 - **Findings:** None; no interview has been run
 - **Decisions and why:** Priority on F1, F5 and F6, because their reasons matter most for the design (proposal)
@@ -89,7 +88,8 @@ supports: []
 - **Decisions and why:** No hypothesis is called confirmed: stated answers, a convenience sample, and no threshold set before the data. Vietnam differences, price medians and the coded open answers were left out as too weak or not yet checked
 - **Problems / open questions:** The concept test needs targets for M1 to M3 before it runs
 - **Next step:** Owner accepts or changes the ratings, sets rank, impact and confidence for O1 to O3, severity for F1 to F8, targets for M1 to M3, and decides whether to close D5
-=======
+- **Time spent:**
+
 ### 2026-12-24 · 1.4 Interviews · Re-planned, mentee guide added (AI draft)
 - **Tags:** #vietnam #setup
 - **Goal of this session:** Restart the interviews that were planned for November
@@ -99,7 +99,6 @@ supports: []
 - **Decisions and why:** None; the dates and the target of 4 to 6 mentees are proposals
 - **Problems / open questions:** Supervisor's answer on ethics and retention, contact details in the consent, and the recording tool are still open
 - **Next step:** Owner sends the supervisor message and the invitations
->>>>>>> origin/main
 - **Time spent:**
 
 ### 2026-12-24 · 1.5 Survey · Survey report reworked (AI draft)
