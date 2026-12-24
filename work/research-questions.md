@@ -114,11 +114,7 @@ What each piece of work feeds, so nothing is done that answers no question.
 | Competitor screens (1.3) | Main (positioning), T3.4, T7.2, RQ1 | Web screens for five services (rows 1 to 4 and 11 where public), none on mobile; internal evidence for [competitor analysis](competitor-analysis.md), not thesis figures. See [competitor screens](competitors/README.md) |
 | Survey results (1.5) | T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2, RQ6 | 123 completed responses (121 usable), counts and open answers; convenience sample, 60 from Vietnam, English only. See [survey results](survey/results.md) |
 | Survey report, coded open answers and full tables (1.5) | T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2, RQ6 | Same 121 responses, compared by country, mentoring history and situation; open answers coded; H1 to H6 checked (AI draft). See [survey report](survey/report.md) |
-<<<<<<< HEAD
-| Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each. Mentor guide and plan: [mentor interviews](interviews/index.md). Mentee guide (draft, untested) for T2.1, T3.1 to T3.3, T7.2, RQ1, RQ2, RQ4 and RQ6: [mentee guide](interviews/mentee-guide.md) |
-=======
-| Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each. Mentor guide, mentee guide and plan: [interviews](interviews/index.md) |
->>>>>>> origin/main
+| Expert interviews (1.4) | T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6 to RQ9 | The main source for most questions. The guide must cover each. Mentor guide, mentee guide and plan: [interviews](interviews/index.md). |
 | Survey (1.5) | T2.1, T3.1, T3.2, T3.4, T7.1, T7.2, RQ1, RQ2, RQ6 (T3.3 and RQ4 as pointers only) | Mentees only, open worldwide, aim for 100+ (soft target); country asked of everyone. Mentors are covered by interviews. Also feeds the competitor list (1.3), personas (2.1) and the journey map (2.3). See [survey plan](survey/plan.md) |
 | Assumptions map (1.x) | Main, T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T3.4, T4.1, T5.1, T7.1, T7.2, RQ1 to RQ4, RQ6, RQ8, RQ9 | [Assumptions map](assumptions-map.md): scored from desk research only; ranks what to test first, answers no question |
 | Personas, JTBD, journey map, 5 Whys (2.1 to 2.4) | T1.1, T1.2, T3.2, RQ3, RQ6 to RQ8 | Synthesis of 1.4 and 1.5 |

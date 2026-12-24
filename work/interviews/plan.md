@@ -97,7 +97,7 @@ Mã: ______  Ngày: ______  Chữ ký hoặc "Tôi đồng ý" (email / ghi âm)
 
 
 ### Mentee interviews: what changes
-Target 4 to 6 mentees, about 45 minutes, with the [mentee guide](mentee-guide.md). The number is a proposal.
+Target 4 to 6 mentees, about 50 minutes, with the [mentee guide](mentee-guide.md). The number is a proposal.
 
 | Dimension | Aim | Why |
 |---|---|---|
