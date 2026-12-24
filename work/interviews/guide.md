@@ -138,7 +138,7 @@ The checklist in [research-questions.md](../research-questions.md) asks for at l
 | T3.3, RQ4 | E (longest and ended-early stories) | Retrospective proxy only, as the exposé says |
 | RQ6 | E | Mentee profiles as seen by mentors; weak without mentees |
 | T5.1, RQ9 | G | Mentor side only |
-| T7.1, T7.2 | B, H | H has five price probes from the [monetization plan](../monetization-plan/index.md) (added 2026-12-20, untested); they are probes, not ★. The mentee-side questions from that card have no guide yet |
+| T7.1, T7.2 | B, H | H has five price probes from the [monetization plan](../monetization-plan/index.md) (added 2026-12-20, untested); they are probes, not ★. The mentee side is in the [mentee guide](mentee-guide.md) |
 | T4.1 | Sample across domains | No question; compare answers by domain when coding |
 
 Branches: mentors who have not mentored yet answer the "*[chưa mentor]*" versions, so RQ1, T3.3 and RQ4 rest on the others. T7.1 rests on Vietnamese participants only, because the "*[ngoài VN]*" answers do not describe Vietnam.

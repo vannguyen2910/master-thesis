@@ -46,6 +46,39 @@ supports: []
 
 ## Entries
 
+### 2026-12-24 · 1.4 Interviews · Mentee interview guide (AI draft)
+- **Tags:** #global #vietnam #interviews
+- **Goal of this session:** Draft questions that find the reasons the survey did not ask for
+- **What I did:** Wrote a [mentee guide](interviews/mentee-guide.md) with seven must-ask questions and one optional in English and Vietnamese, a screener and a proposed sample
+- **Sources / data used:** Insights F1 to F8, [survey questionnaire](survey/questionnaire.md), [mentor guide](interviews/guide.md)
+- **Findings:** None; no interview has been run
+- **Decisions and why:** Priority on F1, F5 and F6, because their reasons matter most for the design (proposal)
+- **Problems / open questions:** Dates, recruitment, ethics confirmation and consent wording for mentees
+- **Next step:** Owner edits the guide and runs a pilot
+- **Time spent:**
+
+### 2026-12-24 · 1.5 Survey · Findings renamed to insights and written as statements (AI draft)
+- **Tags:** #global #insights
+- **Goal of this session:** Call the F items insights and describe each with an insight statement
+- **What I did:** Renamed the label in the hub, the template and the rules; the codes F1 to F8 and the folder stay the same. Rewrote F1 to F8 in three parts: what people do or struggle with, why, and what it means for the design
+- **Sources / data used:** [survey report](survey/report.md), Q7 answers in [coding](survey/coding.md)
+- **Findings:** The survey gives a stated reason for F7 only; for the other seven the reason is not known yet
+- **Decisions and why:** Reasons are not guessed. What an insight means for the design is marked `inferred`
+- **Problems / open questions:** Why mentees doubt quality (F1), what a good teaching style is (F5) and what "not a good fit" means (F6)
+- **Next step:** Ask these in mentee interviews
+- **Time spent:**
+
+### 2026-12-24 · 1.1 Desk research · Desk research linked to findings (AI draft)
+- **Tags:** #global #vietnam #insights
+- **Goal of this session:** Check the desk research against F1 to F8 and link what matches
+- **What I did:** Created E2 (published studies) and E3 (competitor review) and linked them to F1, F2 and F3, with limits written in each finding
+- **Sources / data used:** VJOL_WTPFeeBasedContent, Tadelis_2016_ReputationFeedback in [the library](literature/index.md); [competitor analysis](competitor-analysis.md)
+- **Findings:** Supports F3; partly supports F1 and F2; only indirect for F4, F6 and F7; nothing found for F5 and F8
+- **Decisions and why:** E2 and E3 are not linked to hypotheses, because they do not test them with our own users
+- **Problems / open questions:** Tadelis (2016) was read as an abstract only. No source yet on what mentees value in a mentor (F5) or why mentoring ends early (F6)
+- **Next step:** Look for studies for F5 and F6; read Wang et al. (2026) in full
+- **Time spent:**
+
 ### 2026-12-24 · 1.5 Survey · Survey evidence added to hypotheses and insights (AI draft)
 - **Tags:** #global #survey #insights
 - **Goal of this session:** Use the survey to rate the hypotheses and add its needs and findings to the hub

@@ -11,12 +11,12 @@ Every short code in this project (`RQ1`, `T2.1`, `A12`, `D3`...) means one thing
 | theme question | `T<theme>.<n>` | Question inside one of the seven research themes | `work/research-questions.md` | T2.1 |
 | assumption | `A<n>` | Belief to test, scored in the assumptions map | `work/assumptions-map.md` | A12 |
 | principle | `P<n>` | Design principle used in principle checks | `standards/principle-checks.md` | P3 |
-| opportunity | `O<n>` | User need, one file per item | `insights/opportunities/` | none yet |
+| opportunity | `O<n>` | User need, one file per item | `insights/opportunities/` | O1 |
 | hypothesis | `H<n>` | Testable statement about an assumption | `insights/hypotheses/` | H1 |
-| metric | `M<n>` | How a result is measured | `insights/metrics/` | none yet |
+| metric | `M<n>` | How a result is measured | `insights/metrics/` | M1 |
 | decision | `D<n>` | Design decision with its reason | `insights/decisions/` | D1 |
 | evidence | `E<n>` | Source document that insights come from | `insights/evidence/` | E1 |
-| finding | `F<n>` | Problem found in evidence, with severity | `insights/findings/` | F1 |
+| insight | `F<n>` | What people do or struggle with, found in evidence, with severity | `insights/findings/` | F1 |
 | participant | `I0<n>` | Interview participant (no transcript yet) | `interview plan` | I01 |
 <!-- /generated:code-ids -->
 

@@ -9,8 +9,7 @@ takeaways:
   - "Most respondents have had a mentor (97 of 121) and many say they would pay: 59 yes, 49 only if there were no free option, 13 no (stated intent, not payment)."
   - "Trust: identity verified (73%), reviews (71%) and work examples (68%) score highest as signs to trust a mentor with no teaching qualification; employer shown scores lowest (50%)."
   - "The sample is a convenience sample, 60 of 121 from Vietnam, English-only questionnaire, channel unknown. It shows what is common in this group, not in all mentees."
-supports:
-  - "[[E1]]"
+supports: []
 ---
 *Discover, step 1.5. AI draft on 2026-12-20, updated 2026-12-22. Counts come from `work/survey/scripts/summarise.py` run on [the anonymised file](../sources/anonymised/survey-mentees-2026-12.csv); open answers were read and grouped by me in one pass and are not double-coded. Owner decides what they mean.*
 

@@ -30,9 +30,9 @@ Double-click `index.html` in the project folder: it opens in the browser, with n
 | **Decision** | A specific design choice, with its reason | "Open the Explore tab in Near Me mode" |
 | **Evidence** | A test or study that checks a hypothesis, with its result | "Usability test with 8 people" |
 | **Metric** | A number that shows whether a hypothesis is right or wrong | "80% of users complete the task without help" |
-| **Finding** | A usability problem found in an evaluation or test, with a severity (0 to 4) | "There is no way to invite someone outside the list" |
+| **Insight** (code F) | What people do or struggle with, why, and what it means for the design. Also used for a usability problem found in a test, with a severity (0 to 4) | "There is no way to invite someone outside the list" |
 
-The right reading chain is: **Opportunity → Hypothesis → Decision**, and **Evidence** checks the hypothesis, measured by a **Metric**. From the Evidence, a **Finding** shows which problem came to light and which decision it affects.
+The right reading chain is: **Opportunity → Hypothesis → Decision**, and **Evidence** checks the hypothesis, measured by a **Metric**. From the Evidence, an **Insight** shows which problem came to light and which decision it affects.
 
 ## A few things to know when reading
 
@@ -98,7 +98,7 @@ The information at the top of the file (between the two `---` lines) is the only
 | Metric | `title`, `status`, `baseline`, `measured_by` | a value |
 | Decision | `title`, `tests`, `follows`, `pulls_against` | Hypothesis, principle |
 | Evidence | `title`, `tests`, `measures`, `participants`, `result`; optional `status` (`planned` if not yet run) and `participants_type` (`simulated` if not real people) | Hypothesis, Metric |
-| Finding | `title`, `severity` (0 to 4), `principle`, `found_in`, `affects`, `resolution` (`open`, `fixed`, `accepted`, `deferred`) | Principle, Evidence, Decision |
+| Insight | `title`, `severity` (0 to 4), `principle`, `found_in`, `affects`, `resolution` (`open`, `fixed`, `accepted`, `deferred`) | Principle, Evidence, Decision |
 
 How to write a relation:
 
@@ -181,7 +181,7 @@ After launch, fill `result` and `verdict` in the metric file, then open the **Le
 The report does not only display; it also cross-checks the parts against each other:
 
 - **Gates:** for the checks that data can answer (1b, 2a, 2c, 2d, 3b, 3c, 4a, 4b), the "Automatic check" column on the Gates page shows whether the data passes yet. The status you set is still yours; if you set `passed` while the data does not pass, the report shows a warning.
-- **Findings:** an unresolved level 4 blocks handoff, an unresolved level 3 needs a decision, and the affected decision is also marked.
+- **Insights:** an unresolved level 4 blocks handoff, an unresolved level 3 needs a decision, and the affected decision is also marked.
 - **Case log:** the codes mentioned in the Items column must exist, and each decision should have at least one line in the log. A code becomes a link.
 
 ## Gates

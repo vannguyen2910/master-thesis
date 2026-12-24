@@ -334,9 +334,9 @@ The survey asks mentees only, so the hypotheses about mentors cannot be judged f
 ## 9 Design implications
 Each is a lead for the design work, not a decision.
 
-**Table 16. From findings to design leads** (n = 121 unless stated)
+**Table 16. From insights to design leads** (n = 121 unless stated)
 
-| Finding | What it points to | Evidence |
+| Insight | What it points to | Evidence |
 |---|---|---|
 | [F1](../../insights/findings/F1.md) quality doubt and price | Let a newcomer judge quality before paying: show proof, offer a trial or intro call | 57 and 47 of 105; trial in 5 of 43 Q29 answers; trial rated important by 66 of 121 |
 | [F2](../../insights/findings/F2.md) proof signs | Put identity, reviews and work examples at the front of a profile; test whether they change booking | 88, 86 and 82 of 121; 10 of 43 name proof |

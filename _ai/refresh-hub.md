@@ -21,7 +21,7 @@ Ask the AI to read the item files and list where links are missing, mismatched o
 >
 > - A decision that cannot be traced back to any user need (`tests` is empty); a decision that goes against a principle (`pulls_against`); a need with no decision serving it; a hypothesis with no evidence or no metric; evidence with `status: planned` or `participants_type: simulated`; a hypothesis whose tests are all planned or simulated.
 > - A metric with no `target`, or with a `verdict` but no `result`; an `accepted` decision with no `owner`; an opportunity with no `rank_reason`.
-> - A finding missing `severity` or `found_in`; a level 3 or 4 finding not yet handled.
+> - An insight missing `severity` or `found_in`; a level 3 or 4 insight not yet handled.
 > - A principle in `principle-checks.md` with no yes/no question.
 >
 > Do not edit any file. Do not guess: if a link points to a file that does not exist, or an ID does not match the file name, or an ID is duplicated, list it at the end of the answer.

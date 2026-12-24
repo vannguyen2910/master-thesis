@@ -12,7 +12,7 @@ CODE = re.compile(r"(?<![\w/#.\-%])(RQ\d+|T\d\.\d+|[OHMDEFAP]\d+)(?![\w\-]|\.\w)
 LINKS = re.compile(r"\[\[.*?\]\]|\[[^\]]*\]\([^)]*\)")
 INLINE = re.compile(r"`[^`]*`")
 ITEMS = {"O": ("opportunity", "opportunities"), "H": ("hypothesis", "hypotheses"), "M": ("metric", "metrics"),
-         "D": ("decision", "decisions"), "E": ("evidence", "evidence"), "F": ("finding", "findings")}
+         "D": ("decision", "decisions"), "E": ("evidence", "evidence"), "F": ("insight", "findings")}
 # family -> (defined in, linked by the hub). Item codes and principles are linked; the rest are plain text.
 FAMILIES = {"exposé question": ("work/research-questions.md", False), "theme question": ("work/research-questions.md", False),
             "assumption": ("work/assumptions-map.md", False), "principle": ("standards/principle-checks.md", True),
@@ -142,7 +142,7 @@ LEGEND = [  # family, looks like, means, example. Participant codes use I, so P 
     ("metric", "`M<n>`", "How a result is measured", "M1"),
     ("decision", "`D<n>`", "Design decision with its reason", "D1"),
     ("evidence", "`E<n>`", "Source document that insights come from", "E1"),
-    ("finding", "`F<n>`", "Problem found in evidence, with severity", "F1"),
+    ("insight", "`F<n>`", "What people do or struggle with, found in evidence, with severity", "F1"),
     ("participant", "`I0<n>`", "Interview participant (no transcript yet)", "I01"),
 ]
 

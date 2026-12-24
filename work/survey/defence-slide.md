@@ -5,8 +5,7 @@ order: 10
 stage: "Discover"
 status: "draft"
 summary: "One slide that sums up the mentee survey for the thesis defence, with speaker notes and answers to likely questions."
-supports:
-  - "[[E1]]"
+supports: []
 ---
 *Discover, step 1.5. AI draft of 2026-12-24 for the owner to check. The figures come from the [survey report](report.md), which names the research questions they serve. This page adds no new findings.*
 

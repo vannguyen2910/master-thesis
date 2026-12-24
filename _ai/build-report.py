@@ -56,12 +56,12 @@ TYPES = [
     ("M", "metrics", "Metric", "Metrics"),
     ("D", "decisions", "Design decision", "Decisions"),
     ("E", "evidence", "Evidence", "Evidence"),
-    ("F", "findings", "Finding", "Findings"),
+    ("F", "findings", "Insight", "Insights"),
 ]
 LETTER_NAME = {t[0]: t[2] for t in TYPES}
 EXCLUDE_HUB_FILES = {"how-the-hub-works.md"}
 VI_NAME = {"O": ("Opportunity", "Opportunity"), "H": ("Hypothesis", "Hypothesis"), "M": ("Metric", "Metric"),
-           "D": ("Decision", "Design decision"), "E": ("Evidence", "Evidence"), "F": ("Finding", "Finding")}
+           "D": ("Decision", "Design decision"), "E": ("Evidence", "Evidence"), "F": ("Insight", "Insight")}
 CLOSED_STATES = {"shipped", "superseded", "dropped"}
 SEVERITY_LABEL = {"0": "0 · Not a problem", "1": "1 · Cosmetic", "2": "2 · Minor", "3": "3 · Major", "4": "4 · Catastrophe"}
 RESOLUTION_LABEL = {"open": "Open", "fixed": "Fixed", "accepted": "Accepted", "deferred": "Deferred"}
@@ -69,7 +69,7 @@ RESOLVED = {"fixed", "accepted", "deferred"}
 STATE_LABEL = {"proposed": "Proposed", "accepted": "Accepted", "active": "Active", "shipped": "Shipped", "superseded": "Superseded", "dropped": "Dropped"}
 VERDICT_LABEL = {"pending": "Not measured", "met": "Target met", "missed": "Target missed", "inconclusive": "Inconclusive"}
 LEVEL_LABEL = {"high": "High", "medium": "Medium", "low": "Low"}
-VI_SHORT = {"O": "Opportunity", "H": "Hypothesis", "M": "Metric", "D": "Decision", "E": "Evidence", "F": "Finding"}
+VI_SHORT = {"O": "Opportunity", "H": "Hypothesis", "M": "Metric", "D": "Decision", "E": "Evidence", "F": "Insight"}
 PROP_LABEL = {"type": "Type", "rank": "Rank", "evidence": "Evidence source", "serves": "Serves need", "metric": "Metric",
               "tests": "Tests hypothesis", "follows": "Follows principle", "pulls_against": "Pulls against principle",
               "measures": "Measures metric", "status": "Status", "baseline": "Baseline", "measured_by": "Measured by",
@@ -87,7 +87,7 @@ VALUE_LABEL = {"status": {"assumed": "Assumed", "planned": "Planned", "run": "Ru
                "resolution": RESOLUTION_LABEL}
 BACK_LABEL = {"serves": "Served by", "metric": "Metric of", "tests": "Tested by",
               "measures": "Measured by", "follows": "Followed by", "pulls_against": "Pulled against by",
-              "found_in": "Has finding", "affects": "Affected by finding"}
+              "found_in": "Has insight", "affects": "Affected by insight"}
 STATUS_VI = {"open": "Open", "passed": "Passed", "failed": "Failed"}
 AGREE_VI = {"agreed": "Agreed", "pending": "Pending", "not available": "Not available"}
 
@@ -220,6 +220,7 @@ class Renderer(object):
         return re.sub(r"(?<![\*\w])\*(?!\s)(.+?)(?<!\s)\*(?![\*\w])", r"<em>\1</em>", text)
 
     def render(self, md):
+        md = re.sub(r"(?m)^<!-- /?lang:vi -->[ \t]*$", "", md)  # right under a paragraph it would be printed as text
         lines = md.replace("\r\n", "\n").split("\n")
         out, i, n = [], 0, len(lines)
         while i < n:
@@ -448,7 +449,7 @@ def _front(md):
 
 
 REL_KEYS = ("serves", "metric", "tests", "measures", "follows", "pulls_against", "found_in", "affects", "principle")
-TYPE_WORD = {"O": "opportunity", "H": "hypothesis", "M": "metric", "D": "decision", "E": "evidence", "F": "finding"}
+TYPE_WORD = {"O": "opportunity", "H": "hypothesis", "M": "metric", "D": "decision", "E": "evidence", "F": "insight"}
 
 
 def _ids(value):
@@ -663,7 +664,7 @@ def auto_checks(G, principles):
         out["4a"] = (n == len(H), "%d of %d hypotheses have evidence from real users" % (n, len(H)))
     if G.F:
         bad = [f for f in G.F if G.severity[f] is None or not G.found_in[f]]
-        out["4b"] = (not bad, "%d findings, %d missing severity or source" % (len(G.F), len(bad)))
+        out["4b"] = (not bad, "%d insights, %d missing severity or source" % (len(G.F), len(bad)))
     return out
 
 
@@ -719,7 +720,7 @@ def _gen_tables(G, page_dir):
     T["outcomes"] = table(["ID", "Metric", "Target", "Result", "Measured on", "Verdict", "Hypothesis", "Opportunity behind it"],
                           [outcome_row(m) for m in G.M])
     fo = sorted(G.F, key=lambda f: (-(G.severity[f] if G.severity[f] is not None else -1), _natkey(f)))
-    T["findings"] = table(["ID", "Finding", "Severity", "Principle", "Found in", "Affects", "Resolution"], [
+    T["findings"] = table(["ID", "Insight", "Severity", "Principle", "Found in", "Affects", "Resolution"], [
         row([link(f), G.items[f].title,
              SEVERITY_LABEL.get(str(G.severity[f]), "not rated").replace(" · ", " ") if G.severity[f] is not None else "not rated",
              ids(G.principle_of.get(f, [])), ids(G.found_in.get(f, [])), ids(G.affects.get(f, [])),
@@ -850,17 +851,17 @@ class Graph(object):
         # Findings
         for f in self.F:
             if self.severity[f] is None:
-                flag("f-nosev", [f], "This finding has no valid severity (a number from 0 to 4)")
+                flag("f-nosev", [f], "This insight has no valid severity (a number from 0 to 4)")
             if not self.found_in[f]:
-                flag("f-noevidence", [f], "This finding is not linked to any evidence (found_in is empty)")
+                flag("f-noevidence", [f], "This insight is not linked to any evidence (found_in is empty)")
             if self.is_open_finding(f) and self.severity[f] == 4:
-                flag("f-sev4", [f], "Severity 4 finding is unresolved: blocks handoff")
+                flag("f-sev4", [f], "Severity 4 insight is unresolved: blocks handoff")
             elif self.is_open_finding(f) and self.severity[f] == 3:
-                flag("f-sev3", [f], "Severity 3 finding is unresolved: fix it, or accept it and record why")
+                flag("f-sev3", [f], "Severity 3 insight is unresolved: fix it, or accept it and record why")
         for d in self.D:
             bad = [f for f in self.F if d in self.affects.get(f, []) and self.is_open_finding(f) and (self.severity[f] or 0) >= 3]
             if bad:
-                flag("d-open-finding", [d], "This decision still has serious unresolved findings: %s" % ", ".join(bad))
+                flag("d-open-finding", [d], "This decision still has serious unresolved insights: %s" % ", ".join(bad))
         empty = [p for p, (nm, chk) in principles.items() if not chk.strip() and not nm.startswith("(")]
         if empty:
             self.warnings.append(("principles", empty, "Principle has no yes/no question to check against"))
@@ -2220,7 +2221,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
                  '<p><button type="button" class="linkbtn" data-open-table="1">Open the full alignment table in Insights</button></p>') % (
             stat(n_dec, "decisions"), stat(n_traced, "traced to an opportunity"),
             stat(n_tested, "have evidence"), stat(n_strain, "pull against a principle"),
-            stat(n_bad_f, "severity 3 or 4 findings unresolved"))
+            stat(n_bad_f, "severity 3 or 4 insights unresolved"))
     else:
         align = '<p class="ok">No decisions yet.</p>'
     if G.warnings:
@@ -2235,11 +2236,11 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
             ("planned", "Evidence only planned", "Run the test or study, then record the result."),
             ("simulated", "Evidence uses simulated people", "Does not count as real evidence. Run it again with real users."),
             ("no-real-evidence", "Hypothesis without real-user evidence", "Needs at least one test with real users."),
-            ("f-sev4", "Severity 4 finding unresolved", "Blocks handoff. Fix it, or accept it and record why in the project log."),
-            ("f-sev3", "Severity 3 finding unresolved", "Needs a decision: fix it, or accept it as a trade-off and record it in the project log."),
-            ("d-open-finding", "Decision has serious unresolved findings", "See the findings on the decision page, then fix or record why you accept them."),
-            ("f-nosev", "Finding without a valid severity", "Set severity from 0 to 4 (see Severity levels)."),
-            ("f-noevidence", "Finding not linked to evidence", "Set found_in to the evidence where it was found."),
+            ("f-sev4", "Severity 4 insight unresolved", "Blocks handoff. Fix it, or accept it and record why in the project log."),
+            ("f-sev3", "Severity 3 insight unresolved", "Needs a decision: fix it, or accept it as a trade-off and record it in the project log."),
+            ("d-open-finding", "Decision has serious unresolved insights", "See the insights on the decision page, then fix or record why you accept them."),
+            ("f-nosev", "Insight without a valid severity", "Set severity from 0 to 4 (see Severity levels)."),
+            ("f-noevidence", "Insight not linked to evidence", "Set found_in to the evidence where it was found."),
             ("m-missed", "Metric missed its target", "Open the Learning page: record what you learned and which opportunity to revisit."),
             ("m-no-result", "Metric has a verdict but no result", "Fill in result (and measured_on) in the metric file."),
             ("m-no-target", "Metric without a target", "Fill in target: the threshold that shows the hypothesis is right."),
@@ -2282,7 +2283,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
 
         warn_html = ""
         if not (n_block or n_review):
-            warn_html += '<p class="ok">Nothing to fix: every decision traces back to an opportunity, and serious findings have a way forward.</p>'
+            warn_html += '<p class="ok">Nothing to fix: every decision traces back to an opportunity, and serious insights have a way forward.</p>'
         for tr in ("block", "review", "info"):
             kinds_ = [k for k in ordered if warn_tier(k) == tr]
             if not kinds_:
@@ -2397,11 +2398,11 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
     if open_E:
         s_test_bits.append('<p class="sline">%s, %s with real users.</p>' % (n_word(len(open_E), "piece of evidence", "pieces of evidence"), n_real))
     if bad_F:
-        s_test_bits.append('<p class="sline">%s to handle:</p><ul class="slist">%s</ul>%s' % (n_word(len(bad_F), "serious finding"), "".join(
+        s_test_bits.append('<p class="sline">%s to handle:</p><ul class="slist">%s</ul>%s' % (n_word(len(bad_F), "serious insight"), "".join(
             '<li><div class="st-t"><strong>%s</strong></div><div class="st-m">%s · Severity %d</div></li>' % (esc(G.items[f_].title), chip(f_), G.severity[f_])
             for f_ in bad_F[:3]), ""))
     elif G.F:
-        s_test_bits.append('<p class="sline ok">No serious finding is waiting.</p>')
+        s_test_bits.append('<p class="sline ok">No serious insight is waiting.</p>')
     if len(bad_F) > 3:
         s_test_bits.append('<p class="smore"><a href="#/trace">View all %d &rarr;</a></p>' % len(bad_F))
     s_test = "".join(s_test_bits) or '<p class="sempty">Nothing tested yet. Build a prototype with <code>../toolkit/skills/prototype/SKILL.md</code>, then test it with <code>../toolkit/skills/user-testing/SKILL.md</code>.</p>'
@@ -2425,9 +2426,9 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
     elif not n_real:
         step("Test with real users", "No evidence from real users yet.", "Run ../toolkit/skills/user-testing/SKILL.md")
     if any((G.severity[f_] or 0) == 4 for f_ in bad_F):
-        step("Handle the severity 4 findings", "They block handoff.", "Fix, accept with a reason, or defer each one")
+        step("Handle the severity 4 insights", "They block handoff.", "Fix, accept with a reason, or defer each one")
     elif bad_F:
-        step("Decide on the severity 3 findings", "Fix them or accept them as a trade-off.", "Say which you fix and which you accept")
+        step("Decide on the severity 3 insights", "Fix them or accept them as a trade-off.", "Say which you fix and which you accept")
     if open_D and n_acc < len(open_D) and not nxt:
         step("Get the decisions accepted", "%d still proposed." % (len(open_D) - n_acc), "Agree with the owner, then set state to accepted")
     if not nxt and n_real and not bad_F:
@@ -2474,7 +2475,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
 
     STAGE_TABLE_TITLE = {"opportunities": "Opportunities (ranked)", "hypotheses": "Hypotheses", "metrics": "Success metrics",
                          "decisions": "Design decisions", "evidence": "Evidence", "outcomes": "Outcomes: metric, result and the need behind it",
-                         "findings": "Findings (by severity)"}
+                         "findings": "Insights (by severity)"}
     stage_tables = _gen_tables(G, os.path.dirname(os.path.join(case_abs, "stages", "README.md")))
     SRC_STATUS = {"verified": ("Verified", "ok"), "draft": ("Draft, not verified", "w"),
                   "simulated": ("Simulated people", "w"), "planned": ("Planned only", "w")}
@@ -2726,7 +2727,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
                 for f in (G.findings_of(x) if x in G.E else []):
                     placed.add(f)
                     fk += tnode(f)
-                kids += tnode(x, fk, plural(len(G.findings_of(x)), "finding", "findings") if fk else "")
+                kids += tnode(x, fk, plural(len(G.findings_of(x)), "insight", "insights") if fk else "")
             cnt = " · ".join(s for s in [plural(len(ds), "decision", "decisions") if ds else "", plural(len(ts), "evidence", "evidence") if ts else "", plural(len(ms), "metric", "metrics") if ms else ""] if s) or "no decisions or tests yet"
             hk += tnode(h, kids, cnt)
         n_h = len(G.hyps_of(o))
@@ -2824,7 +2825,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
     icards = "".join(icard(i) for L, _, _, _pl in TYPES for i in _card_order(L))
     v_trace = (
         '<section class="view" id="v-trace"><div class="wrap"><div class="trace">'
-        '<div class="pane-tree"><h1>Insights</h1><p class="lede">Opportunities, hypotheses, decisions, evidence, findings and metrics, linked to each other. Filter by type, or switch to Tree to see the chain of reasons from need to decision.</p>'
+        '<div class="pane-tree"><h1>Insights</h1><p class="lede">Opportunities, hypotheses, decisions, evidence, insights and metrics, linked to each other. Filter by type, or switch to Tree to see the chain of reasons from need to decision.</p>'
         '%s'
         '<div class="trow"><input id="tsearch" class="tsearch" type="search" placeholder="Search by ID or name" aria-label="Search insights">'
         '<div class="vmode" role="group" aria-label="View"><button type="button" data-vmode="cards" aria-pressed="true">Cards</button><button type="button" data-vmode="tree" aria-pressed="false">Tree</button><button type="button" data-vmode="table" aria-pressed="false">Matrix</button></div></div>'

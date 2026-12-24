@@ -5,8 +5,7 @@ order: 8
 stage: "Discover"
 status: "draft"
 summary: "Themes in the three optional free-text questions of the mentee survey, with counts, per-response codes and verbatim quotes."
-supports:
-  - "[[E1]]"
+supports: []
 ---
 *Discover, step 1.5. AI draft, 2026-12-24. Single coder (the AI), not checked by a second person; no source on coding methods was read. Questions served: T1.1, T2.1, T3.1 and T7.2 as context; see [Research questions](../research-questions.md). Part of the [survey report](report.md). Source: `work/sources/anonymised/survey-mentees-2026-12.csv`. A response can carry several codes, so counts add to more than n. Quotes are verbatim with the response ID; Vietnamese answers are shown as written with an English gloss that is my translation.*
 

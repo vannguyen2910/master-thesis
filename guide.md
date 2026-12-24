@@ -62,7 +62,7 @@ The report changes only when it is rebuilt. Added a file and do not see it yet? 
 | Term | Meaning |
 |---|---|
 | **Hub** | The whole project folder and the `index.html` report that shows it |
-| **Item** | A need, hypothesis, metric, decision, evidence or finding. Each item is one file in `insights/` |
+| **Item** | A need, hypothesis, metric, decision, evidence or insight. Each item is one file in `insights/` |
 | **Working file** | A working file in `work/` (e.g. `scope.md`) |
 | **Step card** | A ready-made process for the AI to run (in `_ai/`). You do not need to name it: say what you need, and the AI picks the right process |
 | **Context** | The files in `context/` that the AI reads first at every step |

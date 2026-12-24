@@ -55,7 +55,7 @@ KINDS = {
     "M": ("metric", "metrics", "Metric: how you will know the hypothesis is right or wrong"),
     "D": ("decision", "decisions", "Decision: a design decision"),
     "E": ("evidence", "evidence", "Evidence: a test or a study"),
-    "F": ("finding", "findings", "Finding: a usability problem found"),
+    "F": ("finding", "findings", "Insight: what people do or struggle with, why, and what it means"),
 }
 
 # (field, targets, many, question)

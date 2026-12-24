@@ -10,7 +10,7 @@ takeaways:
   - "No interview has been run; every question is a proposal to test in the Monday pilot."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21. Work card for the mentor interviews; keep every interview file in this folder, except transcripts (see Where the data goes). Mentors only, in Vietnamese; mentee interviews are not covered here. Nothing here is evidence: no interview has been run. Owner decides.*
+*Discover, step 1.4. AI draft on 2026-11-21. Work card for the mentor interviews; keep every interview file in this folder, except transcripts (see Where the data goes). The plan and run sheet cover mentors, in Vietnamese; a draft [mentee guide](mentee-guide.md) was added on 2026-12-24. Nothing here is evidence: no interview has been run. Owner decides.*
 
 *Feeds research questions: T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T5.1, T7.1, T7.2, RQ1, RQ2, RQ3, RQ4, RQ6, RQ7, RQ8, RQ9 (mentor side), and T4.1 through the choice of domains. See [Research questions](../research-questions.md).*
 
@@ -23,6 +23,7 @@ Run 5 to 8 mentor interviews in one week and leave with transcripts that [add-in
 |---|---|---|
 | [plan.md](plan.md) | Who to interview, screener, recruitment message, consent, week plan, run sheet | Draft |
 | [guide.md](guide.md) | The Vietnamese interview guide and the coverage check against the research questions | Draft, untested |
+| [mentee-guide.md](mentee-guide.md) | The mentee interview guide in English and Vietnamese, to find the reasons behind insights F1 to F8 | Draft, untested |
 | Synthesis (later) | Themes and quotes after 5 or more transcripts, from [the template](../_templates/interview-synthesis.md) | Not started |
 
 ### Where the data goes
@@ -41,4 +42,4 @@ If the supervisor has not answered by Monday, the safe fallback is: record with 
 
 
 ## Source and limits
-Built from the research questions, the Lean UX Canvas, the [ethics and consent plan](../../context/ethics-and-consent.md) and the timeline. The details are in [plan.md](plan.md) and [guide.md](guide.md). The ethics plan and the Vietnamese consent are not yet confirmed by the supervisor. Mentor answers are self-reports and say nothing about what mentees do. Mentees are not covered, so the mentee-side questions in the coverage check remain open.
+Built from the research questions, the Lean UX Canvas, the [ethics and consent plan](../../context/ethics-and-consent.md) and the timeline. The details are in [plan.md](plan.md) and [guide.md](guide.md). The ethics plan and the Vietnamese consent are not yet confirmed by the supervisor. Mentor answers are self-reports and say nothing about what mentees do. The mentee guide is a draft and no mentee interview is planned or run, so the mentee-side questions in the coverage check remain open.

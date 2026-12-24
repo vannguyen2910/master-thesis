@@ -8,7 +8,7 @@ This folder holds the **linked items**: user needs, what the team believes, desi
 | `hypotheses/` | Hypothesis | H1... | What the team believes is true, with a way to learn whether it is right |
 | `decisions/` | Decision | D1... | A design choice, with its reason |
 | `evidence/` | Evidence | E1... | A test or study that checks a hypothesis |
-| `findings/` | Finding | F1... | A usability problem, with severity 0 to 4 |
+| `findings/` | Insight | F1... | What people do or struggle with, why, and what it means for the design; or a usability problem, with severity 0 to 4 |
 | `metrics/` | Metric | M1... | A number that shows whether a hypothesis is right or wrong |
 
 ## Adding an item

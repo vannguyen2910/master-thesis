@@ -8,7 +8,8 @@ takeaways:
   - "The exposé's belief that platforms are almost all single-domain is only partly supported: ADPList covers several fields and Preply lists over 100 subjects, but none of the pages read describes a matching model built for any domain."
   - "No page read states that experts get help to package or prepare a structured multi-session programme; this is the clearest gap, but it is an absence in pages read, not proof."
   - "Deeper, multi-session formats already exist in pieces (Preply subscriptions, ADPList paid session sets, Trà Đá's 1:1 mentoring programmes), so the positioning has to be more specific than 'longer than a few sessions'."
-supports: []
+supports:
+  - "[[E3]]"
 embed: true
 media:
   - "competitors/board/competitor-board.html"

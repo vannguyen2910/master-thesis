@@ -4,7 +4,8 @@ title: "Economic"
 stage: "Discover"
 status: "draft"
 summary: "Growth and incomes are rising and payments are digital. The strongest measured drag on paying is a free-content habit, and a free benchmark platform sets the price anchor."
-supports: []
+supports:
+  - "[[E2]]"
 order: 2
 ---
 *Part of the [PESTEL analysis](index.md). Scope, opportunities, threats and implications are on that page. Levels are Claude's rating (`inferred`), to be checked by the owner.*

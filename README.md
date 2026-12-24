@@ -31,7 +31,7 @@ Choose what you want to do, then open the place in the middle column.
 | **Record a decision** | `insights/decisions/` (one file per decision) and `insights/case-log.md` (one line) | `python3 _ai/new-item.py D` |
 | **Add images, video, PDF or documents to the report** (wireframe, screenshot, persona, flow, prototype) | Drop them into a folder in `work/` (see the section on adding images, video and PDF in `work/README.md`) | `_ai/add-media.md` |
 | **Evaluate a design against heuristics, rate severity** | `standards/principle-checks.md`, `standards/severity-levels.md` | |
-| **Record a usability problem found (finding)** | `insights/findings/` (one file per finding; rate severity with `standards/severity-levels.md`) | `python3 _ai/new-item.py F` |
+| **Record an insight, or a usability problem found** | `insights/findings/` (one file per insight, code F; rate severity with `standards/severity-levels.md`) | `python3 _ai/new-item.py F` |
 | **Check a gate** | `standards/gates.md` | `python3 _ai/export-hub.py` (automatic-check column) |
 | **See progress and what needs another look** | `index.html`, the Overview section | |
 | **Send the report to someone** | `index.html` (rename it, then send) | `_ai/export-hub.md` |
@@ -50,7 +50,7 @@ p2p-mentoring-thesis/
 ├── context/         CONTEXT    background: product, users, rules, design system
 ├── stages/          STAGES     one page per stage, built from work/ and insights/
 ├── work/            WORK       everything produced: working files, wireframes, prototype, personas, research sources
-├── insights/        INSIGHTS   needs, hypotheses, decisions, evidence, findings, metrics (one folder per type)
+├── insights/        INSIGHTS   needs, hypotheses, decisions, evidence, insights (findings/), metrics (one folder per type)
 ├── standards/       REFERENCE  gates, principle checks, severity levels, case log
 │
 ├── _ai/             step cards and scripts for the AI (you rarely open these)

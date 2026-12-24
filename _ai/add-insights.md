@@ -20,7 +20,7 @@ The hub **does not draw insights by itself** from files in `work/`. This workflo
 **Output:** A table of proposals right in the chat. **No file is created yet.**
 
 **Instruction:**
-> Read the new document. Propose the insights that are in the document itself, one table row per insight with: (1) a short excerpt or quote code as the source, (2) the proposed item type (evidence, opportunity, finding, hypothesis), (3) a one-sentence title, (4) the relation to existing items (`tests`, `serves`, `found_in`...) using real codes, (5) whether it **supports**, **contradicts** or is **new** compared with existing items, (6) the certainty: one source or several.
+> Read the new document. Propose the insights that are in the document itself, one table row per insight with: (1) a short excerpt or quote code as the source, (2) the proposed item type (evidence, opportunity, insight, hypothesis), (3) a one-sentence title; for an insight also the statement in three parts: what people do or struggle with, why (only from what they said, otherwise "not known yet"), and what it means for the design (`inferred`), (4) the relation to existing items (`tests`, `serves`, `found_in`...) using real codes, (5) whether it **supports**, **contradicts** or is **new** compared with existing items, (6) the certainty: one source or several.
 >
 > Rules: use only what is in the document, with no extra inference. An interview or a test is always one evidence item; propose a new opportunity only when the need is not already in the list. If an insight contradicts an existing item, say so and do not merge them. Do not set any decision to `accepted`, and do not choose the rank or impact yourself: leave them blank for me to decide.
 

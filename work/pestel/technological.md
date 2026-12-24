@@ -4,7 +4,8 @@ title: "Technological"
 stage: "Discover"
 status: "draft"
 summary: "Phone-first access, Zalo and national ID are the Vietnamese baseline. AI helps most when it assists the human mentor. Trust and data handling need design."
-supports: []
+supports:
+  - "[[E2]]"
 order: 4
 ---
 *Part of the [PESTEL analysis](index.md). Scope, opportunities, threats and implications are on that page. Levels are Claude's rating (`inferred`), to be checked by the owner.*
