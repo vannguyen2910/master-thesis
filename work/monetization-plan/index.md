@@ -67,7 +67,7 @@ Decision D4 asks which pricing and monetisation model to use, including the owne
 - The current Vietnamese withholding rates.
 
 ### Interview question block (proposal)
-*Mentor questions 2 to 6 were added to block H of the [interview guide](../interviews/guide.md) on 2026-12-20, as Vietnamese probes (owner approved; untested). Question 1 is already the ★ in block H. The mentee questions were added to the draft [mentee guide](../interviews/mentee-guide.md) on 2026-12-24 (untested).*
+*Mentor questions 2 to 6 were added to block H of the [interview guide](../interviews/guide.md) on 2026-12-20, as Vietnamese probes (owner approved; untested); since the guide was reordered on 2026-12-24 they are in block E (Money). Question 1 is covered by ★7 in that block. The mentee questions were added to the draft [mentee guide](../interviews/mentee-guide.md) on 2026-12-24 (untested).*
 
 **Mentors**
 1. What do you charge today, if anything, and how did you decide? (T7.2)
