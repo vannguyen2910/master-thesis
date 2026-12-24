@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Count the closed questions of the mentee survey as markdown tables.
 
-    python3 work/survey/summarise.py            # print tables
-    python3 work/survey/summarise.py --check    # self-check, exit 1 on failure
+    python3 work/survey/scripts/summarise.py            # print tables
+    python3 work/survey/scripts/summarise.py --check    # self-check, exit 1 on failure
 
 Source: work/sources/anonymised/survey-mentees-2026-12.csv. Free text is not counted here.
 """

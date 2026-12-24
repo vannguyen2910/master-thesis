@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 184" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Four in ten would pay only if nothing were free. Yes 59 of 121; Only if there were no free option 49 of 121; No, I would not pay 13 of 121.">
+<rect width="800" height="184" fill="#fff"/>
+<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">Four in ten would pay only if nothing were free</text>
+<text x="16" y="50" font-size="13" fill="#5a6772">Q26, stated intent. Percent of 121.</text>
+<text x="320" y="89" font-size="13.5" text-anchor="end" fill="#5a6772">Yes</text>
+<path d="M330 74 h156.9 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-156.9 z" fill="#8a96a3"/>
+<text x="498.9" y="89" font-size="13.5" fill="#5a6772">59 (49%)</text>
+<text x="320" y="123" font-size="13.5" text-anchor="end" font-weight="700" fill="#1c252e">Only if there were no free option</text>
+<path d="M330 108 h129.6 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-129.6 z" fill="#007867"/>
+<text x="471.6" y="123" font-size="13.5" font-weight="700" fill="#1c252e">49 (40%)</text>
+<text x="320" y="157" font-size="13.5" text-anchor="end" fill="#5a6772">No, I would not pay</text>
+<path d="M330 142 h31.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-31.5 z" fill="#8a96a3"/>
+<text x="373.5" y="157" font-size="13.5" fill="#5a6772">13 (11%)</text>
+<line x1="330" y1="68" x2="330" y2="174" stroke="#c4cdd5"/></svg>

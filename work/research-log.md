@@ -57,6 +57,17 @@ supports: []
 - **Next step:** Owner sends the supervisor message and the invitations
 - **Time spent:**
 
+### 2026-12-24 · 1.5 Survey · Survey report reworked (AI draft)
+- **Tags:** #global #vietnam #survey
+- **Goal of this session:** A deeper, easier to read survey report, following how published surveys report
+- **What I did:** Read method or report pages from Stack Overflow, JetBrains, ADPList and Pew (through a fetch agent). Added group comparisons, segments, coded open answers and hypothesis checks; rewrote [survey report](survey/report.md)
+- **Sources / data used:** `survey-mentees-2026-12.csv` (n = 121); StackOverflow_2025_Methodology, JetBrains_2023_DevEcoMethodology, ADPList_2026_StateOfMentorshipSessions, Pew_2021_WritingSurveyQuestions in [the library](literature/index.md)
+- **Findings:** More people in Vietnam say they would pay (34 of 60 against 25 of 61), but among people who have paid a mentor the groups are about the same (25 of 40, 15 of 26). H2 supported; H4, H5 and H6 partly; H1 and H3 cannot be judged (AI reading)
+- **Decisions and why:** No tests or intervals (opt-in sample, AAPOR 2012). A gap under 10 points is not ranked (`assumed` house rule)
+- **Problems / open questions:** One coder only; many polished English answers of unknown origin; recruitment channel, pilot and ethics confirmation still `unknown`
+- **Next step:** Owner recomputes three figures, recodes 15 open answers, and decides on the 10-point rule and the hypothesis ratings
+- **Time spent:**
+
 ### 2026-12-20 · 1.1 Desk research · Monetization plan (AI draft)
 - **Tags:** #economic #competitor #vietnam #legal
 - **Goal of this session:** Collect sourced evidence on who could pay, pricing models, fees and the free benchmark for decision D4
