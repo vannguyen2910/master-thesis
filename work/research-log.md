@@ -46,6 +46,17 @@ supports: []
 
 ## Entries
 
+### 2026-12-24 · 1.1, 1.4, 1.5 Discover · Four method cards (AI draft)
+- **Tags:** #global #vietnam #interview #survey
+- **Goal of this session:** Add behavioral data analysis, semantic search analysis, contextual inquiry and diary studies to Discover
+- **What I did:** Researched each topic in published sources, ran a keyword test on the open survey answers (Q21, Q29), and wrote four cards: [behavioral](analytics-review.md), [semantic](semantic-search-analysis.md), [contextual inquiry](field-observation.md), [diary](diary-studies.md)
+- **Sources / data used:** 27 sources in the [source library](literature/index.md), section "Discover methods sources", plus the data law already listed; the anonymised survey file
+- **Findings:** Evidence that better fit makes relationships last longer is mixed, and none covers adult peer mentoring. No study found on Vietnam for behaviour, observation or diaries
+- **Decisions and why:** Semantic search studies learners' language, not matching technology (owner, 2026-12-24)
+- **Problems / open questions:** Sources read as extracts, so quotes need checking. The ethics plan does not cover observation or diaries
+- **Next step:** Owner decides whether to run the observation and the two-week diary
+- **Time spent:**
+
 ### 2026-12-24 · 1.4 Interviews · Mentee interview guide (AI draft)
 - **Tags:** #global #vietnam #interviews
 - **Goal of this session:** Draft questions that find the reasons the survey did not ask for
