@@ -46,12 +46,23 @@ supports: []
 
 ## Entries
 
+### 2026-12-24 · 1.5 Survey · Survey evidence added to hypotheses and insights (AI draft)
+- **Tags:** #global #survey #insights
+- **Goal of this session:** Use the survey to rate the hypotheses and add its needs and findings to the hub
+- **What I did:** Added an evidence section to H1 to H6; created O1 to O3, F5 to F8 and M1 to M3 from the table the owner approved; added survey notes to D2 to D5; added `check-insights.py`, which compares the figures with the data
+- **Sources / data used:** `survey-mentees-2026-12.csv` (n = 121), [survey report](survey/report.md)
+- **Findings:** The survey partly supports H2, H5 and H6 and cannot judge H1, H3 and H4. This corrects the first reading of H2 and H4
+- **Decisions and why:** No hypothesis is called confirmed: stated answers, a convenience sample, and no threshold set before the data. Vietnam differences, price medians and the coded open answers were left out as too weak or not yet checked
+- **Problems / open questions:** The concept test needs targets for M1 to M3 before it runs
+- **Next step:** Owner accepts or changes the ratings, sets rank, impact and confidence for O1 to O3, severity for F1 to F8, targets for M1 to M3, and decides whether to close D5
+- **Time spent:**
+
 ### 2026-12-24 · 1.5 Survey · Survey report reworked (AI draft)
 - **Tags:** #global #vietnam #survey
 - **Goal of this session:** A deeper, easier to read survey report, following how published surveys report
 - **What I did:** Read method or report pages from Stack Overflow, JetBrains, ADPList and Pew (through a fetch agent). Added group comparisons, segments, coded open answers and hypothesis checks; rewrote [survey report](survey/report.md)
 - **Sources / data used:** `survey-mentees-2026-12.csv` (n = 121); StackOverflow_2025_Methodology, JetBrains_2023_DevEcoMethodology, ADPList_2026_StateOfMentorshipSessions, Pew_2021_WritingSurveyQuestions in [the library](literature/index.md)
-- **Findings:** More people in Vietnam say they would pay (34 of 60 against 25 of 61), but among people who have paid a mentor the groups are about the same (25 of 40, 15 of 26). H2 supported; H4, H5 and H6 partly; H1 and H3 cannot be judged (AI reading)
+- **Findings:** More people in Vietnam say they would pay (34 of 60 against 25 of 61), but among people who have paid a mentor the groups are about the same (25 of 40, 15 of 26). H2 supported; H4, H5 and H6 partly; H1 and H3 cannot be judged (AI reading). Corrected later the same day: H2 partly, H4 cannot be judged (Q13 had no answer for a lack of mentors)
 - **Decisions and why:** No tests or intervals (opt-in sample, AAPOR 2012). A gap under 10 points is not ranked (`assumed` house rule)
 - **Problems / open questions:** One coder only; many polished English answers of unknown origin; recruitment channel, pilot and ethics confirmation still `unknown`
 - **Next step:** Owner recomputes three figures, recodes 15 open answers, and decides on the 10-point rule and the hypothesis ratings

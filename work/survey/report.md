@@ -12,6 +12,20 @@ takeaways:
   - "59 of 121 say they would pay and 49 only if there were no free option; this is stated intent. Having paid a mentor before goes with saying yes (40 of 66 against 19 of 55)."
 supports:
   - "[[E1]]"
+  - "[[H2]]"
+  - "[[H5]]"
+  - "[[H6]]"
+  - "[[O1]]"
+  - "[[O2]]"
+  - "[[O3]]"
+  - "[[F1]]"
+  - "[[F2]]"
+  - "[[F3]]"
+  - "[[F4]]"
+  - "[[F5]]"
+  - "[[F6]]"
+  - "[[F7]]"
+  - "[[F8]]"
 ---
 # Mentee survey report
 
@@ -302,19 +316,19 @@ Three optional questions: Q7 (why that way of learning, 45 answers), Q21 (best o
 *Reading:* three things stand out. Praise is about what the mentor does (guide, give honest feedback, make it safe to ask), more than who the mentor is. The 8 bad experiences are mixed: bad advice (S029), assumptions or an imposed style (S030, S097), only critical feedback (S036), pressure (S038), impatience (S043), sessions too short (S110) and one that is not about mentoring (S023); none names price. And what would make people try a service is quality, proof and matching about as often as price (12, 10, 9 and 9 of 43). Only people who chose to write answered, so these are not shares of all respondents.
 
 ## 8 Hypothesis checks
-**None of the six is confirmed. The survey supports H2, partly supports H4, H5 and H6, and cannot judge H1 and H3.**
+**None of the six is confirmed. The survey partly supports H2, H5 and H6, and cannot judge H1, H3 and H4.**
 
-The survey asks mentees only, so the hypotheses about mentors cannot be judged from it. Ratings are my reading (AI draft); the hypothesis files are not changed and the owner decides.
+The survey asks mentees only, so the hypotheses about mentors cannot be judged from it. Ratings are my reading (AI draft); each hypothesis file carries the same rating, and the owner decides.
 
 **Table 15. The six hypotheses against the survey** (n = 121 unless stated)
 
 | Hypothesis | Rating | Figures from the survey | Why, and what would change it |
 |---|---|---|---|
 | [H1](../../insights/hypotheses/H1.md) Mentors do not know where to start when packaging their knowledge | cannot say | None: mentors were not surveyed | The mentor interviews test it |
-| [H2](../../insights/hypotheses/H2.md) Mentees struggle to find a fitting mentor, or one with time | supports | 57 of 105 unsure about quality; 31 do not know where to look; 26 lack of time; of 97 who had a mentor, 17 ended for poor fit and 7 because the mentor was not available | Stated difficulties from a convenience sample; interviews show how it feels in practice |
+| [H2](../../insights/hypotheses/H2.md) Mentees struggle to find a fitting mentor, or one with time | partly supports | 57 of 105 unsure about quality; 31 do not know where to look; of 97 who had a mentor, 17 ended for poor fit and 7 because the mentor was not available. Against it: 55 of 97 rate finding a mentor 4 or 5 of 5 (Q18) | The "no available time" half rests on 7 people; "lack of time" in Q13 may mean the respondent's own time, so it is not counted. Whether matching helps is not tested; interviews and the concept test can show it |
 | [H3](../../insights/hypotheses/H3.md) Matching on expectations makes relationships last longer | cannot say | Of 97, 17 ended for poor fit; 2 of those 17 say it helped "a lot" against 20 of the 32 who reached their goal. Length of those that ended for poor fit: 10 of 17 under 4 months | There is no measure of how well they were matched, and the survey is retrospective; a test needs matched and unmatched pairs |
-| [H4](../../insights/hypotheses/H4.md) The problem is matching and enablement, not supply | partly supports | Difficulties are about judging and finding (57, 31), not about no mentors existing; 9 of 43 ask for matching; but supply was not measured | Mentor-side supply from the interviews |
-| [H5](../../insights/hypotheses/H5.md) Mentees will pay for matched mentoring | partly supports | 59 of 121 would pay; 49 only if no free option; with a free option, 44 would pay less and 20 not at all (n = 108) | Stated intent, and the question asks about paying for "a mentor", not for matched mentoring; behaviour would settle it |
+| [H4](../../insights/hypotheses/H4.md) The problem is matching and enablement, not supply | cannot say | None that decides it | Q13 had no answer for "no mentor in my field", so the survey could not have shown a supply problem. The mentor interviews can ask about supply |
+| [H5](../../insights/hypotheses/H5.md) Mentees will pay for matched mentoring | partly supports | 59 of 121 would pay; 49 only if no free option; with a free option, 44 would pay less and 20 not at all (n = 108) | Of the 49, 37 still say they would pay the same or less with a free option, so the answers are not fully consistent. Stated intent, and the question asks about paying for "a mentor", not for matched mentoring; behaviour would settle it |
 | [H6](../../insights/hypotheses/H6.md) Learners trust a mentor without credentials when the platform shows other signs | partly supports | Identity 88, reviews 86, work examples 82, platform check 78 of 121 rated 4 or 5; 10 of 43 name proof in Q29 | Hypothetical trust, no comparison with a mentor who has credentials; the concept test can compare |
 
 ## 9 Design implications
@@ -328,7 +342,7 @@ Each is a lead for the design work, not a decision.
 | [F2](../../insights/findings/F2.md) proof signs | Put identity, reviews and work examples at the front of a profile; test whether they change booking | 88, 86 and 82 of 121; 10 of 43 name proof |
 | [F3](../../insights/findings/F3.md) paying and the free option | Test price against a free option; start with people who have paid a mentor before | 49 of 121 only without a free option; 44 of 108 pay less; "yes" 61% (n = 66) with a paid mentor |
 | [F4](../../insights/findings/F4.md) recommendation | Build on recommendation and community (referral, invitation) and offer matching help as an addition | 35 and 31 of 121; questionnaire 19, AI 17 |
-| Teaching style (Q22) | Show how the mentor teaches, not only what they have done | 92 of 121 rate it 4 or 5 |
+| [F5](../../insights/findings/F5.md) teaching style | Show how the mentor teaches, not only what they have done | 92 of 121 rate it 4 or 5 |
 | What mentors do (Q21) | Design sessions around feedback, steps and a safe place to ask | Guide 16, safe 11, feedback 10 of 43 |
 
 ## 10 Method and data quality
@@ -384,7 +398,7 @@ In line with AAPOR's item on disclosing the use of artificial intelligence (AAPO
 - **Attrition.** 12 of 133 consenting respondents stopped early; whether they differ from those who finished is unknown.
 
 ## 12 What the survey supports and does not support
-It supports describing, for this group, how common mentoring is, what makes finding a mentor hard, which trust signs are rated highest, what people value in a mentor and how many say they would pay. It does not test whether any of these will change behaviour, does not represent mentees in general or in Vietnam, and does not cover mentors. Hypotheses H5 (pay) and H6 (trust) are therefore only partly supported by it, and H1 and H3 cannot be judged.
+It supports describing, for this group, how common mentoring is, what makes finding a mentor hard, which trust signs are rated highest, what people value in a mentor and how many say they would pay. It does not test whether any of these will change behaviour, does not represent mentees in general or in Vietnam, and does not cover mentors. Hypotheses H2 (finding a fitting mentor), H5 (pay) and H6 (trust) are therefore only partly supported by it, and H1, H3 and H4 cannot be judged.
 
 ## 13 Next steps
 Use the interviews to test why quality doubt and price matter and how mentees decide in practice; test the strongest trust signs (identity, reviews, work examples) in the concept test; ask mentors the pay and fee questions (added as probes to the [interview guide](../interviews/guide.md)); add a mentee interview guide; recode 15 open answers; clarify the recruitment channel and ethics confirmation before the thesis is submitted.
