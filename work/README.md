@@ -18,10 +18,14 @@ The report builds the **Work** page from this table: the groups, the order of th
 | 1. Frame | | `lean-ux-canvas.md` | | `scope.md` |
 | 2. Look outside | What is already out there? | `pestel/` | | `research-questions.md` |
 | 2. Look outside | | `competitor-analysis.md` | `competitors/evidence.md` | `thesis-expose.md` |
+| 2. Look outside | | `analytics-review.md` | | `competitor-analysis.md`, `survey/` |
+| 2. Look outside | | `semantic-search-analysis.md` | | `competitor-analysis.md`, `survey/` |
 | 3. Map the service | Who is involved, and what moves between them? | `stakeholder-map.md` | | `scope.md`, `pestel/` |
 | 3. Map the service | | `system-map.md` | `rich-picture/`, `causal-loop-diagram/`, `system-map-methods.md` | `stakeholder-map.md`, `pestel/` |
-| 4. Ask people | What do mentees and mentors say? | `survey/` | `survey/report.md` | `research-questions.md`, `pestel/` |
+| 4. Ask people | What do mentees and mentors say and do? | `survey/` | `survey/report.md` | `research-questions.md`, `pestel/` |
 | 4. Ask people | | `interviews/` | `interviews/plan.md`, `interviews/guide.md`, `user-voice-synthesis.md` | `research-questions.md`, `lean-ux-canvas.md` |
+| 4. Ask people | | `field-observation.md` | | `interviews/` |
+| 4. Ask people | | `diary-studies.md` | | `interviews/` |
 | 5. Make sense | What does it mean for the service? | `learning-curve/` | | `survey/` |
 | 5. Make sense | | `monetization-plan/` | | `competitor-analysis.md`, `system-map.md`, `survey/` |
 | 5. Make sense | | `assumptions-map.md` | | `pestel/`, `competitor-analysis.md`, `survey/` |
