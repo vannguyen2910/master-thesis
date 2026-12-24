@@ -13,7 +13,7 @@ takeaways:
 supports:
   - "[[E1]]"
 ---
-> **AI draft notes (owner removes this box before submission).** Reworked by the AI tool on 2026-12-24 from `work/sources/anonymised/survey-mentees-2026-12.csv`, using the owner's survey skill and the report pattern of published surveys (Stack Overflow, JetBrains and ADPList report pages; see the [source library](../literature/index.md)). New parts: headlines, "About this survey", group comparisons and segments (`work/survey/analyse.py`), coded open answers ([coding.md](coding.md), one coder), hypothesis checks and [full tables](tables.md) with every question word for word. The earlier text of 2026-12-20 is in git history. Status is back to `draft`: you set Done again after you check it. Open: (1) the Qualtrics export of the live questionnaire (Q4 options differ from `questionnaire.md`); (2) ethics confirmation, pilot, duplicate-entry settings and recruitment channel are `unknown`; (3) thesis formatting rules are unknown, APA 7 is a placeholder; (4) three figures for you to recompute are at the end; (5) whether the anonymised data may be shared is `unknown`; (6) the 10-point rule for "about as common" is my house rule (`assumed`); (7) the second-coder check of the open answers is yours.
+> **AI draft notes (owner removes this box before submission).** Reworked by the AI tool on 2026-12-24 from `work/sources/anonymised/survey-mentees-2026-12.csv`, using the owner's survey skill and the report pattern of published surveys (Stack Overflow, JetBrains and ADPList report pages; see the [source library](../literature/index.md)). New parts: headlines, "About this survey", group comparisons and segments (`work/survey/scripts/analyse.py`), coded open answers ([coding.md](coding.md), one coder), hypothesis checks and [full tables](tables.md) with every question word for word. The earlier text of 2026-12-20 is in git history. Status is back to `draft`: you set Done again after you check it. Open: (1) the Qualtrics export of the live questionnaire (Q4 options differ from `questionnaire.md`); (2) ethics confirmation, pilot, duplicate-entry settings and recruitment channel are `unknown`; (3) thesis formatting rules are unknown, APA 7 is a placeholder; (4) three figures for you to recompute are at the end; (5) whether the anonymised data may be shared is `unknown`; (6) the 10-point rule for "about as common" is my house rule (`assumed`); (7) the second-coder check of the open answers is yours.
 
 # Mentee survey report
 
@@ -116,7 +116,7 @@ What the survey can and cannot say for each question it serves. Nothing here mar
 ### 4.2 What makes finding a mentor hard
 **Doubt about mentor quality (57 of 105) and price (47 of 105) lead; 31 do not know where to look and 29 find it awkward to ask.**
 
-![Bar chart of difficulties in finding a mentor, n = 105: not sure about quality 57, price 47, do not know where to look 31, awkward to ask 29, lack of time 26, nothing 5](chart-difficulties.svg)
+![Bar chart of difficulties in finding a mentor, n = 105: not sure about quality 57, price 47, do not know where to look 31, awkward to ask 29, lack of time 26, nothing 5](assets/chart-difficulties.svg)
 
 **Table 4. Difficulties in finding a mentor (Q13, select all that apply)** (n = 105; asked of people who had or looked for a mentor; percent of respondents)
 
@@ -158,7 +158,7 @@ What the survey can and cannot say for each question it serves. Nothing here mar
 ### 4.4 Trust in a mentor without a teaching qualification
 **Verified identity (88 of 121), reviews (86) and work examples (82) are rated 4 or 5 most often; showing the mentor's employer is rated lowest (61).**
 
-![Bar chart of trust signs rated 4 or 5, n = 121: identity verified 88, reviews 86, work examples 82, platform check 78, trial session 74, employer shown 61](chart-trust.svg)
+![Bar chart of trust signs rated 4 or 5, n = 121: identity verified 88, reviews 86, work examples 82, platform check 78, trial session 74, employer shown 61](assets/chart-trust.svg)
 
 **Table 6. Signs that make respondents trust a mentor with real experience but no teaching qualification, rated 4 or 5 (Q23)** (n = 121 for each item)
 
@@ -188,7 +188,7 @@ What the survey can and cannot say for each question it serves. Nothing here mar
 | Answer a short questionnaire and get suggestions | 19 | 16% |
 | Get suggestions from AI | 17 | 14% |
 
-![Bar chart of willingness to pay, n = 121: yes 59, only if no free option 49, no 13](chart-paying.svg)
+![Bar chart of willingness to pay, n = 121: yes 59, only if no free option 49, no 13](assets/chart-paying.svg)
 
 **Table 8. Would you pay for a mentor? (Q26, stated intent)** (n = 121)
 
@@ -362,7 +362,7 @@ This section follows the disclosure items of the AAPOR disclosure standards (Ame
 The export had 135 responses and 12 stopped early. The analysed file has 123 rows: the 121 usable responses plus S017 and S121, which are excluded from every count in this report, so n is at most 121. Completion rate, as defined by CHERRIES (Eysenbach, 2004): finished divided by those who agreed, 121 of 133 (91%, n = 133). View and participation rates are `unknown`: unique visitors are not in the export. No response was removed for speed, duration or similar answers (other published surveys do remove such rows, for example JetBrains for too-fast and straight-lined responses; I flagged them below and kept their closed answers). No data were imputed and no weights were used (AAPOR, n.d.): every figure is an unweighted count.
 
 ### 10.3 Analysis
-Closed questions were counted with `work/survey/summarise.py` and compared across groups with `work/survey/analyse.py`; both run self-checks against known totals, and `check-report.py` compares the tables in sections 5 and 6 with the script. Open answers were coded once by one coder in [coding.md](coding.md), checked by `work/survey/check-coding.py` for verbatim quotes and counts. Percentages are shares of the people who answered that question. No significance tests and no margins of error are reported (AAPOR, 2012); group differences are described as leads using a 10-point rule that is my own and not from a source. Answers in Vietnamese were read in the original. No source on coding open-ended answers was opened, so the method is stated and not defended with a citation.
+Closed questions were counted with `work/survey/scripts/summarise.py` and compared across groups with `work/survey/scripts/analyse.py`; both run self-checks against known totals, and `check-report.py` compares the tables in sections 5 and 6 with the script. Open answers were coded once by one coder in [coding.md](coding.md), checked by `work/survey/scripts/check-coding.py` for verbatim quotes and counts. Percentages are shares of the people who answered that question. No significance tests and no margins of error are reported (AAPOR, 2012); group differences are described as leads using a 10-point rule that is my own and not from a source. Answers in Vietnamese were read in the original. No source on coding open-ended answers was opened, so the method is stated and not defended with a citation.
 
 ### 10.4 Use of AI tools
 In line with AAPOR's item on disclosing the use of artificial intelligence (AAPOR, n.d.): the AI tool Claude wrote the counting and comparison scripts, ran them, coded the open answers and drafted this report. The owner checks three figures against the export (see the end of this report), is asked to recode 15 open answers, and is responsible for the final text.
@@ -411,7 +411,7 @@ Stack Overflow. (2024, 2025). *Methodology: Stack Overflow Developer Survey*. ht
 
 ## Appendices
 - **Appendix A:** the questionnaire with its routing: [questionnaire.md](questionnaire.md), version 2 (to be replaced by the Qualtrics export, see the draft notes).
-- **Appendix B:** every question word for word with counts, and all group comparisons: [tables.md](tables.md). Percentages per question: [results.md](results.md). Coded open answers: [coding.md](coding.md).
+- **Appendix B:** every question word for word with counts and percentages, and all group comparisons: [tables.md](tables.md). Coded open answers: [coding.md](coding.md).
 - **Appendix C:** the survey announcements: [posts.md](posts.md).
 
 ## Owner check

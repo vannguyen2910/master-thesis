@@ -10,9 +10,9 @@ supports:
 ---
 *Discover, step 1.5. AI draft of 2026-12-24 for the owner to check. The figures come from the [survey report](report.md), which names the research questions they serve. This page adds no new findings.*
 
-![Defence slide: 54% are not sure about mentor quality (57 of 105), 76% rate teaching style as important (92 of 121), 40% would pay only if there were no free option (49 of 121), each with what the design should do](defence-slide.svg)
+![Defence slide: 54% are not sure about mentor quality (57 of 105), 76% rate teaching style as important (92 of 121), 40% would pay only if there were no free option (49 of 121), each with what the design should do](assets/defence-slide.svg)
 
-Files for the deck: [PDF](defence-slide.pdf) (sharp at any size) and [PNG](defence-slide.png) (3200 x 1800).
+Files for the deck: [PDF](assets/defence-slide.pdf) (sharp at any size) and [PNG](assets/defence-slide.png) (3200 x 1800).
 
 ## Speaker notes
 About one minute (`assumed`).
@@ -32,4 +32,4 @@ About one minute (`assumed`).
 | Will people really pay? | The survey shows what people say. People who have had a paid mentor say yes more often (40 of 66, against 19 of 55). Real behaviour still needs a test. |
 
 ## Updating the slide
-The slide is drawn from the survey data by `work/survey/defence_slide.py`. If the data changes, run it, then export the PNG and PDF again from the SVG. `python3 work/survey/defence_slide.py --check` tells whether the SVG is current; it does not check the PNG or PDF.
+The slide is drawn from the survey data by `work/survey/scripts/defence_slide.py`. If the data changes, run it, then export the PNG and PDF again from the SVG. `python3 work/survey/scripts/defence_slide.py --check` tells whether the SVG is current; it does not check the PNG or PDF.

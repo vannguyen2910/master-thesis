@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Anonymise a Qualtrics CSV export. The OWNER runs this, not the AI tool.
 
-    python3 work/survey/anonymise.py "<raw.csv>" work/sources/anonymised/survey-mentees-2026-12.csv
+    python3 work/survey/scripts/anonymise.py "<raw.csv>" work/sources/anonymised/survey-mentees-2026-12.csv
 
 Keeps only finished, non-preview responses. Replaces ResponseId with S001... Drops the
 question-text and import-id header rows (questions are in questionnaire.md) and the two

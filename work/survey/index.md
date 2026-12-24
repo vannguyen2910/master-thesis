@@ -3,7 +3,7 @@ type: "survey-results"
 title: "Mentee survey"
 stage: "Discover"
 status: "done"
-summary: "Step 1.5: an anonymous worldwide survey of mentees that backs up the mentor and mentee interviews. Plan, questionnaire and, later, results are in this folder."
+summary: "Step 1.5: an anonymous worldwide survey of mentees that backs up the mentor and mentee interviews. Plan, questionnaire, results and report are in this folder."
 takeaways:
   - "Mentees only, open worldwide, aim for 100+ responses as a soft target, about 7 minutes (a guess), 29 questions. Q11 and Q12 feed the competitor list (1.3); the learning-behaviour and journey questions feed personas (2.1) and the journey map (2.3). English questionnaire drafted; a Vietnamese version is not requested for now."
   - "Mentors are covered by their own interviews (1.4), not by this survey."
@@ -30,8 +30,8 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Plan | Draft | [Survey plan](plan.md) |
 | Questionnaire (English), version 2 | Draft, untested | [Questionnaire](questionnaire.md), [Qualtrics import file](qualtrics-import.txt) |
 | Ethics confirmation (no review needed) | Open: owner says not needed, no written source yet | Plan, open items |
-| Qualtrics setup (personal free account) | Built and previewed on 2026-11-12 as the draft project "Thesis 1.5 Mentee survey v2, 2026-11". All three paths, the consent exit, required answers, the paying logic and the number-only amount behaved as intended in Qualtrics' preview. Still open: the contact email in the consent text, and the thank-you message with the interview link (the form does not exist yet). Not published. An older "Mentee survey" project from an earlier import is still in the account | [Pilot and launch](launch.md), part 3 |
-| Pilot with 3 to 5 people | Not started, proposed 16 to 18 Nov | [Pilot and launch](launch.md) |
+| Qualtrics setup (personal free account) | Built and previewed on 2026-11-12 as the draft project "Thesis 1.5 Mentee survey v2, 2026-11". All three paths, the consent exit, required answers, the paying logic and the number-only amount behaved as intended in Qualtrics' preview. Still open: the contact email in the consent text, and the thank-you message with the interview link (the form does not exist yet). Published since: first response 2026-11-13. An older "Mentee survey" project from an earlier import is still in the account | [Pilot and launch](launch.md), part 3 |
+| Pilot with 3 to 5 people | Not logged (`unknown`); owner to confirm whether it ran | [Pilot and launch](launch.md) |
 | Launch and close | Launched; first response 2026-11-13, latest export 2026-12-22: 123 completed, 121 usable (target of 100 reached). Distribution plan in | [Pilot and launch](launch.md), part 4 |
 | Link and community posts | Link given by the owner on 2026-11-22; posts drafted in English and Vietnamese | [Link and posts](posts.md) |
 | Cleaning and analysis | First counts done 2026-12-20 | [Survey results](results.md) |
@@ -39,13 +39,17 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Defence slide | One-page summary with speaker notes, 2026-12-24 (AI draft) | [Defence slide](defence-slide.md) |
 
 ## Output
-Fill this when responses are in. One row per question, with the number of responses and the percentage, kept with the final n.
+123 completed responses, 121 usable. 60 of 121 live in Vietnam; the country question has 28 different answers.
 
-| Question | Answer (n, %) | What it suggests | Limit |
-|---|---|---|---|
-|  |  |  |  |
+| You want | Open |
+|---|---|
+| The findings for the thesis | [Survey report](report.md) |
+| One slide with speaker notes | [Defence slide](defence-slide.md) |
+| Sample, data quality and limits | [Survey results](results.md) |
+| The count for one question | [Full tables](tables.md) |
+| Open answers, coded | [Coded open answers](coding.md) |
 
-Total responses (n): 123 completed, 121 usable. Countries: 28 values, Vietnam 60. Full tables and open answers are in [Survey results](results.md); this table is not repeated here.
+Charts and slide files are in `assets/`. The scripts that count the data and check the report are in `scripts/`; run them from the project folder.
 
 ## Source and limits
 Plan and questionnaire are my drafts from the owner's answers, with no external source for the questions. Results are in the [survey report](report.md); this card holds no findings.

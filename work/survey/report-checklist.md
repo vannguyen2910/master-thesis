@@ -49,7 +49,7 @@ Status: `ready` = I can write it from files in the project; `partial` = some of 
 | 21 | The owner recomputes three figures from the export | House | Owner check box | owner |
 
 ## Audit of report.md (2026-12-20, section numbers updated 2026-12-24)
-All 21 rows are addressed in the report. Rows marked `partial` or `owner` in the table above are listed as `unknown` in section 10 or 11 of the report (method table in 10.1, exclusions in 10.2): 4 (channel), 9 (S017 and flags), 12 (ethics), 13 (pilot), 14 (screens, randomisation), 15 (view and participation rates), 16 (duplicates). Row 11 is covered in section 10.4. Checks: `python3 work/survey/check-report.py` gives `report ok`; `python3 work/survey/summarise.py --check` gives `check ok`.
+All 21 rows are addressed in the report. Rows marked `partial` or `owner` in the table above are listed as `unknown` in section 10 or 11 of the report (method table in 10.1, exclusions in 10.2): 4 (channel), 9 (S017 and flags), 12 (ethics), 13 (pilot), 14 (screens, randomisation), 15 (view and participation rates), 16 (duplicates). Row 11 is covered in section 10.4. Checks: `python3 work/survey/scripts/check-report.py` gives `report ok`; `python3 work/survey/scripts/summarise.py --check` gives `check ok`.
 
 ## Where sources disagree or say nothing
 - AAPOR asks for sampling-error reporting for probability samples only (A8) and says valid margins of error cannot be built for opt-in surveys (MOE); CHERRIES asks only that self-selection and statistical correction be described. All three agree on stating that the sample is non-probability.

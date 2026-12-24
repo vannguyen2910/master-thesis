@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Build the one-page defence slide (16:9 SVG) from the survey data.
 
-    python3 work/survey/defence_slide.py          # write defence-slide.svg
-    python3 work/survey/defence_slide.py --check  # exit 1 if the file no longer matches the data
+    python3 work/survey/scripts/defence_slide.py          # write defence-slide.svg
+    python3 work/survey/scripts/defence_slide.py --check  # exit 1 if the file no longer matches the data
 """
 import html, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analyse as A
 S = A.S
-OUT = "work/survey/defence-slide.svg"
+OUT = "work/survey/assets/defence-slide.svg"
 INK, MUTED, KEY, GREY, TINT = "#1c252e", "#4f5b66", "#007867", "#8a96a3", "#eaf5f2"
 W, X0, GAP = 466, 60, 41
 

@@ -23,7 +23,7 @@ need = ["## 1 Headlines", "About this survey", "Answers to the research question
         "Coded open answers", "Hypothesis checks", "Design implications", "135 responses", "12 stopped early", "S017", "S121", "unweighted", "121"]
 missing = [t for t in need if t not in body]
 # generated tables must match the script, so the report cannot drift from the data
-sys.path.insert(0, "work/survey")
+sys.path.insert(0, "work/survey/scripts")
 import analyse
 rows = analyse.S.load()
 for block in (analyse.gaps(rows), analyse.stratified(rows), analyse.seg_md(rows)):
@@ -35,10 +35,10 @@ missing += ["key number " + k for k in analyse.key_numbers(rows) if k not in bod
 missing += [t for t in ("### Key numbers", "### Handle with care", "How these were chosen") if t not in body]
 for name, svg in analyse.charts(rows).items():
     try:
-        ok = open("work/survey/" + name, encoding="utf-8").read() == svg
+        ok = open("work/survey/assets/" + name, encoding="utf-8").read() == svg
     except FileNotFoundError:
         ok = False
-    if not ok or "](%s)" % name not in body:
+    if not ok or "](assets/%s)" % name not in body:
         missing.append(name + " missing, out of date or not in the report: run analyse.py --charts")
 if re.search(r'status:\s*"verified"', s):
     bad.append((0, "status verified"))
