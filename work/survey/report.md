@@ -13,8 +13,6 @@ takeaways:
 supports:
   - "[[E1]]"
 ---
-> **AI draft notes (owner removes this box before submission).** Reworked by the AI tool on 2026-12-24 from `work/sources/anonymised/survey-mentees-2026-12.csv`, using the owner's survey skill and the report pattern of published surveys (Stack Overflow, JetBrains and ADPList report pages; see the [source library](../literature/index.md)). New parts: headlines, "About this survey", group comparisons and segments (`work/survey/scripts/analyse.py`), coded open answers ([coding.md](coding.md), one coder), hypothesis checks and [full tables](tables.md) with every question word for word. The earlier text of 2026-12-20 is in git history. Status is back to `draft`: you set Done again after you check it. Open: (1) the Qualtrics export of the live questionnaire (Q4 options differ from `questionnaire.md`); (2) ethics confirmation, pilot, duplicate-entry settings and recruitment channel are `unknown`; (3) thesis formatting rules are unknown, APA 7 is a placeholder; (4) three figures for you to recompute are at the end; (5) whether the anonymised data may be shared is `unknown`; (6) the 10-point rule for "about as common" is my house rule (`assumed`); (7) the second-coder check of the open answers is yours.
-
 # Mentee survey report
 
 *Discover, step 1.5. Questions served: themes T2, T3 and T7, listed once in [Survey](index.md); this report also gives context for T1.1 and T5.1 (see [Research questions](../research-questions.md)). It restates counts and compares groups; it does not answer any research question. Marking a question as answered is the owner's step.*
@@ -410,7 +408,7 @@ Pew Research Center. (2021, May 26). *Writing survey questions*. https://www.pew
 Stack Overflow. (2024, 2025). *Methodology: Stack Overflow Developer Survey*. https://survey.stackoverflow.co/2025/methodology/
 
 ## Appendices
-- **Appendix A:** the questionnaire with its routing: [questionnaire.md](questionnaire.md), version 2 (to be replaced by the Qualtrics export, see the draft notes).
+- **Appendix A:** the questionnaire with its routing: [questionnaire.md](questionnaire.md), version 2 (to be replaced by the Qualtrics export of the questionnaire as it ran: the Q4 options differ, and Q19 and Q25 are not in the response export).
 - **Appendix B:** every question word for word with counts and percentages, and all group comparisons: [tables.md](tables.md). Coded open answers: [coding.md](coding.md).
 - **Appendix C:** the survey announcements: [posts.md](posts.md).
 
