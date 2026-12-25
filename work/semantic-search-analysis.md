@@ -25,7 +25,15 @@ If a service lets people search or filter for a mentor, it assumes they name the
 - **No embedding model was run.** The groups come from reading, because the sample is too small for software to lead (see Method note).
 
 ### Would a keyword find the need?
+Figure 1 shows which open answers an English search word finds. Practical needs are found most reliably, and no Vietnamese answer is found.
+
+**Figure 1**
+
+*Open Survey Answers Found by an English Search Word, by Need and Language*
+
 ![Dot chart of nine needs, one dot per answer: English keywords find most English answers, such as price 6 of 6, fewer for patient and safe to ask, 3 of 5, and none of the Vietnamese answers](discover-figures/2-keywords-and-needs.svg)
+
+*Note.* Each dot is one answer that names the need. Answers come from Q21 and Q29 of the mentee survey for this thesis (43 answers each), and one answer can name several needs. Search words were chosen after reading the answers. Groups are too small to read as rates.
 
 The same counts as a table:
 

@@ -19,7 +19,15 @@ Interviews tell you how mentors describe their work. Contextual inquiry shows th
 
 ## Content
 ### What observation studies show
+Figure 1 shows which parts of a mentoring session the studies read so far cover.
+
+**Figure 1**
+
+*Observation Evidence Across the Stages of a Mentoring Session*
+
 ![Four stages of a mentoring session: during the session and checking understanding have observation figures, while before the session and between sessions have no observation study found](discover-figures/3-session-evidence-gaps.svg)
+
+*Note.* Figures for the two middle stages are from Graesser et al. (1995), who studied 13 tutors in the United States, in person. "No study found" refers to the limited search for this thesis and does not mean that none exists. The four stages are the author's own grouping.
 
 | Observed | Source and setting | How far it carries (`inferred`) |
 |---|---|---|

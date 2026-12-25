@@ -19,9 +19,15 @@ The survey records what people say. This card collects what people were seen to 
 
 ## Content
 ### What the behaviour shows
+Figure 1 sets what learners on one tutoring platform said against what its logs recorded.
+
+**Figure 1**
+
+*Stated Preference for a Fixed Tutor and Observed Fixed Tutorship on an Online Tutoring Platform*
+
 ![Paired bars from one tutoring platform: 66% of surveyed learners (340 of 519) say they prefer a fixed tutor, while 16% of 15,959 learners in the platform logs keep one](discover-figures/1-say-and-do.svg)
 
-*Two different samples from the same study (Xia et al., 2022), so read it as a contrast, not a measured gap.*
+*Note.* Data from Xia et al. (2022), on the English tutoring platform Ringle. The survey respondents (340 of 519 preferred a fixed tutor) and the learners in the logs are different samples, so the bars show a contrast, not a measured gap.
 
 | Theme | Observed | Setting | How far it carries (`inferred`) |
 |---|---|---|---|

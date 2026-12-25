@@ -1,16 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 246" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Paired bars. 66 percent of surveyed learners (340 of 519) say they prefer a fixed tutor; 16 percent of the 15,959 learners in the platform logs actually keep one.">
-<rect width="800" height="246" fill="#fff"/>
-<text x="16" y="28" font-size="18" fill="#1c252e" font-weight="700">Learners say they want one tutor. Few keep one.</text>
-<text x="16" y="50" font-size="13" fill="#5a6772">Fixed tutor: what learners said, next to what the platform recorded.</text>
-<text x="240" y="95" font-size="13.5" fill="#1c252e" font-weight="700" text-anchor="end">Say they prefer a fixed tutor</text>
-<path d="M250 78 h286.4 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-286.4 z" fill="#8a96a3"/>
-<text x="548.4" y="95" font-size="15" fill="#1c252e" font-weight="700">66%</text>
-<text x="256" y="120" font-size="12.5" fill="#5a6772">340 of 519 surveyed learners</text>
-<text x="240" y="159" font-size="13.5" fill="#1c252e" font-weight="700" text-anchor="end">Actually keep a fixed tutor</text>
-<path d="M250 142 h66.4 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-66.4 z" fill="#007867"/>
-<text x="328.4" y="159" font-size="15" fill="#1c252e" font-weight="700">16%</text>
-<text x="256" y="184" font-size="12.5" fill="#5a6772">of 15,959 learners in the platform logs</text>
-<line x1="250" y1="70" x2="250" y2="190" stroke="#c4cdd5"/>
-<text x="16" y="215" font-size="12" fill="#5a6772">Two different samples from one study, so this is a contrast, not a measured gap.</text>
-<text x="16" y="232" font-size="12" fill="#5a6772">Source: Xia et al. (2022), Ringle, online English tutoring.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Bar chart: 66 percent of 519 surveyed learners prefer a fixed tutor; 16 percent of 15,959 learners in the platform logs keep one.">
+<rect width="640" height="176" fill="#fff"/>
+<line x1="210.0" y1="12" x2="210.0" y2="128" stroke="#c4cdd5" stroke-width="1"/>
+<text x="210.0" y="146" font-size="12" fill="#4b5762" text-anchor="middle">0</text>
+<line x1="305.0" y1="12" x2="305.0" y2="128" stroke="#c4cdd5" stroke-width="1"/>
+<text x="305.0" y="146" font-size="12" fill="#4b5762" text-anchor="middle">25</text>
+<line x1="400.0" y1="12" x2="400.0" y2="128" stroke="#c4cdd5" stroke-width="1"/>
+<text x="400.0" y="146" font-size="12" fill="#4b5762" text-anchor="middle">50</text>
+<line x1="495.0" y1="12" x2="495.0" y2="128" stroke="#c4cdd5" stroke-width="1"/>
+<text x="495.0" y="146" font-size="12" fill="#4b5762" text-anchor="middle">75</text>
+<line x1="590.0" y1="12" x2="590.0" y2="128" stroke="#c4cdd5" stroke-width="1"/>
+<text x="590.0" y="146" font-size="12" fill="#4b5762" text-anchor="middle">100</text>
+<text x="400.0" y="168" font-size="12.5" fill="#1c252e" text-anchor="middle">Learners (%)</text>
+<text x="198" y="38" font-size="13" fill="#1c252e" font-weight="700" text-anchor="end">Prefer a fixed tutor</text>
+<text x="198" y="55" font-size="12" fill="#4b5762" text-anchor="end">Survey, n = 519</text>
+<path d="M210 26 h246.8 a4 4 0 0 1 4 4 v20 a4 4 0 0 1 -4 4 h-246.8 z" fill="#6b7785"/>
+<rect x="465.8" y="30" width="34" height="20" fill="#fff"/>
+<text x="468.8" y="45" font-size="14" fill="#1c252e" font-weight="700">66%</text>
+<text x="198" y="96" font-size="13" fill="#1c252e" font-weight="700" text-anchor="end">Keep a fixed tutor</text>
+<text x="198" y="113" font-size="12" fill="#4b5762" text-anchor="end">Platform logs, n = 15,959</text>
+<path d="M210 84 h56.8 a4 4 0 0 1 4 4 v20 a4 4 0 0 1 -4 4 h-56.8 z" fill="#007867"/>
+<rect x="275.8" y="88" width="34" height="20" fill="#fff"/>
+<text x="278.8" y="103" font-size="14" fill="#1c252e" font-weight="700">16%</text>
+<line x1="210" y1="12" x2="210" y2="128" stroke="#6b7785" stroke-width="1.5"/>
 </svg>

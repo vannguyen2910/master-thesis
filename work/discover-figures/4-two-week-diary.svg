@@ -1,32 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 266" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Timeline of the proposed two-week diary: a 20-minute start call, a diary entry after session 1, a check-in at the end of week 1, an entry after session 2, a check-in at the end of week 2, and a 30-minute end interview.">
-<rect width="800" height="266" fill="#fff"/>
-<text x="16" y="28" font-size="18" fill="#1c252e" font-weight="700">What a diary participant does over two weeks</text>
-<text x="16" y="50" font-size="13" fill="#5a6772">Proposed two-week version. Fieldwork not run.</text>
-<line x1="70" y1="122" x2="738" y2="122" stroke="#c4cdd5" stroke-width="2"/>
-<rect x="62" y="114" width="16" height="16" rx="2" fill="#1c252e"/>
-<text x="70" y="86" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">Start call</text>
-<text x="70" y="102" font-size="12" fill="#5a6772" text-anchor="middle">20 min</text>
-<circle cx="236" cy="122" r="8" fill="#007867" stroke="#007867" stroke-width="2.5"/>
-<text x="236" y="152" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">Session 1</text>
-<text x="236" y="169" font-size="12" fill="#5a6772" text-anchor="middle">Entry the same day</text>
-<circle cx="400" cy="122" r="8" fill="#fff" stroke="#007867" stroke-width="2.5"/>
-<text x="400" y="152" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">End of week 1</text>
-<text x="400" y="169" font-size="12" fill="#5a6772" text-anchor="middle">Short check-in</text>
-<circle cx="536" cy="122" r="8" fill="#007867" stroke="#007867" stroke-width="2.5"/>
-<text x="536" y="152" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">Session 2</text>
-<text x="536" y="169" font-size="12" fill="#5a6772" text-anchor="middle">Entry the same day</text>
-<circle cx="652" cy="122" r="8" fill="#fff" stroke="#007867" stroke-width="2.5"/>
-<text x="652" y="152" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">End of week 2</text>
-<text x="652" y="169" font-size="12" fill="#5a6772" text-anchor="middle">Short check-in</text>
-<rect x="730" y="114" width="16" height="16" rx="2" fill="#1c252e"/>
-<text x="738" y="86" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">End interview</text>
-<text x="738" y="102" font-size="12" fill="#5a6772" text-anchor="middle">30 min</text>
-<circle cx="24" cy="204" r="6" fill="#007867"/>
-<text x="36" y="208" font-size="12.5" fill="#5a6772">diary entry after a session, 5 to 10 min</text>
-<circle cx="296" cy="204" r="5.5" fill="#fff" stroke="#007867" stroke-width="2"/>
-<text x="308" y="208" font-size="12.5" fill="#5a6772">weekly check-in</text>
-<rect x="424" y="198" width="12" height="12" rx="2" fill="#1c252e"/>
-<text x="442" y="208" font-size="12.5" fill="#5a6772">call with the researcher</text>
-<text x="16" y="235" font-size="12" fill="#5a6772">A plan, not results. Session days are examples: each pair keeps its own rhythm.</text>
-<text x="16" y="252" font-size="12" fill="#5a6772">Shows what happens between sessions, not whether better fit makes a relationship last.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 152" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Timeline: a 20-minute start call, a diary entry after session 1, a check-in at the end of week 1, an entry after session 2, a check-in at the end of week 2, and a 30-minute end interview.">
+<rect width="640" height="152" fill="#fff"/>
+<line x1="44" y1="62" x2="590" y2="62" stroke="#c4cdd5" stroke-width="2"/>
+<rect x="37" y="55" width="14" height="14" rx="2" fill="#1c252e"/>
+<text x="44" y="28" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">Start call</text>
+<text x="44" y="44" font-size="12" fill="#4b5762" text-anchor="middle">20 min</text>
+<circle cx="168" cy="62" r="7.5" fill="#007867" stroke="#007867" stroke-width="2.2"/>
+<text x="168" y="90" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">Session 1</text>
+<text x="168" y="106" font-size="12" fill="#4b5762" text-anchor="middle">Entry the same day</text>
+<circle cx="288" cy="62" r="7.5" fill="#fff" stroke="#007867" stroke-width="2.2"/>
+<text x="288" y="90" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">End of week 1</text>
+<text x="288" y="106" font-size="12" fill="#4b5762" text-anchor="middle">Short check-in</text>
+<circle cx="402" cy="62" r="7.5" fill="#007867" stroke="#007867" stroke-width="2.2"/>
+<text x="402" y="90" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">Session 2</text>
+<text x="402" y="106" font-size="12" fill="#4b5762" text-anchor="middle">Entry the same day</text>
+<circle cx="512" cy="62" r="7.5" fill="#fff" stroke="#007867" stroke-width="2.2"/>
+<text x="512" y="90" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">End of week 2</text>
+<text x="512" y="106" font-size="12" fill="#4b5762" text-anchor="middle">Short check-in</text>
+<rect x="583" y="55" width="14" height="14" rx="2" fill="#1c252e"/>
+<text x="590" y="28" font-size="13" fill="#1c252e" font-weight="700" text-anchor="middle">End interview</text>
+<text x="590" y="44" font-size="12" fill="#4b5762" text-anchor="middle">30 min</text>
+<circle cx="12" cy="136" r="5.5" fill="#007867"/>
+<text x="23" y="140" font-size="12.5" fill="#1c252e">Diary Entry After a Session</text>
+<circle cx="222" cy="136" r="5" fill="#fff" stroke="#007867" stroke-width="2"/>
+<text x="233" y="140" font-size="12.5" fill="#1c252e">Weekly Check-In</text>
+<rect x="354" y="130" width="12" height="12" rx="2" fill="#1c252e"/>
+<text x="372" y="140" font-size="12.5" fill="#1c252e">Call With the Researcher</text>
 </svg>

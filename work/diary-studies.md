@@ -37,7 +37,15 @@ The two adult studies found point in different directions.
 This matters for [H3](../insights/hypotheses/H3.md), which rests on matching expectations before the first payment. The diary should therefore ask about effort as well as fit.
 
 ### Plan to run (proposal, not a published protocol)
+Figure 1 shows the proposed two-week version.
+
+**Figure 1**
+
+*Proposed Schedule for the Two-Week Diary Study*
+
 ![Timeline of the proposed two-week diary: start call, an entry after each of two sessions, a check-in at the end of each week, and an end interview](discover-figures/4-two-week-diary.svg)
+
+*Note.* Planned procedure; the study has not been run. The days on which sessions fall are examples, because each pair keeps its own rhythm. Each diary entry should take no more than 10 minutes.
 
 | Choice | Two-week version (recommended) | Full version |
 |---|---|---|
