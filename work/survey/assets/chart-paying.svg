@@ -1,14 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 184" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Would you pay for a mentor?. Yes 59 of 121; Only if there were no free option 49 of 121; No, I would not pay 13 of 121.">
-<rect width="800" height="184" fill="#fff"/>
-<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">Would you pay for a mentor?</text>
-<text x="16" y="50" font-size="13" fill="#5a6772">Q26, stated intent. Percent of 121.</text>
-<text x="320" y="89" font-size="13.5" text-anchor="end" fill="#5a6772">Yes</text>
-<path d="M330 74 h156.9 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-156.9 z" fill="#8a96a3"/>
-<text x="498.9" y="89" font-size="13.5" fill="#5a6772">59 (49%)</text>
-<text x="320" y="123" font-size="13.5" text-anchor="end" font-weight="700" fill="#1c252e">Only if there were no free option</text>
-<path d="M330 108 h129.6 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-129.6 z" fill="#007867"/>
-<text x="471.6" y="123" font-size="13.5" font-weight="700" fill="#1c252e">49 (40%)</text>
-<text x="320" y="157" font-size="13.5" text-anchor="end" fill="#5a6772">No, I would not pay</text>
-<path d="M330 142 h31.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-31.5 z" fill="#8a96a3"/>
-<text x="373.5" y="157" font-size="13.5" fill="#5a6772">13 (11%)</text>
-<line x1="330" y1="68" x2="330" y2="174" stroke="#c4cdd5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 434" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Would people pay, and what does a free option change?. Only if there were no free option, then I would not pay 12 of 49; Only if there were no free option, then I would pay less 23 of 49; Only if there were no free option, then I would pay the same 14 of 49; Yes, then I would not pay 8 of 59; Yes, then I would pay less 21 of 59; Yes, then I would pay the same 30 of 59.">
+<rect x="0.0" y="0.0" width="760.0" height="434.0" rx="0" fill="#fff"/>
+<text x="12.0" y="26.0" font-size="19" fill="#1c252e" font-weight="700" text-anchor="start">Would people pay, and what does a free option change?</text>
+<text x="12.0" y="50.0" font-size="14.5" fill="#4b5762" text-anchor="start">Q26, then Q28. Stated intent, 121 people; the second question went to 108.</text>
+<text x="238.0" y="82.0" font-size="14.5" fill="#4b5762" text-anchor="end">Would you pay?</text>
+<text x="520.0" y="82.0" font-size="14.5" fill="#4b5762" text-anchor="start">And if a free option existed?</text>
+<path d="M238 98.0 C379.0 98.0 379.0 106.0 520 106.0 V172.0 C379.0 172.0 379.0 164.0 238 164.0 Z" fill="#e9edf0" stroke="#fff" stroke-width="1.5"/>
+<path d="M238 164.0 C379.0 164.0 379.0 232.8 520 232.8 V279.0 C379.0 279.0 379.0 210.2 238 210.2 Z" fill="#e9edf0" stroke="#fff" stroke-width="1.5"/>
+<path d="M238 210.2 C379.0 210.2 379.0 359.6 520 359.6 V377.2 C379.0 377.2 379.0 227.8 238 227.8 Z" fill="#e9edf0" stroke="#fff" stroke-width="1.5"/>
+<path d="M238 253.8 C379.0 253.8 379.0 172.0 520 172.0 V202.8 C379.0 202.8 379.0 284.6 238 284.6 Z" fill="#b9dcd5" stroke="#fff" stroke-width="1.5"/>
+<path d="M238 284.6 C379.0 284.6 379.0 279.0 520 279.0 V329.6 C379.0 329.6 379.0 335.2 238 335.2 Z" fill="#b9dcd5" stroke="#fff" stroke-width="1.5"/>
+<path d="M238 335.2 C379.0 335.2 379.0 377.2 520 377.2 V403.6 C379.0 403.6 379.0 361.6 238 361.6 Z" fill="#e9edf0" stroke="#fff" stroke-width="1.5"/>
+<text x="250.0" y="136.0" font-size="14.5" fill="#4b5762" text-anchor="start">30</text>
+<text x="250.0" y="192.1" font-size="14.5" fill="#4b5762" text-anchor="start">21</text>
+<text x="250.0" y="224.0" font-size="14.5" fill="#4b5762" text-anchor="start">8</text>
+<text x="250.0" y="274.2" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">14</text>
+<text x="250.0" y="314.9" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">23</text>
+<text x="250.0" y="353.4" font-size="14.5" fill="#4b5762" text-anchor="start">12</text>
+<rect x="226.0" y="98.0" width="12.0" height="129.8" rx="2" fill="#8a96a3"/>
+<text x="214.0" y="159.9" font-size="15" fill="#1c252e" text-anchor="end">Yes</text>
+<text x="214.0" y="177.9" font-size="15" fill="#4b5762" text-anchor="end">59</text>
+<rect x="226.0" y="253.8" width="12.0" height="107.8" rx="2" fill="#007867"/>
+<text x="214.0" y="295.7" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Only if there were</text>
+<text x="214.0" y="313.7" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">no free option</text>
+<text x="214.0" y="331.7" font-size="15" fill="#4b5762" text-anchor="end">49</text>
+<rect x="226.0" y="387.6" width="12.0" height="28.6" rx="2" fill="#8a96a3"/>
+<text x="214.0" y="398.9" font-size="15" fill="#1c252e" text-anchor="end">No</text>
+<text x="214.0" y="416.9" font-size="15" fill="#4b5762" text-anchor="end">13</text>
+<rect x="520.0" y="106.0" width="12.0" height="96.8" rx="2" fill="#8a96a3"/>
+<text x="544.0" y="152.4" font-size="15" fill="#1c252e" text-anchor="start">I would pay the same</text>
+<text x="544.0" y="171.4" font-size="15" fill="#4b5762" text-anchor="start">44 (41%)</text>
+<rect x="520.0" y="232.8" width="12.0" height="96.8" rx="2" fill="#8a96a3"/>
+<text x="544.0" y="279.2" font-size="15" fill="#1c252e" text-anchor="start">I would pay less</text>
+<text x="544.0" y="298.2" font-size="15" fill="#4b5762" text-anchor="start">44 (41%)</text>
+<rect x="520.0" y="359.6" width="12.0" height="44.0" rx="2" fill="#8a96a3"/>
+<text x="544.0" y="379.6" font-size="15" fill="#1c252e" text-anchor="start">I would not pay</text>
+<text x="544.0" y="398.6" font-size="15" fill="#4b5762" text-anchor="start">20 (19%)</text>
+<text x="250.0" y="406.9" font-size="14.5" fill="#4b5762" text-anchor="start">Not asked</text>
+</svg>

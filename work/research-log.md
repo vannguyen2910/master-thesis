@@ -49,7 +49,7 @@ supports: []
 ### 2026-12-25 · 1.5 Survey · Survey report rewritten as findings (AI draft)
 - **Tags:** #global #vietnam #survey
 - **Goal of this session:** Present each insight with its evidence the way the Nielsen Norman Group article on AI in UX does
-- **What I did:** Rewrote the [survey report](survey/report.md) as eight findings, each with a key number, a chart, a quote, a design lead and a caveat. Moved group comparisons, segments and coded answers to appendices. Added six charts and stricter checks to the scripts. Corrected one wrong translation (S081) in [coding](survey/coding.md)
+- **What I did:** Rewrote the [survey report](survey/report.md) as eight findings, each with a key number, a chart, a quote, a design lead and a caveat. Moved group comparisons, segments and coded answers to appendices. Drew twelve figures from the data in different forms (pictograms, an example profile, a flow, dot and split bars) with `charts.py`, and made the checks stricter. Corrected one wrong translation (S081) in [coding](survey/coding.md)
 - **Sources / data used:** `survey-mentees-2026-12.csv` (n = 121); NNg_2026_AIinUXSurvey in [the library](literature/index.md), for structure only
 - **Findings:** No new data. Three claims are worded more carefully: teaching style is not ranked above price (gap just under 10 points), the platform check is close to the top three trust signs, and a questionnaire and AI together draw about as many people as a recommendation
 - **Decisions and why:** The owner approved the outline and the insight style before the rewrite

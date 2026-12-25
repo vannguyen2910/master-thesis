@@ -46,13 +46,14 @@ said = {r["ResponseId"]: " ".join(" ".join(r[q] for q in ("Q7", "Q21", "Q29")).s
 for quote, who in re.findall(r'^> "(.*)" \((S\d{3})', body, re.M):
     if " ".join(quote.split()) not in said.get(who, ""):
         missing.append("quote not verbatim: " + who)
-for name, svg in analyse.charts(rows).items():
+import charts
+for name, svg in charts.charts(rows).items():
     try:
         ok = open("work/survey/assets/" + name, encoding="utf-8").read() == svg
     except FileNotFoundError:
         ok = False
     if not ok or "](assets/%s)" % name not in body:
-        missing.append(name + " missing, out of date or not in the report: run analyse.py --charts")
+        missing.append(name + " missing, out of date or not in the report: run charts.py")
 if re.search(r'status:\s*"verified"', s):
     bad.append((0, "status verified"))
 if bad or missing:

@@ -36,12 +36,16 @@ supports:
 
 *About the numbers:* an anonymous online survey in English, 2026-11-13 to 2026-12-21, with 121 usable responses, 60 of them from Vietnam. It is a self-selected convenience sample, so the results describe this group and not mentees in general. Answers are stated opinions, not behaviour. The survey rarely asked why, so the quotes illustrate a finding and do not explain it. A difference under 10 percentage points is not ranked. Details are in section 12.
 
+![Infographic with four shares: 80% have had a mentor (97 of 121), 54% are not sure about the quality of mentors (57 of 105), 76% rate teaching style as important (92 of 121), 40% would pay only if there were no free option (49 of 121)](assets/chart-glance.svg)
+
+**Figure 1. Four numbers that sum up the survey.** Q10, Q22 and Q26, n = 121; Q13, n = 105.
+
 ## 1 Most respondents have had a mentor, but few found one on a platform
 Four in five respondents (80%, 97 of 121) have had a mentor. Of all 121, 38 had a paid mentor, 31 an unpaid one and 28 both. Eight looked for one and did not find one.
 
-![Bar chart of how respondents found their most recent mentor, n = 97: employer, school or university 34, friends, family or colleagues 18, LinkedIn or another professional network 18, mentoring platform or website 13, online course 7, social media or online community group 6, search engine 1](assets/chart-found.svg)
+![Pictogram of how respondents found their most recent mentor, n = 97: employer, school or university 34, friends, family or colleagues 18, LinkedIn or another professional network 18, mentoring platform or website 13, online course 7, social media or online community group 6, search engine 1](assets/chart-found.svg)
 
-**Figure 1. A third found their mentor through an employer, school or university; only 13% used a mentoring platform.** Q11, n = 97.
+**Figure 2. A third found their mentor through an employer, school or university; only 13% used a mentoring platform.** Q11, n = 97, one figure is one person.
 
 People mostly met their mentor through places and people they already knew. One respondent, whose latest mentor came through an employer, school or university, was asked what would make them try a new mentoring service:
 
@@ -58,13 +62,19 @@ Three in four respondents who had a mentor or looked for one (74%, 78 of 105) na
 
 ![Bar chart of difficulties in finding a mentor, n = 105: not sure about the quality of mentors 57, price 47, do not know where to look 31, awkward to ask 29, lack of time 26, nothing, it is easy 5](assets/chart-difficulties.svg)
 
-**Figure 2. About half were unsure about the quality of mentors, and almost as many named price.** Q13, n = 105, select all that apply.
+**Figure 3. About half were unsure about the quality of mentors, and almost as many named price.** Q13, n = 105, select all that apply.
 
 One respondent who was unsure about quality described their worst experience:
 
 > "The worst experience was when my friend tried to be my study mentor for awhile and gave me really bad advice." (S029)
 
-These difficulties did not make the search a bad experience for most. Of the 97 respondents who had a mentor, 57% (55 of 97) rated how they felt when finding one 4 or 5 of 5, and 12% (12 of 97) rated it 1 or 2 (Q18). This covers only people who did find a mentor.
+These difficulties did not make the search a bad experience for most. Of the 97 respondents who had a mentor, 57% (55 of 97) rated how they felt when finding one 4 or 5 of 5, and 12% (12 of 97) rated it 1 or 2 (Q18). Finding a mentor and making first contact are rated 4 or 5 a little less often (57% and 60%, n = 97) than the first session and carrying on (66% and 68%).
+
+![Diverging bar chart of how people felt at each stage, n = 97. Rated 4 or 5: finding a mentor 55, making first contact 58, the first session 64, carrying on after the first few sessions 66. Rated 1 or 2: 12, 9, 9 and 10](assets/chart-feelings.svg)
+
+**Figure 4. More than half felt positive at every stage; few felt negative.** Q18, n = 97. The four answers "Did not reach this stage" are left out of the bars.
+
+This covers only people who did find a mentor.
 
 **What it means for the design:** let mentees judge a mentor's quality before they pay (`inferred`; insight [F1](../../insights/findings/F1.md)).
 
@@ -73,9 +83,9 @@ These difficulties did not make the search a bad experience for most. Of the 97 
 ## 3 Teaching style is rated important most often, with price, field and experience close behind
 When choosing a mentor, 76% of respondents (92 of 121) rate teaching or coaching style 4 or 5 of 5. No other item in this question is rated as important by more people.
 
-![Bar chart of what is important when choosing a mentor, rated 4 or 5, n = 121: teaching or coaching style 92, price 80, same job or field 79, years of experience 79, reviews 72, free trial session 66, similar background 46](assets/chart-choosing.svg)
+![Dot chart of what is important when choosing a mentor, rated 4 or 5, n = 121: teaching or coaching style 92, price 80, same job or field 79, years of experience 79, reviews 72, free trial session 66, similar background 46](assets/chart-choosing.svg)
 
-**Figure 3. Three in four rate teaching style as important; similar background matters least.** Q22, rated 4 or 5 of 5, n = 121.
+**Figure 5. Three in four rate teaching style as important; similar background matters least.** Q22, rated 4 or 5 of 5, n = 121.
 
 Two respondents described what good and bad teaching looked like to them:
 
@@ -98,9 +108,9 @@ Asked for the main thing they want from a mentor, 26% (31 of 121) choose directi
 ## 4 Verified identity, reviews and work examples lead a close group of trust signs
 Respondents were asked to imagine a mentor with real experience but no teaching qualification. About seven in ten say a verified identity (73%), reviews from other learners (71%) or examples of work (68%) would make them trust this person (n = 121).
 
-![Bar chart of trust signs rated 4 or 5, n = 121: identity verified 88, reviews from other learners 86, examples of work or portfolio 82, platform has checked them 78, a trial session 74, employer or company shown 61](assets/chart-trust.svg)
+![Infographic of an example mentor profile with each trust sign and the share who rated it 4 or 5, n = 121: identity verified 88, reviews from other learners 86, examples of work or portfolio 82, platform has checked them 78, a trial session 74, employer or company shown 61](assets/chart-trust.svg)
 
-**Figure 4. The top three signs are almost level, and a check by the platform is close behind.** Q23, rated 4 or 5 of 5, n = 121.
+**Figure 6. The top three signs are almost level, and a check by the platform is close behind.** Q23, rated 4 or 5 of 5, n = 121. The profile is an illustration, not a design.
 
 Proof also appears when people say in their own words what would make them try a new service: 10 of 43 mention reviews, verification or a track record (Q29). One wrote:
 
@@ -113,9 +123,9 @@ Proof also appears when people say in their own words what would make them try a
 ## 5 Recommendations lead, but no single way to find a mentor wins
 Asked how they would most like to find a mentor on a new service, 29% (35 of 121) choose a recommendation from someone they know. Almost as many, 26% (31 of 121), want a mix of ways.
 
-![Bar chart of the preferred way to find a mentor on a new service, n = 121: recommendation from someone I know 35, a mix of these 31, browse and search profiles 19, short questionnaire with suggestions 19, suggestions from AI 17](assets/chart-ways.svg)
+![One bar split by the preferred way to find a mentor on a new service, n = 121: recommendation from someone I know 35, a mix of these 31, browse and search profiles 19, short questionnaire with suggestions 19, suggestions from AI 17](assets/chart-ways.svg)
 
-**Figure 5. A recommendation is chosen most, but seven in ten choose something else.** Q24, one answer, n = 121.
+**Figure 7. A recommendation is chosen most, but a questionnaire and AI together draw about as many.** Q24, one answer, n = 121.
 
 A questionnaire (19) and AI suggestions (17) each draw fewer people. Together, though, these two forms of matching reach 30% (36 of 121), about as many as a recommendation. The two ideas can also sit side by side. One respondent who prefers a recommendation wrote that this would make them try a new service:
 
@@ -128,9 +138,9 @@ A questionnaire (19) and AI suggestions (17) each draw fewer people. Together, t
 ## 6 Respondents do not agree on one learning format
 No format is chosen by more than three in ten respondents. A mix of one-to-one and group leads with 29% (35 of 121), and three other answers are close behind.
 
-![Bar chart of the preferred way to learn, n = 121: a mix of one-to-one and group 35, it depends on what I want to learn 28, one-to-one mentoring 26, a class or course for a group 26, on my own 6](assets/chart-format.svg)
+![Five grids of 100 squares showing the preferred way to learn, n = 121: a mix of one-to-one and group 35, it depends on what I want to learn 28, one-to-one mentoring 26, a class or course for a group 26, on my own 6](assets/chart-format.svg)
 
-**Figure 6. Four answers are chosen about equally often; very few want to learn alone.** Q6, one answer, n = 121.
+**Figure 8. Four answers are chosen about equally often; very few want to learn alone.** Q6, one answer, n = 121.
 
 Half (50%, 61 of 121) choose a format that includes one-to-one mentoring. This is the one finding where people were asked for a reason. Of the 45 who gave one (Q7), 13 want personal guidance and feedback and 11 want both formats:
 
@@ -145,11 +155,13 @@ Half (50%, 61 of 121) choose a format that includes one-to-one mentoring. This i
 ## 7 Many would pay, but a free option changes the answer
 About half of respondents (49%, 59 of 121) say they would pay for a mentor. Another 40% (49 of 121) would pay only if there were no free option.
 
-![Bar chart of willingness to pay, n = 121: yes 59, only if there were no free option 49, no 13](assets/chart-paying.svg)
+The 108 respondents who did not rule out paying were then asked what they would do if a free service such as ADPList were available. 41% (44 of 108) would pay the same, 41% (44 of 108) would pay less and 19% (20 of 108) would not pay (Q28).
 
-**Figure 7. Four in ten would pay only if there were no free option.** Q26, stated intent, n = 121.
+![Flow chart from the first answer on paying to the second. Yes, 59: pay the same 30, pay less 21, not pay 8. Only if there were no free option, 49: pay the same 14, pay less 23, not pay 12. No, 13: not asked the second question](assets/chart-paying.svg)
 
-The 108 respondents who did not rule out paying were then asked what they would do if a free service such as ADPList were available. 41% (44 of 108) would pay the same, 41% (44 of 108) would pay less and 19% (20 of 108) would not pay (Q28). Price also comes up when people say what would make them try a new service (9 of 43, Q29). In 6 of those 9 answers it stands beside something else, such as quality or reviews:
+**Figure 9. A free option moves people in both groups, and most of those who said "only if there were no free option" would still pay something.** Q26 then Q28, stated intent, n = 121 and n = 108.
+
+Price also comes up when people say what would make them try a new service (9 of 43, Q29). In 6 of those 9 answers it stands beside something else, such as quality or reviews:
 
 > "giá cả và chất lượng" (S079)
 >
@@ -162,14 +174,18 @@ The 108 respondents who did not rule out paying were then asked what they would 
 ### People who have paid before say yes more often
 Among respondents who have had a paid mentor, 61% (40 of 66) say yes to paying, against 35% (19 of 55) of those who have not.
 
-![Bar chart of respondents who answer yes to paying: has had a paid mentor 40 of 66, has not had a paid mentor 19 of 55](assets/chart-paid-before.svg)
+![Two stacked bars on paying. Has had a paid mentor, 66 people: yes 40, only if there were no free option 22, no 4. Has not had a paid mentor, 55 people: yes 19, only if there were no free option 27, no 9](assets/chart-paid-before.svg)
 
-**Figure 8. Six in ten of those who have had a paid mentor would pay, against about a third of the others.** Q26 by Q10, n = 66 and n = 55.
+**Figure 10. Six in ten of those who have had a paid mentor would pay, against about a third of the others.** Q26 by Q10, n = 66 and n = 55.
 
 This does not show that paying once makes people willing to pay again. People who are willing to pay are also more likely to have paid before (insight [F8](../../insights/findings/F8.md)).
 
 ### The higher "yes" in Vietnam may come from who answered
 In Vietnam 57% (34 of 60) say yes, against 41% (25 of 61) elsewhere. Among people who have already had a paid mentor, the two groups are about the same: 25 of 40 in Vietnam and 15 of 26 elsewhere. More respondents in Vietnam have had a paid mentor and are experienced workers, so the difference may not come from the country. All differences are in Appendix D.
+
+![Dot chart of the share who say yes to paying, Vietnam against other countries. Everyone: 34 of 60 against 25 of 61. Has had a paid mentor: 25 of 40 against 15 of 26. Has not had a paid mentor: 9 of 20 against 10 of 35. Experienced workers: 22 of 32 against 11 of 21](assets/chart-vietnam.svg)
+
+**Figure 11. The gap almost closes among people who have had a paid mentor.** Q26 answered "Yes", by country, n = 121. The smallest groups have 20 and 21 people.
 
 **Handle with care.** Three numbers look striking but rest on weak evidence, so they are not used as findings:
 - **Paying the same with a free option:** the gap between Vietnam and elsewhere is 27 points (n = 108), but it comes almost only from people who have not had a paid mentor (12 of 18 against 4 of 28). Among those who have, it is 19 of 40 against 9 of 22.
@@ -179,9 +195,9 @@ In Vietnam 57% (34 of 60) say yes, against 41% (25 of 61) elsewhere. Among peopl
 ## 8 Poor fit is the most named reason mentoring ends before the goal is reached
 Of the 97 respondents who had a mentor, 33% (32 of 97) reached their goal and 21% (20 of 97) are still going. For the other 45, mentoring ended for another reason, and a poor fit is named most (17 of 45).
 
-![Bar chart of how the most recent mentoring ended, n = 97: reached my goal 32, still going 20, not a good fit 17, lack of time 9, price 8, the mentor was not available 7, lost touch 4](assets/chart-ending.svg)
+![Bar split by how the most recent mentoring ended, with the reasons for the last part, n = 97: reached my goal 32, still going 20, not a good fit 17, lack of time 9, price 8, the mentor was not available 7, lost touch 4](assets/chart-ending.svg)
 
-**Figure 9. One in three reached their goal; poor fit is the most common of the other endings.** Q17, n = 97.
+**Figure 12. One in three reached their goal; poor fit is the most common of the other endings.** Q17, n = 97.
 
 One respondent whose mentoring ended because of a poor fit was asked what would make them try a new service:
 

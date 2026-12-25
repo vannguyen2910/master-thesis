@@ -49,7 +49,7 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | The count for one question | [Full tables](tables.md) |
 | Open answers, coded | [Coded open answers](coding.md) |
 
-Charts and slide files are in `assets/`. The scripts that count the data and check the report are in `scripts/`; run them from the project folder.
+Charts and slide files are in `assets/`; `scripts/charts.py` draws the charts of the report. The scripts that count the data and check the report are in `scripts/`; run them from the project folder.
 
 ## Source and limits
 Plan and questionnaire are my drafts from the owner's answers, with no external source for the questions. Results are in the [survey report](report.md); this card holds no findings.

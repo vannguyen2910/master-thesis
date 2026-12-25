@@ -1,26 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="What is important when choosing a mentor. Teaching or coaching style 92 of 121; The price 80 of 121; Same job or field 79 of 121; Years of experience 79 of 121; Reviews from other people 72 of 121; A free trial session 66 of 121; Similar background 46 of 121.">
-<rect width="800" height="320" fill="#fff"/>
-<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">What is important when choosing a mentor</text>
-<text x="16" y="50" font-size="13" fill="#5a6772">Q22, rated 4 or 5 of 5. Percent of 121.</text>
-<text x="320" y="89" font-size="13.5" text-anchor="end" font-weight="700" fill="#1c252e">Teaching or coaching style</text>
-<path d="M330 74 h246.9 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-246.9 z" fill="#007867"/>
-<text x="588.9" y="89" font-size="13.5" font-weight="700" fill="#1c252e">92 (76%)</text>
-<text x="320" y="123" font-size="13.5" text-anchor="end" fill="#5a6772">The price</text>
-<path d="M330 108 h214.2 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-214.2 z" fill="#8a96a3"/>
-<text x="556.2" y="123" font-size="13.5" fill="#5a6772">80 (66%)</text>
-<text x="320" y="157" font-size="13.5" text-anchor="end" fill="#5a6772">Same job or field</text>
-<path d="M330 142 h211.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-211.5 z" fill="#8a96a3"/>
-<text x="553.5" y="157" font-size="13.5" fill="#5a6772">79 (65%)</text>
-<text x="320" y="191" font-size="13.5" text-anchor="end" fill="#5a6772">Years of experience</text>
-<path d="M330 176 h211.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-211.5 z" fill="#8a96a3"/>
-<text x="553.5" y="191" font-size="13.5" fill="#5a6772">79 (65%)</text>
-<text x="320" y="225" font-size="13.5" text-anchor="end" fill="#5a6772">Reviews from other people</text>
-<path d="M330 210 h192.4 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-192.4 z" fill="#8a96a3"/>
-<text x="534.4" y="225" font-size="13.5" fill="#5a6772">72 (60%)</text>
-<text x="320" y="259" font-size="13.5" text-anchor="end" fill="#5a6772">A free trial session</text>
-<path d="M330 244 h176.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-176.0 z" fill="#8a96a3"/>
-<text x="518.0" y="259" font-size="13.5" fill="#5a6772">66 (55%)</text>
-<text x="320" y="293" font-size="13.5" text-anchor="end" fill="#5a6772">Similar background</text>
-<path d="M330 278 h121.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-121.5 z" fill="#8a96a3"/>
-<text x="463.5" y="293" font-size="13.5" fill="#5a6772">46 (38%)</text>
-<line x1="330" y1="68" x2="330" y2="310" stroke="#c4cdd5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 364" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="What is important when choosing a mentor. Teaching or coaching style 92 of 121; The price 80 of 121; Same job or field 79 of 121; Years of experience 79 of 121; Reviews from other people 72 of 121; A free trial session 66 of 121; Similar background 46 of 121.">
+<rect x="0.0" y="0.0" width="760.0" height="364.0" rx="0" fill="#fff"/>
+<text x="12.0" y="26.0" font-size="19" fill="#1c252e" font-weight="700" text-anchor="start">What is important when choosing a mentor</text>
+<text x="12.0" y="50.0" font-size="14.5" fill="#4b5762" text-anchor="start">Q22, rated 4 or 5 of 5. Percent of 121.</text>
+<line x1="262.0" y1="68.0" x2="262.0" y2="330.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="262.0" y="350.0" font-size="14" fill="#4b5762" text-anchor="middle">0%</text>
+<line x1="364.5" y1="68.0" x2="364.5" y2="330.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="364.5" y="350.0" font-size="14" fill="#4b5762" text-anchor="middle">25%</text>
+<line x1="467.0" y1="68.0" x2="467.0" y2="330.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="467.0" y="350.0" font-size="14" fill="#4b5762" text-anchor="middle">50%</text>
+<line x1="569.5" y1="68.0" x2="569.5" y2="330.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="569.5" y="350.0" font-size="14" fill="#4b5762" text-anchor="middle">75%</text>
+<line x1="672.0" y1="68.0" x2="672.0" y2="330.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="672.0" y="350.0" font-size="14" fill="#4b5762" text-anchor="middle">100%</text>
+<text x="250.0" y="89.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Teaching or coaching style</text>
+<line x1="262.0" y1="84.0" x2="573.7" y2="84.0" stroke="#007867" stroke-width="3"/>
+<circle cx="573.7" cy="84.0" r="9" fill="#007867" stroke="#fff" stroke-width="2"/>
+<text x="589.7" y="89.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">92 (76%)</text>
+<text x="250.0" y="125.0" font-size="15" fill="#4b5762" text-anchor="end">The price</text>
+<line x1="262.0" y1="120.0" x2="533.1" y2="120.0" stroke="#8a96a3" stroke-width="3"/>
+<circle cx="533.1" cy="120.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<text x="549.1" y="125.0" font-size="15" fill="#4b5762" text-anchor="start">80 (66%)</text>
+<text x="250.0" y="161.0" font-size="15" fill="#4b5762" text-anchor="end">Same job or field</text>
+<line x1="262.0" y1="156.0" x2="529.7" y2="156.0" stroke="#8a96a3" stroke-width="3"/>
+<circle cx="529.7" cy="156.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<text x="545.7" y="161.0" font-size="15" fill="#4b5762" text-anchor="start">79 (65%)</text>
+<text x="250.0" y="197.0" font-size="15" fill="#4b5762" text-anchor="end">Years of experience</text>
+<line x1="262.0" y1="192.0" x2="529.7" y2="192.0" stroke="#8a96a3" stroke-width="3"/>
+<circle cx="529.7" cy="192.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<text x="545.7" y="197.0" font-size="15" fill="#4b5762" text-anchor="start">79 (65%)</text>
+<text x="250.0" y="233.0" font-size="15" fill="#4b5762" text-anchor="end">Reviews from other people</text>
+<line x1="262.0" y1="228.0" x2="506.0" y2="228.0" stroke="#8a96a3" stroke-width="3"/>
+<circle cx="506.0" cy="228.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<text x="522.0" y="233.0" font-size="15" fill="#4b5762" text-anchor="start">72 (60%)</text>
+<text x="250.0" y="269.0" font-size="15" fill="#4b5762" text-anchor="end">A free trial session</text>
+<line x1="262.0" y1="264.0" x2="485.6" y2="264.0" stroke="#8a96a3" stroke-width="3"/>
+<circle cx="485.6" cy="264.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<text x="501.6" y="269.0" font-size="15" fill="#4b5762" text-anchor="start">66 (55%)</text>
+<text x="250.0" y="305.0" font-size="15" fill="#4b5762" text-anchor="end">Similar background</text>
+<line x1="262.0" y1="300.0" x2="417.9" y2="300.0" stroke="#8a96a3" stroke-width="3"/>
+<circle cx="417.9" cy="300.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<text x="433.9" y="305.0" font-size="15" fill="#4b5762" text-anchor="start">46 (38%)</text>
+</svg>

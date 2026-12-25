@@ -1,20 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 252" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Preferred way to find a mentor on a new service. Get a recommendation from someone I know 35 of 121; A mix of these 31 of 121; Browse and search profiles myself 19 of 121; Answer a short questionnaire and get suggestions 19 of 121; Get suggestions from AI 17 of 121.">
-<rect width="800" height="252" fill="#fff"/>
-<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">Preferred way to find a mentor on a new service</text>
-<text x="16" y="50" font-size="13" fill="#5a6772">Q24, one answer. Percent of 121.</text>
-<text x="320" y="89" font-size="13.5" text-anchor="end" font-weight="700" fill="#1c252e">Get a recommendation from someone I know</text>
-<path d="M330 74 h91.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-91.5 z" fill="#007867"/>
-<text x="433.5" y="89" font-size="13.5" font-weight="700" fill="#1c252e">35 (29%)</text>
-<text x="320" y="123" font-size="13.5" text-anchor="end" fill="#5a6772">A mix of these</text>
-<path d="M330 108 h80.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-80.5 z" fill="#8a96a3"/>
-<text x="422.5" y="123" font-size="13.5" fill="#5a6772">31 (26%)</text>
-<text x="320" y="157" font-size="13.5" text-anchor="end" fill="#5a6772">Browse and search profiles myself</text>
-<path d="M330 142 h47.8 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-47.8 z" fill="#8a96a3"/>
-<text x="389.8" y="157" font-size="13.5" fill="#5a6772">19 (16%)</text>
-<text x="320" y="191" font-size="13.5" text-anchor="end" fill="#5a6772">Answer a short questionnaire and get suggestions</text>
-<path d="M330 176 h47.8 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-47.8 z" fill="#8a96a3"/>
-<text x="389.8" y="191" font-size="13.5" fill="#5a6772">19 (16%)</text>
-<text x="320" y="225" font-size="13.5" text-anchor="end" fill="#5a6772">Get suggestions from AI</text>
-<path d="M330 210 h42.4 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-42.4 z" fill="#8a96a3"/>
-<text x="384.4" y="225" font-size="13.5" fill="#5a6772">17 (14%)</text>
-<line x1="330" y1="68" x2="330" y2="242" stroke="#c4cdd5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 262" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Preferred way to find a mentor on a new service. Recommendation from someone I know 35 of 121; A mix of these 31 of 121; Browse and search profiles 19 of 121; Questionnaire with suggestions 19 of 121; Suggestions from AI 17 of 121. Matching together 36 of 121.">
+<rect x="0.0" y="0.0" width="760.0" height="262.0" rx="0" fill="#fff"/>
+<text x="12.0" y="26.0" font-size="19" fill="#1c252e" font-weight="700" text-anchor="start">Preferred way to find a mentor on a new service</text>
+<text x="12.0" y="50.0" font-size="14.5" fill="#4b5762" text-anchor="start">Q24, one answer. The whole bar is 121 people.</text>
+<rect x="12.0" y="104.0" width="210.9" height="74.0" rx="0" fill="#007867"/>
+<text x="22.0" y="137.0" font-size="23" fill="#fff" font-weight="700" text-anchor="start">29%</text>
+<text x="22.0" y="162.0" font-size="14" fill="#fff" text-anchor="start">35 of 121</text>
+<text x="16.0" y="200.0" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">Recommendation from</text>
+<text x="16.0" y="219.0" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">someone I know</text>
+<rect x="224.9" y="104.0" width="186.6" height="74.0" rx="0" fill="#e3e8ec"/>
+<text x="234.9" y="137.0" font-size="23" fill="#1c252e" font-weight="700" text-anchor="start">26%</text>
+<text x="234.9" y="162.0" font-size="14" fill="#1c252e" text-anchor="start">31 of 121</text>
+<text x="228.9" y="200.0" font-size="14.5" fill="#4b5762" text-anchor="start">A mix of these</text>
+<rect x="413.5" y="104.0" width="113.6" height="74.0" rx="0" fill="#e3e8ec"/>
+<text x="423.5" y="137.0" font-size="23" fill="#1c252e" font-weight="700" text-anchor="start">16%</text>
+<text x="423.5" y="162.0" font-size="14" fill="#1c252e" text-anchor="start">19 of 121</text>
+<text x="417.5" y="200.0" font-size="14.5" fill="#4b5762" text-anchor="start">Browse and</text>
+<text x="417.5" y="219.0" font-size="14.5" fill="#4b5762" text-anchor="start">search profiles</text>
+<rect x="529.0" y="104.0" width="113.6" height="74.0" rx="0" fill="#b9dcd5"/>
+<text x="539.0" y="137.0" font-size="23" fill="#1c252e" font-weight="700" text-anchor="start">16%</text>
+<text x="539.0" y="162.0" font-size="14" fill="#1c252e" text-anchor="start">19 of 121</text>
+<text x="533.0" y="200.0" font-size="14.5" fill="#4b5762" text-anchor="start">Questionnaire</text>
+<text x="533.0" y="219.0" font-size="14.5" fill="#4b5762" text-anchor="start">with suggestions</text>
+<rect x="644.6" y="104.0" width="101.4" height="74.0" rx="0" fill="#b9dcd5"/>
+<text x="654.6" y="137.0" font-size="23" fill="#1c252e" font-weight="700" text-anchor="start">14%</text>
+<text x="654.6" y="162.0" font-size="14" fill="#1c252e" text-anchor="start">17 of 121</text>
+<text x="648.6" y="200.0" font-size="14.5" fill="#4b5762" text-anchor="start">Suggestions</text>
+<text x="648.6" y="219.0" font-size="14.5" fill="#4b5762" text-anchor="start">from AI</text>
+<path d="M529.0 98 v-8 H746.0 v8" fill="none" stroke="#1c252e" stroke-width="1.5"/>
+<text x="746.0" y="82.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Matching: 36 (30%)</text>
+</svg>

@@ -3,24 +3,18 @@
 
     python3 work/survey/scripts/analyse.py            # cross-cuts and segments as markdown
     python3 work/survey/scripts/analyse.py --tables > work/survey/tables.md   # every question verbatim, all comparisons
-    python3 work/survey/scripts/analyse.py --charts   # write the chart-*.svg files
     python3 work/survey/scripts/analyse.py --check    # self-check, exit 1 on failure
 
 House rules (assumed, owner may change): a group with n < MIN_N is not read; a gap under GAP
 percentage points is "about as common". No intervals or tests (opt-in sample).
 """
-import collections as C, html, os, re, statistics, sys
+import collections as C, os, re, statistics, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import summarise as S
 
 MIN_N, GAP = 10, 10
 TRUST = ("Employer or company shown", "Reviews from other learners", "Examples of work or portfolio",
          "Identity verified", "A trial session", "Platform has checked them")
-CHOICE = ("Same job or field", "Years of experience", "Teaching or coaching style", "Similar background",
-          "Reviews from other people", "A free trial session", "The price")  # Q22, in questionnaire order
-FORMAT = {"A mix of both": "A mix of one-to-one and group", "One-to-one mentoring from an experienced person": "One-to-one mentoring",
-          "A class or course for a group, with general knowledge for everyone": "A class or course for a group",
-          "Neither, I prefer to learn on my own": "On my own"}  # Q6, shortened for the chart
 FIRST = ("Vietnam", "Has had a mentor", "Has had a paid mentor")  # listed first in every table
 PAID = ("Yes, a paid mentor", "Yes, both paid and unpaid")
 HAD = PAID + ("Yes, an unpaid mentor",)
@@ -123,63 +117,6 @@ def key_numbers(rows):
         c = cross([r for r in rows if (r["Q10"] in PAID) == keep], "Q28", by_country)
         out += ["%d of %d" % (c[g][1]["I would pay the same"], c[g][0]) for g in ("Vietnam", "Other countries")]
     return out
-
-
-def bar_svg(title, sub, bars, key):
-    """Static horizontal bar chart: key bars in the accent, the rest grey, every bar labelled count (percent)."""
-    left, full, top, step, h = 330, 330, 74, 34, 20
-    height = top + step * len(bars) + 8
-    alt = title + ". " + "; ".join("%s %d of %d" % b for b in bars) + "."
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 %d" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="%s">' % (height, html.escape(alt)),
-         '<rect width="800" height="%d" fill="#fff"/>' % height,
-         '<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">%s</text>' % html.escape(title),
-         '<text x="16" y="50" font-size="13" fill="#5a6772">%s</text>' % html.escape(sub)]
-    for i, (lab, x, n) in enumerate(bars):
-        y, w, on = top + i * step, full * x / n, lab in key
-        ink = 'font-weight="700" fill="#1c252e"' if on else 'fill="#5a6772"'
-        o.append('<text x="%d" y="%d" font-size="13.5" text-anchor="end" %s>%s</text>' % (left - 10, y + 15, ink, html.escape(lab)))
-        o.append('<path d="M%d %d h%.1f a4 4 0 0 1 4 4 v%d a4 4 0 0 1 -4 4 h-%.1f z" fill="%s"/>' % (
-            left, y, max(w - 4, 0), h - 8, max(w - 4, 0), "#007867" if on else "#8a96a3"))
-        o.append('<text x="%.1f" y="%d" font-size="13.5" %s>%d (%.0f%%)</text>' % (left + w + 8, y + 15, ink, x, 100 * x / n))
-    o.append('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="#c4cdd5"/></svg>' % (left, top - 6, left, height - 10))
-    return "\n".join(o) + "\n"
-
-
-def charts(rows):
-    """file name -> SVG. Neutral titles: the takeaway is the caption in the report. All bars share one 0 to 100 percent scale."""
-    t = S.tables(rows)
-
-    def answers(q, short=lambda a: a):
-        n, counts = t[q]
-        return [(short(a), k, n) for a, k in counts]
-
-    rated = lambda q, names: sorted(((nm, sum(r["%s_%d" % (q, i)][:1] in ("4", "5") for r in rows), t["%s_%d" % (q, i)][0])
-                                     for i, nm in enumerate(names, 1)), key=lambda b: -b[1])
-    signs = rated("Q23", TRUST)
-    paid = cross(rows, "Q26", by_paid)
-    return {
-        "chart-found.svg": bar_svg("How respondents found their most recent mentor",
-            "Q11. Percent of the %d who have had a mentor." % t["Q11"][0], answers("Q11"), ("A mentoring platform or website",)),
-        "chart-difficulties.svg": bar_svg("Difficulties in finding a mentor",
-            "Q13, select all that apply. Percent of the %d who had or looked for a mentor." % t["Q13"][0],
-            answers("Q13"), ("I am not sure about the quality of mentors", "Price")),
-        "chart-choosing.svg": bar_svg("What is important when choosing a mentor",
-            "Q22, rated 4 or 5 of 5. Percent of %d." % len(rows), rated("Q22", CHOICE), ("Teaching or coaching style",)),
-        "chart-trust.svg": bar_svg("Signs of trust in a mentor without a teaching qualification",
-            "Q23, rated 4 or 5 of 5. Percent of %d." % len(rows), signs, tuple(b[0] for b in signs[:3])),
-        "chart-ways.svg": bar_svg("Preferred way to find a mentor on a new service",
-            "Q24, one answer. Percent of %d." % t["Q24"][0], answers("Q24"), ("Get a recommendation from someone I know",)),
-        "chart-format.svg": bar_svg("Preferred way to learn",
-            "Q6, one answer. Percent of %d." % t["Q6"][0], answers("Q6", lambda a: FORMAT.get(a, a)), ()),
-        "chart-paying.svg": bar_svg("Would you pay for a mentor?",
-            "Q26, stated intent. Percent of %d." % t["Q26"][0], answers("Q26"), ("Only if there were no free option",)),
-        "chart-paid-before.svg": bar_svg("Would pay for a mentor, by past experience",
-            "Q26 answered \"Yes\", by Q10. Percent of each group.",
-            [("%s (n = %d)" % (g, n), c["Yes"], n) for g, (n, c) in paid.items()],
-            ("Has had a paid mentor (n = %d)" % paid["Has had a paid mentor"][0],)),
-        "chart-ending.svg": bar_svg("How the most recent mentoring ended",
-            "Q17. Percent of the %d who have had a mentor." % t["Q17"][0],
-            answers("Q17", lambda a: a.replace("It ended: ", "Ended: ")), ("Ended: it was not a good fit",))}
 
 
 def segments(rows):
@@ -362,9 +299,6 @@ def check():
     assert "| **Has had a paid mentor** | **25 of 40 (62%)** | **15 of 26 (58%)** | **about as common** |" in stratified(rows)
     assert key_numbers(rows) == ["57 of 105", "92 of 121", "49 of 121", "40 of 66", "19 of 55", "22 of 24", "64 of 97",
                                  "19 of 40", "9 of 22", "12 of 18", "4 of 28"], key_numbers(rows)
-    c = charts(rows)
-    assert [v.count("#007867") for v in c.values()] == [1, 2, 1, 3, 1, 0, 1, 1, 1] and "57 (54%)" in c["chart-difficulties.svg"]
-    assert "92 (76%)" in c["chart-choosing.svg"] and "40 (61%)" in c["chart-paid-before.svg"] and "17 (18%)" in c["chart-ending.svg"]
     print("analyse ok")
 
 
@@ -375,9 +309,6 @@ if __name__ == "__main__":
         except AssertionError as e:
             print("CHECK FAILED", e)
             sys.exit(1)
-    elif "--charts" in sys.argv:
-        for name, svg in charts(S.load()).items():
-            open("work/survey/assets/" + name, "w", encoding="utf-8").write(svg)
     elif "--tables" in sys.argv:
         sys.stdout.write(tables_file(S.load()))
     else:

@@ -1,26 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="How the most recent mentoring ended. Ended: I reached my goal 32 of 97; It is still going 20 of 97; Ended: it was not a good fit 17 of 97; Ended: lack of time 9 of 97; Ended: price 8 of 97; Ended: the mentor was not available 7 of 97; Ended: we lost touch 4 of 97.">
-<rect width="800" height="320" fill="#fff"/>
-<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">How the most recent mentoring ended</text>
-<text x="16" y="50" font-size="13" fill="#5a6772">Q17. Percent of the 97 who have had a mentor.</text>
-<text x="320" y="89" font-size="13.5" text-anchor="end" fill="#5a6772">Ended: I reached my goal</text>
-<path d="M330 74 h104.9 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-104.9 z" fill="#8a96a3"/>
-<text x="446.9" y="89" font-size="13.5" fill="#5a6772">32 (33%)</text>
-<text x="320" y="123" font-size="13.5" text-anchor="end" fill="#5a6772">It is still going</text>
-<path d="M330 108 h64.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-64.0 z" fill="#8a96a3"/>
-<text x="406.0" y="123" font-size="13.5" fill="#5a6772">20 (21%)</text>
-<text x="320" y="157" font-size="13.5" text-anchor="end" font-weight="700" fill="#1c252e">Ended: it was not a good fit</text>
-<path d="M330 142 h53.8 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-53.8 z" fill="#007867"/>
-<text x="395.8" y="157" font-size="13.5" font-weight="700" fill="#1c252e">17 (18%)</text>
-<text x="320" y="191" font-size="13.5" text-anchor="end" fill="#5a6772">Ended: lack of time</text>
-<path d="M330 176 h26.6 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-26.6 z" fill="#8a96a3"/>
-<text x="368.6" y="191" font-size="13.5" fill="#5a6772">9 (9%)</text>
-<text x="320" y="225" font-size="13.5" text-anchor="end" fill="#5a6772">Ended: price</text>
-<path d="M330 210 h23.2 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-23.2 z" fill="#8a96a3"/>
-<text x="365.2" y="225" font-size="13.5" fill="#5a6772">8 (8%)</text>
-<text x="320" y="259" font-size="13.5" text-anchor="end" fill="#5a6772">Ended: the mentor was not available</text>
-<path d="M330 244 h19.8 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-19.8 z" fill="#8a96a3"/>
-<text x="361.8" y="259" font-size="13.5" fill="#5a6772">7 (7%)</text>
-<text x="320" y="293" font-size="13.5" text-anchor="end" fill="#5a6772">Ended: we lost touch</text>
-<path d="M330 278 h9.6 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-9.6 z" fill="#8a96a3"/>
-<text x="351.6" y="293" font-size="13.5" fill="#5a6772">4 (4%)</text>
-<line x1="330" y1="68" x2="330" y2="310" stroke="#c4cdd5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="How the most recent mentoring ended. Reached my goal 32 of 97; Still going 20 of 97; Ended for another reason 45 of 97. Of the 45: Not a good fit 17 of 45; Lack of time 9 of 45; Price 8 of 45; Mentor not available 7 of 45; Lost touch 4 of 45.">
+<rect x="0.0" y="0.0" width="760.0" height="394.0" rx="0" fill="#fff"/>
+<text x="12.0" y="26.0" font-size="19" fill="#1c252e" font-weight="700" text-anchor="start">How the most recent mentoring ended</text>
+<text x="12.0" y="50.0" font-size="14.5" fill="#4b5762" text-anchor="start">Q17. 97 people who have had a mentor.</text>
+<rect x="12.0" y="70.0" width="240.8" height="60.0" rx="0" fill="#e3e8ec"/>
+<text x="24.0" y="96.0" font-size="18" fill="#1c252e" font-weight="700" text-anchor="start">32 (33%)</text>
+<text x="24.0" y="118.0" font-size="14.5" fill="#4b5762" text-anchor="start">Reached my goal</text>
+<rect x="254.8" y="70.0" width="149.8" height="60.0" rx="0" fill="#e3e8ec"/>
+<text x="266.8" y="96.0" font-size="18" fill="#1c252e" font-weight="700" text-anchor="start">20 (21%)</text>
+<text x="266.8" y="118.0" font-size="14.5" fill="#4b5762" text-anchor="start">Still going</text>
+<rect x="406.6" y="70.0" width="339.4" height="60.0" rx="0" fill="#b9dcd5"/>
+<text x="418.6" y="96.0" font-size="18" fill="#1c252e" font-weight="700" text-anchor="start">45 (46%)</text>
+<text x="418.6" y="118.0" font-size="14.5" fill="#1c252e" text-anchor="start">Ended for another reason</text>
+<path d="M406.6 130 H746 V168 H250 Z" fill="#eaf5f2"/>
+<rect x="250.0" y="168.0" width="496.0" height="214.0" rx="0" fill="#eaf5f2"/>
+<text x="266.0" y="192.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">Why these 45 ended</text>
+<text x="446.0" y="223.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Not a good fit</text>
+<rect x="456.0" y="207.0" width="220.0" height="22.0" rx="3" fill="#007867"/>
+<text x="684.0" y="223.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">17</text>
+<text x="446.0" y="259.0" font-size="15" fill="#4b5762" text-anchor="end">Lack of time</text>
+<rect x="456.0" y="243.0" width="116.5" height="22.0" rx="3" fill="#8a96a3"/>
+<text x="580.5" y="259.0" font-size="15" fill="#4b5762" text-anchor="start">9</text>
+<text x="446.0" y="295.0" font-size="15" fill="#4b5762" text-anchor="end">Price</text>
+<rect x="456.0" y="279.0" width="103.5" height="22.0" rx="3" fill="#8a96a3"/>
+<text x="567.5" y="295.0" font-size="15" fill="#4b5762" text-anchor="start">8</text>
+<text x="446.0" y="331.0" font-size="15" fill="#4b5762" text-anchor="end">Mentor not available</text>
+<rect x="456.0" y="315.0" width="90.6" height="22.0" rx="3" fill="#8a96a3"/>
+<text x="554.6" y="331.0" font-size="15" fill="#4b5762" text-anchor="start">7</text>
+<text x="446.0" y="367.0" font-size="15" fill="#4b5762" text-anchor="end">Lost touch</text>
+<rect x="456.0" y="351.0" width="51.8" height="22.0" rx="3" fill="#8a96a3"/>
+<text x="515.8" y="367.0" font-size="15" fill="#4b5762" text-anchor="start">4</text>
+</svg>
