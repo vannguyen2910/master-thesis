@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 282" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="How people felt at each stage of mentoring. Rated 4 or 5: Finding a mentor 55 of 97; Making first contact 58 of 97; The first session 64 of 97; Carrying on after that 66 of 97.">
+<rect x="0.0" y="0.0" width="760.0" height="282.0" rx="0" fill="#fff"/>
+<text x="12.0" y="26.0" font-size="19" fill="#1c252e" font-weight="700" text-anchor="start">How people felt at each stage of mentoring</text>
+<text x="12.0" y="50.0" font-size="14.5" fill="#4b5762" text-anchor="start">Q18. Number of people; at right, those who rated the stage 4 or 5 (percent of 97).</text>
+<rect x="196.0" y="66.0" width="14.0" height="14.0" rx="2" fill="#b5561c"/>
+<text x="216.0" y="78.0" font-size="14" fill="#4b5762" text-anchor="start">1 Very negative</text>
+<rect x="336.0" y="66.0" width="14.0" height="14.0" rx="2" fill="#ecc3a8"/>
+<text x="356.0" y="78.0" font-size="14" fill="#4b5762" text-anchor="start">2</text>
+<rect x="380.0" y="66.0" width="14.0" height="14.0" rx="2" fill="#e3e8ec"/>
+<text x="400.0" y="78.0" font-size="14" fill="#4b5762" text-anchor="start">3</text>
+<rect x="424.0" y="66.0" width="14.0" height="14.0" rx="2" fill="#5fa89b"/>
+<text x="444.0" y="78.0" font-size="14" fill="#4b5762" text-anchor="start">4</text>
+<rect x="468.0" y="66.0" width="14.0" height="14.0" rx="2" fill="#007867"/>
+<text x="488.0" y="78.0" font-size="14" fill="#4b5762" text-anchor="start">5 Very positive</text>
+<text x="184.0" y="124.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Finding a mentor</text>
+<rect x="287.8" y="104.0" width="9.1" height="28.0" rx="0" fill="#b5561c"/>
+<rect x="298.9" y="104.0" width="31.3" height="28.0" rx="0" fill="#ecc3a8"/>
+<rect x="332.2" y="104.0" width="101.6" height="28.0" rx="0" fill="#e3e8ec"/>
+<rect x="435.8" y="104.0" width="131.2" height="28.0" rx="0" fill="#5fa89b"/>
+<rect x="569.0" y="104.0" width="68.3" height="28.0" rx="0" fill="#007867"/>
+<text x="279.8" y="124.0" font-size="15" fill="#4b5762" text-anchor="end">12</text>
+<text x="645.3" y="124.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">55 (57%)</text>
+<text x="184.0" y="168.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Making first contact</text>
+<rect x="295.2" y="148.0" width="5.4" height="28.0" rx="0" fill="#b5561c"/>
+<rect x="302.6" y="148.0" width="23.9" height="28.0" rx="0" fill="#ecc3a8"/>
+<rect x="328.5" y="148.0" width="109.0" height="28.0" rx="0" fill="#e3e8ec"/>
+<rect x="439.5" y="148.0" width="109.0" height="28.0" rx="0" fill="#5fa89b"/>
+<rect x="550.5" y="148.0" width="101.6" height="28.0" rx="0" fill="#007867"/>
+<text x="287.2" y="168.0" font-size="15" fill="#4b5762" text-anchor="end">9</text>
+<text x="660.1" y="168.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">58 (60%)</text>
+<text x="184.0" y="212.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">The first session</text>
+<rect x="308.1" y="192.0" width="0.0" height="28.0" rx="0" fill="#b5561c"/>
+<rect x="308.1" y="192.0" width="31.3" height="28.0" rx="0" fill="#ecc3a8"/>
+<rect x="341.4" y="192.0" width="83.1" height="28.0" rx="0" fill="#e3e8ec"/>
+<rect x="426.6" y="192.0" width="160.8" height="28.0" rx="0" fill="#5fa89b"/>
+<rect x="589.4" y="192.0" width="72.0" height="28.0" rx="0" fill="#007867"/>
+<text x="300.1" y="212.0" font-size="15" fill="#4b5762" text-anchor="end">9</text>
+<text x="669.4" y="212.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">64 (66%)</text>
+<text x="184.0" y="256.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Carrying on after that</text>
+<rect x="310.0" y="236.0" width="1.7" height="28.0" rx="0" fill="#b5561c"/>
+<rect x="313.7" y="236.0" width="31.3" height="28.0" rx="0" fill="#ecc3a8"/>
+<rect x="347.0" y="236.0" width="72.0" height="28.0" rx="0" fill="#e3e8ec"/>
+<rect x="421.0" y="236.0" width="101.6" height="28.0" rx="0" fill="#5fa89b"/>
+<rect x="524.6" y="236.0" width="138.6" height="28.0" rx="0" fill="#007867"/>
+<text x="302.0" y="256.0" font-size="15" fill="#4b5762" text-anchor="end">10</text>
+<text x="671.2" y="256.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">66 (68%)</text>
+</svg>

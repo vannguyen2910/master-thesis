@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 354" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Share who say &quot;Yes&quot; to paying, Vietnam and elsewhere. Everyone: Vietnam 34 of 60, Other countries 25 of 61. Has had a paid mentor: Vietnam 25 of 40, Other countries 15 of 26. Has not had a paid mentor: Vietnam 9 of 20, Other countries 10 of 35. Experienced workers: Vietnam 22 of 32, Other countries 11 of 21.">
+<rect x="0.0" y="0.0" width="760.0" height="354.0" rx="0" fill="#fff"/>
+<text x="12.0" y="26.0" font-size="19" fill="#1c252e" font-weight="700" text-anchor="start">Share who say &quot;Yes&quot; to paying, Vietnam and elsewhere</text>
+<text x="12.0" y="50.0" font-size="14.5" fill="#4b5762" text-anchor="start">Q26. Percent of each group; small groups, so read the counts too.</text>
+<circle cx="244.0" cy="73.0" r="8" fill="#007867" stroke="#fff" stroke-width="2"/>
+<text x="260.0" y="78.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="start">Vietnam</text>
+<circle cx="354.0" cy="73.0" r="8" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<text x="370.0" y="78.0" font-size="15" fill="#4b5762" text-anchor="start">Other countries</text>
+<line x1="236.0" y1="94.0" x2="236.0" y2="320.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="236.0" y="340.0" font-size="14" fill="#4b5762" text-anchor="middle">0%</text>
+<line x1="356.0" y1="94.0" x2="356.0" y2="320.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="356.0" y="340.0" font-size="14" fill="#4b5762" text-anchor="middle">25%</text>
+<line x1="476.0" y1="94.0" x2="476.0" y2="320.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="476.0" y="340.0" font-size="14" fill="#4b5762" text-anchor="middle">50%</text>
+<line x1="596.0" y1="94.0" x2="596.0" y2="320.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="596.0" y="340.0" font-size="14" fill="#4b5762" text-anchor="middle">75%</text>
+<line x1="716.0" y1="94.0" x2="716.0" y2="320.0" stroke="#e3e8ec" stroke-width="1"/>
+<text x="716.0" y="340.0" font-size="14" fill="#4b5762" text-anchor="middle">100%</text>
+<text x="222.0" y="133.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Everyone</text>
+<line x1="432.7" y1="128.0" x2="508.0" y2="128.0" stroke="#c4cdd5" stroke-width="5"/>
+<circle cx="432.7" cy="128.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<circle cx="508.0" cy="128.0" r="9" fill="#007867" stroke="#fff" stroke-width="2"/>
+<text x="523.0" y="133.0" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">34 of 60</text>
+<text x="417.7" y="133.0" font-size="14.5" fill="#4b5762" text-anchor="end">25 of 61</text>
+<text x="222.0" y="187.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Has had a paid mentor</text>
+<line x1="512.9" y1="182.0" x2="536.0" y2="182.0" stroke="#c4cdd5" stroke-width="5"/>
+<circle cx="512.9" cy="182.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<circle cx="536.0" cy="182.0" r="9" fill="#007867" stroke="#fff" stroke-width="2"/>
+<text x="551.0" y="187.0" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">25 of 40</text>
+<text x="497.9" y="187.0" font-size="14.5" fill="#4b5762" text-anchor="end">15 of 26</text>
+<text x="222.0" y="241.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Has not had a paid mentor</text>
+<line x1="373.1" y1="236.0" x2="452.0" y2="236.0" stroke="#c4cdd5" stroke-width="5"/>
+<circle cx="373.1" cy="236.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<circle cx="452.0" cy="236.0" r="9" fill="#007867" stroke="#fff" stroke-width="2"/>
+<text x="467.0" y="241.0" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">9 of 20</text>
+<text x="358.1" y="241.0" font-size="14.5" fill="#4b5762" text-anchor="end">10 of 35</text>
+<text x="222.0" y="295.0" font-size="15" fill="#1c252e" font-weight="700" text-anchor="end">Experienced workers</text>
+<line x1="487.4" y1="290.0" x2="566.0" y2="290.0" stroke="#c4cdd5" stroke-width="5"/>
+<circle cx="487.4" cy="290.0" r="9" fill="#8a96a3" stroke="#fff" stroke-width="2"/>
+<circle cx="566.0" cy="290.0" r="9" fill="#007867" stroke="#fff" stroke-width="2"/>
+<text x="581.0" y="295.0" font-size="14.5" fill="#1c252e" font-weight="700" text-anchor="start">22 of 32</text>
+<text x="472.4" y="295.0" font-size="14.5" fill="#4b5762" text-anchor="end">11 of 21</text>
+</svg>

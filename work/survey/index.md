@@ -35,7 +35,7 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | Launch and close | Launched; first response 2026-11-13, latest export 2026-12-22: 123 completed, 121 usable (target of 100 reached). Distribution plan in | [Pilot and launch](launch.md), part 4 |
 | Link and community posts | Link given by the owner on 2026-11-22; posts drafted in English and Vietnamese | [Link and posts](posts.md) |
 | Cleaning and analysis | First counts done 2026-12-20 | [Survey results](results.md) |
-| Report for the thesis | Reworked 2026-12-24 (AI draft); owner recomputes three figures and recodes 15 open answers | [Survey report](report.md), [coded open answers](coding.md), [full tables](tables.md), [checklist](report-checklist.md) |
+| Report for the thesis | Reworked 2026-12-24, rewritten as eight findings 2026-12-25 (AI draft); owner recomputes three figures and recodes 15 open answers | [Survey report](report.md), [coded open answers](coding.md), [full tables](tables.md), [checklist](report-checklist.md) |
 | Defence slide | One-page summary with speaker notes, 2026-12-24 (AI draft) | [Defence slide](defence-slide.md) |
 
 ## Output
@@ -49,7 +49,7 @@ You need numbers about attitudes or behaviour from many people. Here it backs up
 | The count for one question | [Full tables](tables.md) |
 | Open answers, coded | [Coded open answers](coding.md) |
 
-Charts and slide files are in `assets/`. The scripts that count the data and check the report are in `scripts/`; run them from the project folder.
+Charts and slide files are in `assets/`; `scripts/charts.py` draws the charts of the report. The scripts that count the data and check the report are in `scripts/`; run them from the project folder.
 
 ## Source and limits
 Plan and questionnaire are my drafts from the owner's answers, with no external source for the questions. Results are in the [survey report](report.md); this card holds no findings.

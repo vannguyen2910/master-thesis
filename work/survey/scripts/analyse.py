@@ -3,13 +3,12 @@
 
     python3 work/survey/scripts/analyse.py            # cross-cuts and segments as markdown
     python3 work/survey/scripts/analyse.py --tables > work/survey/tables.md   # every question verbatim, all comparisons
-    python3 work/survey/scripts/analyse.py --charts   # write the three chart-*.svg files
     python3 work/survey/scripts/analyse.py --check    # self-check, exit 1 on failure
 
 House rules (assumed, owner may change): a group with n < MIN_N is not read; a gap under GAP
 percentage points is "about as common". No intervals or tests (opt-in sample).
 """
-import collections as C, html, os, re, statistics, sys
+import collections as C, os, re, statistics, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import summarise as S
 
@@ -118,44 +117,6 @@ def key_numbers(rows):
         c = cross([r for r in rows if (r["Q10"] in PAID) == keep], "Q28", by_country)
         out += ["%d of %d" % (c[g][1]["I would pay the same"], c[g][0]) for g in ("Vietnam", "Other countries")]
     return out
-
-
-def bar_svg(title, sub, bars, key):
-    """Static horizontal bar chart: key bars in the accent, the rest grey, every bar labelled count (percent)."""
-    left, full, top, step, h = 330, 330, 74, 34, 20
-    height = top + step * len(bars) + 8
-    alt = title + ". " + "; ".join("%s %d of %d" % b for b in bars) + "."
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 %d" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="%s">' % (height, html.escape(alt)),
-         '<rect width="800" height="%d" fill="#fff"/>' % height,
-         '<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">%s</text>' % html.escape(title),
-         '<text x="16" y="50" font-size="13" fill="#5a6772">%s</text>' % html.escape(sub)]
-    for i, (lab, x, n) in enumerate(bars):
-        y, w, on = top + i * step, full * x / n, lab in key
-        ink = 'font-weight="700" fill="#1c252e"' if on else 'fill="#5a6772"'
-        o.append('<text x="%d" y="%d" font-size="13.5" text-anchor="end" %s>%s</text>' % (left - 10, y + 15, ink, html.escape(lab)))
-        o.append('<path d="M%d %d h%.1f a4 4 0 0 1 4 4 v%d a4 4 0 0 1 -4 4 h-%.1f z" fill="%s"/>' % (
-            left, y, max(w - 4, 0), h - 8, max(w - 4, 0), "#007867" if on else "#8a96a3"))
-        o.append('<text x="%.1f" y="%d" font-size="13.5" %s>%d (%.0f%%)</text>' % (left + w + 8, y + 15, ink, x, 100 * x / n))
-    o.append('<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="#c4cdd5"/></svg>' % (left, top - 6, left, height - 10))
-    return "\n".join(o) + "\n"
-
-
-def charts(rows):
-    """file name -> SVG. Bars run from 0 to 100 percent on the same scale in all three."""
-    t = S.tables(rows)
-    n13, q13 = t["Q13"]
-    n26, q26 = t["Q26"]
-    sig = sorted(((nm, *trust_share(rows, i, "all", lambda r: "all")) for i, nm in enumerate(TRUST, 1)), key=lambda b: -b[1])
-    return {
-        "chart-difficulties.svg": bar_svg("Doubt about quality is named most, with price close behind",
-            "Q13, select all that apply. Percent of the %d who had or looked for a mentor." % n13,
-            [(a, k, n13) for a, k in q13], ("I am not sure about the quality of mentors",)),
-        "chart-trust.svg": bar_svg("Identity, reviews and work examples lead, about equally",
-            "Q23, rated 4 or 5 of 5. Percent of %d. The top three are marked; the platform check is close behind." % len(rows),
-            sig, tuple(b[0] for b in sig[:3])),
-        "chart-paying.svg": bar_svg("Four in ten would pay only if nothing were free",
-            "Q26, stated intent. Percent of %d." % n26,
-            [(a, k, n26) for a, k in q26], ("Only if there were no free option",))}
 
 
 def segments(rows):
@@ -338,8 +299,6 @@ def check():
     assert "| **Has had a paid mentor** | **25 of 40 (62%)** | **15 of 26 (58%)** | **about as common** |" in stratified(rows)
     assert key_numbers(rows) == ["57 of 105", "92 of 121", "49 of 121", "40 of 66", "19 of 55", "22 of 24", "64 of 97",
                                  "19 of 40", "9 of 22", "12 of 18", "4 of 28"], key_numbers(rows)
-    c = charts(rows)
-    assert [v.count("#007867") for v in c.values()] == [1, 3, 1] and "57 (54%)" in c["chart-difficulties.svg"]
     print("analyse ok")
 
 
@@ -350,9 +309,6 @@ if __name__ == "__main__":
         except AssertionError as e:
             print("CHECK FAILED", e)
             sys.exit(1)
-    elif "--charts" in sys.argv:
-        for name, svg in charts(S.load()).items():
-            open("work/survey/assets/" + name, "w", encoding="utf-8").write(svg)
     elif "--tables" in sys.argv:
         sys.stdout.write(tables_file(S.load()))
     else:

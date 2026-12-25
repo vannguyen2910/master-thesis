@@ -7,7 +7,7 @@ import glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analyse as A
 S = A.S
-HYPOTHESES = ["H1", "H2", "H3", "H4", "H5", "H6"]  # the owner may change a rating: the file and Table 15 must agree
+HYPOTHESES = ["H1", "H2", "H3", "H4", "H5", "H6"]  # the owner may change a rating: the file and the report's hypothesis table must agree
 TESTS = ["H2", "H5", "H6"]  # H1, H3, H4 were not tested by the survey, so they keep their warning
 
 
@@ -71,7 +71,7 @@ def problems(rows):
             bad.append("%s: rating line missing" % code)
         row = re.search(r"^\| \[%s\]\([^)]*\)[^|]*\| ([^|]*) \|" % code, report, re.M)
         if not row or row[1] != rate:
-            bad.append("%s: rating is %s, report Table 15 says %s" % (code, rate, row[1] if row else "nothing"))
+            bad.append("%s: rating is %s, the report says %s" % (code, rate, row[1] if row else "nothing"))
     front = item("E1").split("---")[1]
     tests = re.findall(r"\[\[(H\d+)\]\]", front.split("tests:")[1].split("measures:")[0])
     if tests != TESTS:
