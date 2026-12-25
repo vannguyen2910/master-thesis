@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Four stages. Before: no observation study found. During: tutors asked 80 percent of the questions and students started 5 to 10 percent of the subtopics. Checking: 92 percent of checks only asked whether the student understood. Between sessions: no observation study found.">
+<rect width="640" height="236" fill="#fff"/>
+<rect x="2.0" y="4" width="148" height="192" rx="6" fill="#fff" stroke="#6b7785" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="14.0" y="28" font-size="14" fill="#1c252e" font-weight="700">Before</text>
+<text x="14.0" y="48" font-size="12" fill="#4b5762">Preparation,</text>
+<text x="14.0" y="64" font-size="12" fill="#4b5762">notes, files</text>
+<text x="14.0" y="96" font-size="13" fill="#1c252e">No observation</text>
+<text x="14.0" y="114" font-size="13" fill="#1c252e">study found</text>
+<path d="M153.5 95 l8 5 l-8 5 z" fill="#4b5762"/>
+<rect x="164.5" y="4" width="148" height="192" rx="6" fill="#e8f4f2" stroke="#007867" stroke-width="1.5"/>
+<text x="176.5" y="28" font-size="14" fill="#1c252e" font-weight="700">During</text>
+<text x="176.5" y="48" font-size="12" fill="#4b5762">Who steers</text>
+<text x="176.5" y="64" font-size="12" fill="#4b5762">the session</text>
+<text x="176.5" y="96" font-size="13" fill="#1c252e">Tutors asked 80%</text>
+<text x="176.5" y="114" font-size="13" fill="#1c252e">of the questions;</text>
+<text x="176.5" y="132" font-size="13" fill="#1c252e">students started</text>
+<text x="176.5" y="150" font-size="13" fill="#1c252e">5% to 10% of the</text>
+<text x="176.5" y="168" font-size="13" fill="#1c252e">subtopics</text>
+<path d="M316.0 95 l8 5 l-8 5 z" fill="#4b5762"/>
+<rect x="327.0" y="4" width="148" height="192" rx="6" fill="#e8f4f2" stroke="#007867" stroke-width="1.5"/>
+<text x="339.0" y="28" font-size="14" fill="#1c252e" font-weight="700">Checking</text>
+<text x="339.0" y="48" font-size="12" fill="#4b5762">How understanding</text>
+<text x="339.0" y="64" font-size="12" fill="#4b5762">is checked</text>
+<text x="339.0" y="96" font-size="13" fill="#1c252e">92% of checks only</text>
+<text x="339.0" y="114" font-size="13" fill="#1c252e">asked whether the</text>
+<text x="339.0" y="132" font-size="13" fill="#1c252e">student understood</text>
+<path d="M478.5 95 l8 5 l-8 5 z" fill="#4b5762"/>
+<rect x="489.5" y="4" width="148" height="192" rx="6" fill="#fff" stroke="#6b7785" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="501.5" y="28" font-size="14" fill="#1c252e" font-weight="700">Between sessions</text>
+<text x="501.5" y="48" font-size="12" fill="#4b5762">Messages, practice,</text>
+<text x="501.5" y="64" font-size="12" fill="#4b5762">workarounds</text>
+<text x="501.5" y="96" font-size="13" fill="#1c252e">No observation</text>
+<text x="501.5" y="114" font-size="13" fill="#1c252e">study found</text>
+<rect x="2" y="212" width="22" height="14" rx="3" fill="#e8f4f2" stroke="#007867" stroke-width="1.5"/>
+<text x="31" y="224" font-size="12.5" fill="#1c252e">Observed in a Study</text>
+<rect x="184" y="212" width="22" height="14" rx="3" fill="#fff" stroke="#6b7785" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="213" y="224" font-size="12.5" fill="#1c252e">Gap: No Study Found</text>
+</svg>
