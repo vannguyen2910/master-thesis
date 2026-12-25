@@ -41,7 +41,7 @@ supports: []
 - COMFORT: > "I believe there's benefits to both methods of learning. It would be too much pressure to only have a one-on-one class, and I would enjoy the discussion that came from a larger group class. However, one-to-one mentoring would allow for focus on my weak spots and help me to improve faster." (S056)
 - OTHER: > "Best supervision" (S019)
 - OTHER: > "Because it's convinient" (S045)
-- PRICE: > "giá cả sẽ rẻ hơn" (S081) (English gloss: knew my problem well, took good care of me, respected my weak points and helped me improve)
+- PRICE: > "giá cả sẽ rẻ hơn" (S081) (English gloss: the price will be cheaper)
 
 **Coded table**
 

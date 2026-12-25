@@ -3,7 +3,7 @@
 
     python3 work/survey/scripts/analyse.py            # cross-cuts and segments as markdown
     python3 work/survey/scripts/analyse.py --tables > work/survey/tables.md   # every question verbatim, all comparisons
-    python3 work/survey/scripts/analyse.py --charts   # write the three chart-*.svg files
+    python3 work/survey/scripts/analyse.py --charts   # write the chart-*.svg files
     python3 work/survey/scripts/analyse.py --check    # self-check, exit 1 on failure
 
 House rules (assumed, owner may change): a group with n < MIN_N is not read; a gap under GAP
@@ -16,6 +16,11 @@ import summarise as S
 MIN_N, GAP = 10, 10
 TRUST = ("Employer or company shown", "Reviews from other learners", "Examples of work or portfolio",
          "Identity verified", "A trial session", "Platform has checked them")
+CHOICE = ("Same job or field", "Years of experience", "Teaching or coaching style", "Similar background",
+          "Reviews from other people", "A free trial session", "The price")  # Q22, in questionnaire order
+FORMAT = {"A mix of both": "A mix of one-to-one and group", "One-to-one mentoring from an experienced person": "One-to-one mentoring",
+          "A class or course for a group, with general knowledge for everyone": "A class or course for a group",
+          "Neither, I prefer to learn on my own": "On my own"}  # Q6, shortened for the chart
 FIRST = ("Vietnam", "Has had a mentor", "Has had a paid mentor")  # listed first in every table
 PAID = ("Yes, a paid mentor", "Yes, both paid and unpaid")
 HAD = PAID + ("Yes, an unpaid mentor",)
@@ -141,21 +146,40 @@ def bar_svg(title, sub, bars, key):
 
 
 def charts(rows):
-    """file name -> SVG. Bars run from 0 to 100 percent on the same scale in all three."""
+    """file name -> SVG. Neutral titles: the takeaway is the caption in the report. All bars share one 0 to 100 percent scale."""
     t = S.tables(rows)
-    n13, q13 = t["Q13"]
-    n26, q26 = t["Q26"]
-    sig = sorted(((nm, *trust_share(rows, i, "all", lambda r: "all")) for i, nm in enumerate(TRUST, 1)), key=lambda b: -b[1])
+
+    def answers(q, short=lambda a: a):
+        n, counts = t[q]
+        return [(short(a), k, n) for a, k in counts]
+
+    rated = lambda q, names: sorted(((nm, sum(r["%s_%d" % (q, i)][:1] in ("4", "5") for r in rows), t["%s_%d" % (q, i)][0])
+                                     for i, nm in enumerate(names, 1)), key=lambda b: -b[1])
+    signs = rated("Q23", TRUST)
+    paid = cross(rows, "Q26", by_paid)
     return {
-        "chart-difficulties.svg": bar_svg("Doubt about quality is named most, with price close behind",
-            "Q13, select all that apply. Percent of the %d who had or looked for a mentor." % n13,
-            [(a, k, n13) for a, k in q13], ("I am not sure about the quality of mentors",)),
-        "chart-trust.svg": bar_svg("Identity, reviews and work examples lead, about equally",
-            "Q23, rated 4 or 5 of 5. Percent of %d. The top three are marked; the platform check is close behind." % len(rows),
-            sig, tuple(b[0] for b in sig[:3])),
-        "chart-paying.svg": bar_svg("Four in ten would pay only if nothing were free",
-            "Q26, stated intent. Percent of %d." % n26,
-            [(a, k, n26) for a, k in q26], ("Only if there were no free option",))}
+        "chart-found.svg": bar_svg("How respondents found their most recent mentor",
+            "Q11. Percent of the %d who have had a mentor." % t["Q11"][0], answers("Q11"), ("A mentoring platform or website",)),
+        "chart-difficulties.svg": bar_svg("Difficulties in finding a mentor",
+            "Q13, select all that apply. Percent of the %d who had or looked for a mentor." % t["Q13"][0],
+            answers("Q13"), ("I am not sure about the quality of mentors", "Price")),
+        "chart-choosing.svg": bar_svg("What is important when choosing a mentor",
+            "Q22, rated 4 or 5 of 5. Percent of %d." % len(rows), rated("Q22", CHOICE), ("Teaching or coaching style",)),
+        "chart-trust.svg": bar_svg("Signs of trust in a mentor without a teaching qualification",
+            "Q23, rated 4 or 5 of 5. Percent of %d." % len(rows), signs, tuple(b[0] for b in signs[:3])),
+        "chart-ways.svg": bar_svg("Preferred way to find a mentor on a new service",
+            "Q24, one answer. Percent of %d." % t["Q24"][0], answers("Q24"), ("Get a recommendation from someone I know",)),
+        "chart-format.svg": bar_svg("Preferred way to learn",
+            "Q6, one answer. Percent of %d." % t["Q6"][0], answers("Q6", lambda a: FORMAT.get(a, a)), ()),
+        "chart-paying.svg": bar_svg("Would you pay for a mentor?",
+            "Q26, stated intent. Percent of %d." % t["Q26"][0], answers("Q26"), ("Only if there were no free option",)),
+        "chart-paid-before.svg": bar_svg("Would pay for a mentor, by past experience",
+            "Q26 answered \"Yes\", by Q10. Percent of each group.",
+            [("%s (n = %d)" % (g, n), c["Yes"], n) for g, (n, c) in paid.items()],
+            ("Has had a paid mentor (n = %d)" % paid["Has had a paid mentor"][0],)),
+        "chart-ending.svg": bar_svg("How the most recent mentoring ended",
+            "Q17. Percent of the %d who have had a mentor." % t["Q17"][0],
+            answers("Q17", lambda a: a.replace("It ended: ", "Ended: ")), ("Ended: it was not a good fit",))}
 
 
 def segments(rows):
@@ -339,7 +363,8 @@ def check():
     assert key_numbers(rows) == ["57 of 105", "92 of 121", "49 of 121", "40 of 66", "19 of 55", "22 of 24", "64 of 97",
                                  "19 of 40", "9 of 22", "12 of 18", "4 of 28"], key_numbers(rows)
     c = charts(rows)
-    assert [v.count("#007867") for v in c.values()] == [1, 3, 1] and "57 (54%)" in c["chart-difficulties.svg"]
+    assert [v.count("#007867") for v in c.values()] == [1, 2, 1, 3, 1, 0, 1, 1, 1] and "57 (54%)" in c["chart-difficulties.svg"]
+    assert "92 (76%)" in c["chart-choosing.svg"] and "40 (61%)" in c["chart-paid-before.svg"] and "17 (18%)" in c["chart-ending.svg"]
     print("analyse ok")
 
 

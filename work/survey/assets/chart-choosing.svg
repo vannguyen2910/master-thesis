@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="What is important when choosing a mentor. Teaching or coaching style 92 of 121; The price 80 of 121; Same job or field 79 of 121; Years of experience 79 of 121; Reviews from other people 72 of 121; A free trial session 66 of 121; Similar background 46 of 121.">
+<rect width="800" height="320" fill="#fff"/>
+<text x="16" y="28" font-size="18" font-weight="700" fill="#1c252e">What is important when choosing a mentor</text>
+<text x="16" y="50" font-size="13" fill="#5a6772">Q22, rated 4 or 5 of 5. Percent of 121.</text>
+<text x="320" y="89" font-size="13.5" text-anchor="end" font-weight="700" fill="#1c252e">Teaching or coaching style</text>
+<path d="M330 74 h246.9 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-246.9 z" fill="#007867"/>
+<text x="588.9" y="89" font-size="13.5" font-weight="700" fill="#1c252e">92 (76%)</text>
+<text x="320" y="123" font-size="13.5" text-anchor="end" fill="#5a6772">The price</text>
+<path d="M330 108 h214.2 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-214.2 z" fill="#8a96a3"/>
+<text x="556.2" y="123" font-size="13.5" fill="#5a6772">80 (66%)</text>
+<text x="320" y="157" font-size="13.5" text-anchor="end" fill="#5a6772">Same job or field</text>
+<path d="M330 142 h211.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-211.5 z" fill="#8a96a3"/>
+<text x="553.5" y="157" font-size="13.5" fill="#5a6772">79 (65%)</text>
+<text x="320" y="191" font-size="13.5" text-anchor="end" fill="#5a6772">Years of experience</text>
+<path d="M330 176 h211.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-211.5 z" fill="#8a96a3"/>
+<text x="553.5" y="191" font-size="13.5" fill="#5a6772">79 (65%)</text>
+<text x="320" y="225" font-size="13.5" text-anchor="end" fill="#5a6772">Reviews from other people</text>
+<path d="M330 210 h192.4 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-192.4 z" fill="#8a96a3"/>
+<text x="534.4" y="225" font-size="13.5" fill="#5a6772">72 (60%)</text>
+<text x="320" y="259" font-size="13.5" text-anchor="end" fill="#5a6772">A free trial session</text>
+<path d="M330 244 h176.0 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-176.0 z" fill="#8a96a3"/>
+<text x="518.0" y="259" font-size="13.5" fill="#5a6772">66 (55%)</text>
+<text x="320" y="293" font-size="13.5" text-anchor="end" fill="#5a6772">Similar background</text>
+<path d="M330 278 h121.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-121.5 z" fill="#8a96a3"/>
+<text x="463.5" y="293" font-size="13.5" fill="#5a6772">46 (38%)</text>
+<line x1="330" y1="68" x2="330" y2="310" stroke="#c4cdd5"/></svg>
