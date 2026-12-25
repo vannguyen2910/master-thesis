@@ -64,6 +64,7 @@ Start the recording only after a clear yes, and say the participant's code (I0x)
 **B. Looking for a mentor (9 min)**
 <!-- lang:vi -->
 - ★ Sau đó bạn đã làm gì để tìm người giúp? Kể cho mình từng bước, từ đầu đến khi bạn tìm được hoặc dừng lại. *[chưa từng tìm]* Lúc đó bạn đã xoay xở bằng cách nào? Điều gì khiến bạn không tìm mentor?
+- Probe: khi tìm trong lĩnh vực của bạn, bạn thấy những gì?
 - Probe: có lúc nào bạn tìm thấy người có vẻ phù hợp nhưng cuối cùng không thành không? Chuyện gì đã xảy ra?
 - Probe: đoạn nào làm bạn mất công hoặc nản nhất?
 - Probe: có ai giới thiệu mentor cho bạn không? Người đó nói gì khiến bạn muốn thử, hoặc không muốn thử?
@@ -124,6 +125,7 @@ Start the recording only after a clear yes, and say the participant's code (I0x)
 ### Coverage check against the guide
 | Question | Where in the guide | Note |
 |---|---|---|
+| Main (A10, [H4](../../insights/hypotheses/H4.md)) | B (what they found in their field) | Mentee side, only if the probe is asked |
 | RQ1 | B | Mentee side |
 | RQ6 | A, whole interview | Profiles come from coding, not from one question |
 | T2.1 | C | Reported behaviour, not a test of trust signs |
