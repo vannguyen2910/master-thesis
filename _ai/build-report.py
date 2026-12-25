@@ -1065,9 +1065,11 @@ a.chip:hover{filter:brightness(1.1)}
 .st-simulated,.st-planned,.st-draft{background:var(--ink);color:var(--bg)}
 .ahead .sum{font-size:1.05rem;color:var(--muted);margin:6px 0 10px}
 .ahead .kind{margin:0;color:var(--muted);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.supports{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:6px 0 14px}
+.supports>summary{cursor:pointer;font-size:.92rem;font-weight:600;color:var(--link)}
+.supports .row{display:flex;gap:4px 14px;align-items:baseline;flex-wrap:wrap;margin:10px 0 0}
 .backlinks .row{align-items:baseline}
-.supports .lbl{font-size:.8rem;color:var(--muted)}
+.supports .lbl{flex:0 0 10.5rem;font-size:.8rem;color:var(--muted)}
+.supports .irefs{flex:1 1 16rem}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin:8px 0}
 .fig{margin:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
 .fig img{display:block;width:100%;height:auto}
@@ -2150,6 +2152,18 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
             return '<a class="iref" href="#/%s"><span class="irt">%s</span></a>' % (i, esc(t))
         return chip(i)
 
+    def linked_html(ids):
+        """The items a document is evidence for, grouped by type. A long list starts closed."""
+        if not ids:
+            return ""
+        groups = [("Findings", "F"), ("Hypotheses, not proven", "H"), ("Needs", "O"), ("Evidence", "E")]
+        rows = [(name, [i for i in ids if re.match(letter + r"\d", i)]) for name, letter in groups]
+        rows.append(("Other", [i for i in ids if not any(i in found for _, found in rows)]))
+        return '<details class="supports"%s><summary>Linked insights (%d)</summary>%s</details>' % (
+            " open" if len(ids) <= 3 else "", len(ids),
+            "".join('<div class="row"><span class="lbl">%s</span><span class="irefs">%s</span></div>' % (name, "".join(iref(i) for i in found))
+                    for name, found in rows if found))
+
     def val_html(x, r):
         def link(m):
             tid = (m.group(2) or m.group(1)).strip()
@@ -2772,7 +2786,7 @@ def build(case, out_path, theme="minimal", switcher=False, team=False, bundle=Fa
             warn = '<p class="warnbox">⚠ This document is <strong>%s</strong>: %s</p>' % (esc(ART_STATUS.get(a.status, a.status)),
                 {"simulated": "results come from simulated people, not real users.", "draft": "content has not been verified.", "planned": "only planned, not carried out yet."}[a.status])
         take = ("<h2>Key takeaways</h2><ul>%s</ul>" % "".join("<li>%s</li>" % Renderer(a.path, resolver, problems).inline(x) for x in a.takeaways)) if a.takeaways else ""
-        sup = ('<div class="supports"><span class="lbl">Supports</span><span class="irefs">%s</span></div>' % "".join(iref(s) for s in a.supports)) if a.supports else ""
+        sup = linked_html(a.supports)
         med = media_html(a)
         med = ("<h2>Media</h2>%s" % med) if med else ""
         src_note = ('<p class="srcnote">Source: <code>%s</code></p>' % esc(a.source)) if a.source else ""

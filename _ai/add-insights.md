@@ -59,7 +59,7 @@ For each row choose one: keep, edit the title or relation, or cut. For a new opp
 **Instruction:**
 > Fill the document's `supports` with the codes of the items just created and the existing items that the document supports or contradicts. Edit only this property; do not edit the content of the document.
 
-**Check:** Open the document in the report: does the "Supports" line list the right items?
+**Check:** Open the document in the report: does "Linked insights" list the right items?
 **Failure sign:** `supports` points to an unrelated item.
 
 ## Step 5: Rebuild and read the warnings (YOU)
