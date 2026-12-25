@@ -26,6 +26,16 @@ The survey records what people say. This card collects what people were seen to 
 | Choosing | Reviews and price strongly moved hiring; a verified licence had no detectable effect, though the authors cannot rule out a sizeable one. Hiring rose about 10 percentage points around a professional's first review ([Farronato et al., 2019](https://conference.nber.org/conf_papers/f125378/f125378.pdf)) | US home services platform | Low to medium: a one-off job, not a relationship |
 | Paying | People overstate what they would pay by about 21% on average, and more for specialty goods ([Schmidt & Bijmolt, 2020](https://doi.org/10.1007/s11747-019-00666-6)) | Meta-analysis of 77 consumer studies | A general caution. Do not use 21% to correct mentoring prices |
 
+Figure 1 shows how few of the people who left said so.
+
+**Figure 1**
+
+*How Mentees Left an Online Mentoring Programme*
+
+![Grid of 901 squares, one per mentee: 303 did not drop out, 53 said they were leaving and 545 went inactive without saying so.](figures/behavioral-data-silent-exit.svg)
+
+*Note.* One square is one mentee (*N* = 901). The programme was German online STEM mentoring for girls aged 10 to 19, so this is not data from this project. "Did not drop out" is calculated as 901 minus 598 dropouts. Own illustration based on data from Uebler et al. (2023). `[verify]` the counts against the original article before use in the thesis. For Word: [PNG, 300 dpi](figures/behavioral-data-silent-exit.png).
+
 ### Does better fit make relationships last longer?
 The evidence is mixed, and none of it is about adult peer mentoring.
 

@@ -37,6 +37,16 @@ If a service lets people search or filter for a mentor, it assumes they name the
 | Experienced mentor | Q29 | experience | 8 of 8 | 0 of 4 |
 | Match to my goals or personality | Q29 | match | 5 of 6 | 0 of 3 |
 
+Figure 1 shows the same counts, one dot per answer.
+
+**Figure 1**
+
+*Survey Answers Found by an English Search Word, by Need and Language*
+
+![Dots for each survey answer, by need and language. English search words appear in most English answers and in none of the Vietnamese answers.](figures/semantic-search-keyword-gap.svg)
+
+*Note.* One dot is one answer coded with that need; an answer can appear under more than one need. Both questions were optional (*n* = 43 answers each, of 121 respondents). Themes were coded by one coder (the AI) and not yet checked by a second person. The search words were chosen after reading the answers. Own illustration based on the mentee survey, December 2026. For Word: [PNG, 300 dpi](figures/semantic-search-keyword-gap.png).
+
 The search words were picked after reading the answers, so this is the best case for keywords. The groups are tiny: read them as examples, not rates.
 
 **What stands out**

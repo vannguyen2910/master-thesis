@@ -45,6 +45,16 @@ This matters for [H3](../insights/hypotheses/H3.md), which rests on matching exp
 | Entries | After each session, plus one short check-in a week | The same |
 | Risk | Too short to show how relationships change | Runs to the end of February, across Develop and Delivery |
 
+Figure 1 shows the two-week version.
+
+**Figure 1**
+
+*Proposed Two-Week Diary Study Schedule*
+
+![Two-week timeline from 18 to 31 January 2027: an opening call, a diary entry on the day of each session, one check-in a week and a closing interview.](figures/diary-study-timeline.svg)
+
+*Note.* Planned procedure; fieldwork has not been run. Session, check-in and closing interview days are examples, because each pair sets its own dates. A pair may have only one session in the two weeks. Own illustration. For Word: [PNG, 300 dpi](figures/diary-study-timeline.png).
+
 Each entry should take under 5 to 10 minutes, by text or voice note. Start with a 20-minute call and end with a 30-minute interview that walks through the entries. The two-week version is recommended only because of the deadline: it can show what happens between sessions, not whether fit makes relationships last.
 
 **What to expect:** in one German learner diary, 27% of participants submitted nothing, even with daily reminders ([Arndt & Rose, 2023](https://doi.org/10.1080/1743727X.2022.2094360)). In intensive phone studies about 79% of prompts are answered, but that review leaves out once-a-day diaries ([Wrzus & Neubauer, 2023](https://doi.org/10.1177/10731911211067538)). Recruit more people than you need.

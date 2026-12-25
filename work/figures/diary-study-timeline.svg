@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="454pt" height="154pt" viewBox="0 0 454 154" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Two-week diary timeline: opening call, an entry after each session, one check-in a week and a closing interview.">
+<rect width="454" height="154" fill="#fff"/>
+<rect x="113.0" y="2" width="167.4" height="15" fill="#eaf0f6"/>
+<text x="196.7" y="12.5" font-size="8.5" font-weight="700" text-anchor="middle" fill="#1a1a1a" >Week 1</text>
+<rect x="282.4" y="2" width="167.4" height="15" fill="#eaf0f6"/>
+<text x="366.1" y="12.5" font-size="8.5" font-weight="700" text-anchor="middle" fill="#1a1a1a" >Week 2</text>
+<text x="124.1" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >18</text>
+<text x="148.3" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >19</text>
+<text x="172.5" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >20</text>
+<text x="196.7" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >21</text>
+<text x="220.89999999999998" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >22</text>
+<text x="245.1" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >23</text>
+<text x="269.29999999999995" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >24</text>
+<text x="293.5" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >25</text>
+<text x="317.7" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >26</text>
+<text x="341.9" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >27</text>
+<text x="366.1" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >28</text>
+<text x="390.3" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >29</text>
+<text x="414.5" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >30</text>
+<text x="438.7" y="29" font-size="8" font-weight="400" text-anchor="middle" fill="#555555" >31</text>
+<text x="2" y="29" font-size="8.5" font-weight="400" text-anchor="start" fill="#555555" >January 2027</text>
+<text x="2" y="55" font-size="8.5" font-weight="700" text-anchor="start" fill="#1a1a1a" >Calls with researcher</text>
+<line x1="112" y1="52" x2="450.8" y2="52" stroke="#ccc" stroke-width="0.8" />
+<text x="2" y="85" font-size="8.5" font-weight="700" text-anchor="start" fill="#1a1a1a" >Mentoring session</text>
+<line x1="112" y1="82" x2="450.8" y2="82" stroke="#ccc" stroke-width="0.8" />
+<text x="2" y="115" font-size="8.5" font-weight="700" text-anchor="start" fill="#1a1a1a" >Diary entry</text>
+<line x1="112" y1="112" x2="450.8" y2="112" stroke="#ccc" stroke-width="0.8" />
+<text x="2" y="145" font-size="8.5" font-weight="700" text-anchor="start" fill="#1a1a1a" >Weekly check-in</text>
+<line x1="112" y1="142" x2="450.8" y2="142" stroke="#ccc" stroke-width="0.8" />
+<rect x="119.1" y="47" width="10" height="10" fill="#2166ac"/>
+<text x="133.1" y="48" font-size="8" font-weight="400" text-anchor="start" fill="#1a1a1a" >Opening call, 20 min</text>
+<rect x="433.7" y="47" width="10" height="10" fill="#2166ac"/>
+<text x="429.7" y="48" font-size="8" font-weight="400" text-anchor="end" fill="#1a1a1a" >Closing interview, 30 min</text>
+<circle cx="196.7" cy="82" r="5" fill="#d07514"/>
+<text x="205.7" y="78" font-size="8" font-weight="400" text-anchor="start" fill="#1a1a1a" >Session 1</text>
+<line x1="196.7" y1="88" x2="196.7" y2="105" stroke="#555" stroke-width="0.9" />
+<circle cx="196.7" cy="112" r="5" fill="#fff" stroke="#2166ac" stroke-width="1.6"/>
+<text x="205.7" y="108" font-size="8" font-weight="400" text-anchor="start" fill="#1a1a1a" >entry the same day</text>
+<circle cx="366.1" cy="82" r="5" fill="#d07514"/>
+<text x="375.1" y="78" font-size="8" font-weight="400" text-anchor="start" fill="#1a1a1a" >Session 2</text>
+<line x1="366.1" y1="88" x2="366.1" y2="105" stroke="#555" stroke-width="0.9" />
+<circle cx="366.1" cy="112" r="5" fill="#fff" stroke="#2166ac" stroke-width="1.6"/>
+<text x="375.1" y="108" font-size="8" font-weight="400" text-anchor="start" fill="#1a1a1a" >entry the same day</text>
+<path d="M269.29999999999995 136 l6 6 l-6 6 l-6 -6 z" fill="#2166ac"/>
+<text x="260.29999999999995" y="138" font-size="8" font-weight="400" text-anchor="end" fill="#1a1a1a" >one question</text>
+<path d="M414.5 136 l6 6 l-6 6 l-6 -6 z" fill="#2166ac"/>
+<text x="405.5" y="138" font-size="8" font-weight="400" text-anchor="end" fill="#1a1a1a" >one question</text>
+</svg>

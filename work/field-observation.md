@@ -43,6 +43,16 @@ Contextual inquiry rests on four principles: context, partnership, interpretatio
 | Debrief | Mentor and mentee separately. Share your reading and let them correct it | 20 min each |
 | Follow-up | Ask about one real message or task since the session | 15 min, a week later |
 
+Figure 1 shows who does what at each step.
+
+**Figure 1**
+
+*Proposed Protocol for Observing a Mentoring Session*
+
+![Swimlane with observer, mentor and mentee across five steps: consent, preparation, session, debrief and follow-up. Consent and debrief are done separately with each person.](figures/contextual-inquiry-protocol.svg)
+
+*Note.* Planned procedure; fieldwork has not been run. Own illustration. For Word: [PNG, 300 dpi](figures/contextual-inquiry-protocol.png).
+
 **If no pair agrees:** ask an interviewee to walk through their last session with the real files open. Report it as an interview, not as observation.
 
 ### Note sheet
