@@ -21,7 +21,7 @@ The economy supports paid online learning, but price is the main open question. 
 
 **Payments and the digital economy.** Cashless payments were about 28 times GDP in 2025 (State Bank of Vietnam, 2026). The digital economy was projected at USD 39 billion in 2025, with 30 million active e-wallets (Vietstock, 2025).
 
-**Price.** A survey of 309 Vietnamese internet users found that a free mentality is the strongest drag on attitude to paying for online content, and that peer opinion pushes it up (Nguyen & Tran, 2017). The best-known peer mentoring platform is free for mentees (ADPList, 2026).
+**Price.** A survey of 309 Vietnamese internet users found that a free mentality is the strongest drag on attitude to paying for online content, and that peer opinion pushes it up (Nguyen & Tran, 2017). The best-known peer mentoring platform is free to start, with paid sessions optional ([competitor analysis](../competitor-analysis.md)).
 
 **Market.** Creators already sell coaching and courses, but the figures come from a vendor survey (Major, 2026).
 
@@ -62,7 +62,7 @@ A free-content habit is the strongest measured drag on paying, peer opinion rais
 | Factor | Impact on the product | Level |
 |---|---|---|
 | `[Vietnam]` A 2017 survey of 309 Vietnamese internet users over 18 found that willingness to pay for fee-based online content is driven by attitude to paying (standardised weight 0.549) and ethical self-efficacy against piracy (0.199). Attitude is lowered most by a free mentality (-0.532) and by perceived fee (-0.228), and raised by subjective norm, that is peer opinion (0.46), usefulness (0.178) and enjoyment (0.157). The sample was a convenience sample, mostly the authors' acquaintances, and the study covers online content in general, not mentoring (Nguyen & Tran, 2017) | A free-content habit is likely to pull the price of mentoring down, and recommendations from peers may matter. The result is old and not about mentoring, so it is a lead to test in the survey (`inferred`) | High |
-| `[Global]` The best-known peer mentoring platform is free for mentees and relies on volunteer mentors: 39,000+ approved mentors, 160+ countries, median session 30 minutes. Top booking topics in the US: resume and portfolio review 30%, changing roles 15%, design career path 12%, mock interviews 12% (ADPList, 2026) | A free benchmark sets the price anchor. Demand clusters around short, practical career tasks. Vietnam-specific numbers were not found | Medium |
+| `[Global]` The best-known peer mentoring platform is free to start, and some mentors offer paid sessions ([competitor analysis](../competitor-analysis.md)); whether its mentors are unpaid is `unknown`. It reports 39,000+ approved mentors, 160+ countries, median session 30 minutes. Top booking topics in the US: resume and portfolio review 30%, changing roles 15%, design career path 12%, mock interviews 12% (ADPList, 2026) | A free benchmark sets the price anchor. Demand clusters around short, practical career tasks. Vietnam-specific numbers were not found | Medium |
 
 ### Market size and the creator economy
 

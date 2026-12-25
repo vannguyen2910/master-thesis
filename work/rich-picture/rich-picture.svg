@@ -17,9 +17,9 @@
 <text x="600.0" y="172.0" font-size="12" text-anchor="middle" fill="#2d3142">so packaging may get cheaper</text>
 <ellipse cx="1020.0" cy="145.0" rx="150.0" ry="60.0" fill="#f3efe6" stroke="#6b6f80" stroke-width="1.4" stroke-dasharray="6,4"/>
 <text x="1020.0" y="118.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#2d3142">The free benchmark</text>
-<text x="1020.0" y="138.0" font-size="12" text-anchor="middle" fill="#2d3142">ADPList is free for mentees and</text>
-<text x="1020.0" y="155.0" font-size="12" text-anchor="middle" fill="#2d3142">relies on volunteer mentors</text>
-<text x="1020.0" y="172.0" font-size="12" text-anchor="middle" fill="#2d3142">(ADPList, 2026)</text>
+<text x="1020.0" y="138.0" font-size="12" text-anchor="middle" fill="#2d3142">ADPList is free to start and</text>
+<text x="1020.0" y="155.0" font-size="12" text-anchor="middle" fill="#2d3142">paid sessions are optional</text>
+<text x="1020.0" y="172.0" font-size="12" text-anchor="middle" fill="#2d3142">(competitor analysis)</text>
 <rect x="30" y="290" width="270" height="170" rx="14" fill="#fff" stroke="#bf4520" stroke-width="1.6"/>
 <text x="44" y="316" font-size="15" font-weight="700" fill="#bf4520">Mentors (assumed)</text>
 <text x="44" y="340" font-size="12.5" fill="#2d3142">Independent experts, no teaching</text>
