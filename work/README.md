@@ -14,6 +14,7 @@ The report builds the **Work** page from this table: the groups, the order of th
 |---|---|---|---|---|
 | Start here | What is the thesis about, and what does it ask? | `thesis-expose.md` | | |
 | Start here | | `research-questions.md` | | `thesis-expose.md` |
+| Write the paper | How does it all become the thesis? | `paper-writing/` | `paper-writing/structure.md` | `thesis-expose.md`, `research-questions.md` |
 | 1. Frame | What do we believe the problem is? | `scope.md` | | `thesis-expose.md` |
 | 1. Frame | | `lean-ux-canvas.md` | | `scope.md` |
 | 2. Look outside | What is already out there? | `pestel/` | | `research-questions.md` |
