@@ -46,6 +46,17 @@ supports: []
 
 ## Entries
 
+### 2026-12-25 · 1.5 Survey · Survey report put in the SRH chapter order (AI draft)
+- **Tags:** #global #vietnam #survey
+- **Goal of this session:** Give the survey report the standard structure of a master thesis
+- **What I did:** Reordered the [survey report](survey/report.md) to abstract, introduction, theoretical background, methods, results, discussion, conclusion. Wrote the abstract, introduction, theoretical background and the comparison with earlier research. Moved the design leads from the results to the discussion. `check-report.py` now tests the order
+- **Sources / data used:** [SRH thesis briefing](thesis-brief/index.md), slides 27 to 32; sources already in [the library](literature/index.md)
+- **Findings:** No new data; no survey figure changed
+- **Decisions and why:** Results stay descriptive and interpretation sits in the discussion, because the briefing asks for results "first purely descriptive"
+- **Problems / open questions:** The briefing expects inferential statistics if hypotheses are tested; the report has none. Citation style is not stated. Several sources were read only in part
+- **Next step:** Owner checks the new text and asks the supervisor about statistics and citation style
+- **Time spent:**
+
 ### 2026-12-25 · 1.5 Survey · Survey report rewritten as findings (AI draft)
 - **Tags:** #global #vietnam #survey
 - **Goal of this session:** Present each insight with its evidence the way the Nielsen Norman Group article on AI in UX does
