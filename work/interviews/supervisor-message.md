@@ -6,14 +6,14 @@ status: "draft"
 summary: "Draft email asking the supervisor the four questions that must be settled before the first interview."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-12-24, not sent. Part of the [interviews](index.md) card. It serves no research question; it clears the ethics blockers. The owner edits and sends it.*
+*Discover, step 1.4. AI draft on 2026-12-24, updated 2026-12-26, not sent. Part of the [interviews](index.md) card. It serves no research question; it clears the ethics blockers. The owner edits and sends it.*
 
 ## Content
 **Subject:** Master thesis: four questions before I start my interviews
 
 > Dear <supervisor name>,
 >
-> I am preparing the interviews for my master thesis on a peer-to-peer mentoring service. The mentee survey has 121 usable responses. I would like to start pilot interviews on 4 January and hold the main interviews from 7 to 17 January 2027: 5 to 8 mentors and 4 to 6 mentees, in Vietnamese.
+> I am preparing the interviews for my master thesis on a peer-to-peer mentoring service. The mentee survey has 121 usable responses. Three mentors have agreed to take part, the first on 29 December and two on 2 January. The remaining interviews should follow by 17 January 2027, for a total of 5 to 8 mentors and 4 to 6 mentees, in Vietnamese.
 >
 > Could you please confirm four points?
 >
@@ -22,7 +22,7 @@ supports: []
 > 3. Consent: is a Vietnamese consent form sufficient, or do you also need an English version in the annex?
 > 4. Scope: I plan to study mentoring across domains globally, with Vietnam as the lens. Do you agree with this scope?
 >
-> A reply by 4 January would let me keep to this schedule. I am happy to send you the consent form and both interview guides.
+> A short reply to questions 1 and 2 by 28 December would help me most, because the first interview is the next day. If you would rather I wait, I can move it. I am happy to send you the consent form and both interview guides.
 >
 > Kind regards,
 > <your name>
