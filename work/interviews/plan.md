@@ -3,10 +3,10 @@ type: "generic"
 title: "Interview plan: mentors and mentees"
 stage: "Discover"
 status: "draft"
-summary: "Who to interview, screener, recruitment message, Vietnamese consent, schedule and run sheet for the mentor and mentee interviews."
+summary: "Who to interview, screener, recruitment message, consent form, schedule and run sheet for the mentor and mentee interviews."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21, updated 2026-12-24 with new dates and mentees. Part of the [interviews](index.md) card.*
+*Discover, step 1.4. AI draft on 2026-11-21, updated 2026-12-24 with new dates and mentees, and on 2026-12-26 so that each participant chooses English or Vietnamese (owner's choice). Part of the [interviews](index.md) card.*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
@@ -27,77 +27,77 @@ One person can fill several rows. The two minimums were approved by the owner on
 Do not recruit people who depend on you (students you mentor, people who report to you). Voluntary, no payment (ethics plan, section 4).
 
 
-### Screener (6 questions, by message or form)
-<!-- lang:vi -->
-1. Lĩnh vực chuyên môn chính của anh/chị là gì? (coding / ngôn ngữ / design / leadership hoặc career coaching / khác)
-2. Anh/chị có bao nhiêu năm kinh nghiệm trong lĩnh vực đó?
-3. Anh/chị đã từng mentor hoặc dạy kèm ai chưa? Nếu rồi: có trả phí không, ở đâu (nền tảng hay trực tiếp)?
-4. Anh/chị hiện sống ở đâu (quốc gia)?
-5. Anh/chị có từng học nghiệp vụ sư phạm không? (có / không)
-6. Anh/chị đã từng soạn một khóa học, chương trình hoặc gói hướng dẫn chưa? (có / không)
-<!-- /lang:vi -->
+### Screener (7 questions, by message or form)
+1. What is your main field of expertise? (coding / a language / design / leadership or career coaching / other)
+2. How many years of experience do you have in that field?
+3. Have you ever mentored or tutored anyone? If so: was it paid, and where (on a platform or directly)?
+4. Where do you live now (country)?
+5. Have you ever had teacher training? (yes / no)
+6. Have you ever put together a course, a programme or a mentoring package? (yes / no)
+7. Would you like to talk in English or Vietnamese?
 
 Record the answers under the participant code only. Pick the first five to cover the table above, starting with the two minimums, then fill by availability.
 
 
-### Recruitment message (Vietnamese, paste and adapt)
-<!-- lang:vi -->
-> Chào anh/chị <tên>,
+### Recruitment message (paste and adapt)
+> Hello <name>,
 >
-> Mình là <tên của bạn>, học viên thạc sĩ UX và Service Design tại SRH Fernhochschule. Mình đang làm luận văn về trải nghiệm hướng dẫn và mentoring của những người có kinh nghiệm chuyên môn.
+> My name is <your name>, and I am a master student in UX and Service Design at SRH Fernhochschule. I am writing my thesis about how people with professional experience guide and mentor others.
 >
-> Mình muốn trò chuyện khoảng 45 đến 60 phút với anh/chị về những lần anh/chị hướng dẫn hoặc chỉ dẫn cho người khác, qua Zoom hoặc Google Meet. Anh/chị chưa từng làm mentor chính thức cũng tham gia được. Không có câu trả lời đúng hay sai, và anh/chị có thể bỏ qua bất kỳ câu hỏi nào hoặc dừng bất cứ lúc nào. Tên anh/chị sẽ không xuất hiện trong luận văn.
+> I would like to talk with you for about 45 minutes, or 30 if that suits you better, in English or Vietnamese, about times when you have guided or advised other people. We can use Zoom or Google Meet. You can take part even if you have never been a formal mentor. There are no right or wrong answers, and you can skip any question or stop at any time. Your name will not appear in the thesis.
 >
-> Nếu anh/chị đồng ý, mình xin ghi âm để làm bản gỡ băng, và sẽ xóa bản ghi sau khi gỡ băng xong. Sau đó mình sẵn lòng gửi anh/chị bản tóm tắt kết quả.
+> If you agree, I would like to record the conversation to make a transcript, and I will delete the recording once the transcript is done. Afterwards I am happy to send you a summary of the results.
 >
-> Anh/chị có thể cho mình một khung giờ trong khoảng 7 đến 17/1/2027 không? Liên hệ: <email của bạn>.
+> Could you suggest a time between 7 and 17 January 2027? Contact: <your email>.
 >
-> Cảm ơn anh/chị rất nhiều!
-<!-- /lang:vi -->
+> Thank you very much!
 
 
 The message leaves out packaging and matching on purpose: naming them would hint at H1 and H4 before the interview.
 
 
-### Consent (Vietnamese version of ethics plan, 5.1)
-Send it before the interview and read the key points aloud at the start. `[verify]` Vietnamese wording and retention date with the supervisor.
+### Consent (from ethics plan, 5.1)
+Send it before the interview and read the key points aloud at the start. `[verify]` the wording and the retention date with the supervisor.
 
 ```
-Tên nghiên cứu: Nghiên cứu về dịch vụ mentoring peer-to-peer
-Người nghiên cứu: <tên của bạn>, học viên thạc sĩ, SRH Fernhochschule
-Giảng viên hướng dẫn: <tên supervisor>
-Liên hệ: <email của bạn>
+Title: Research on peer-to-peer mentoring services
+Researcher: <your name>, Master student, SRH Fernhochschule
+Supervisor: <supervisor name>
+Contact: <your email>
 
-Mục đích: Buổi phỏng vấn nằm trong luận văn thạc sĩ của mình về cách kết nối
-chuyên gia và người học trong các dịch vụ mentoring.
+Purpose: This interview is part of my master thesis on how experts and
+learners can be matched in mentoring services.
 
-Diễn ra thế nào: Một cuộc trò chuyện khoảng 45 đến 60 phút về trải nghiệm làm mentor
-của anh/chị.
+What happens: A conversation of about <45 / 30> minutes, in <English /
+Vietnamese>, about your experience as a mentor.
 
-Ghi âm: Nếu anh/chị đồng ý, mình ghi âm (và hình nếu gọi video) để làm bản
-gỡ băng. Bản ghi sẽ được xóa sau <thời hạn lưu trữ>.
+Recording: With your permission I record audio (and video if on a video
+call) to make a transcript. The recording is deleted after
+<retention period>.
 
-Dữ liệu của anh/chị: Tên anh/chị không xuất hiện trong luận văn. Mình dùng
-mã (ví dụ I03) và chỉ mô tả anh/chị theo vai trò và lĩnh vực chung. Trích dẫn
-được dùng ẩn danh. Bản gỡ băng đã ẩn danh có thể nằm trong phụ lục.
+Your data: Your name will not appear in the thesis. I use a code (e.g. I03)
+and describe you only by general role and domain. Quotes are used
+anonymously. The anonymised transcript may be included in the annex.
 
-Tự nguyện: Anh/chị có thể bỏ qua câu hỏi, dừng bất cứ lúc nào và rút lại dữ
-liệu đến ngày <ngày> mà không cần nêu lý do.
+Voluntary: You can skip any question, stop at any time, and withdraw your
+data until <date> without giving a reason.
 
-Quyền của anh/chị: Anh/chị có thể yêu cầu xem, sửa hoặc xóa dữ liệu của mình
-(GDPR). Liên hệ: <email của bạn>.
+Your rights: You can ask me to show, correct or delete your data (GDPR).
+Contact: <your email>.
 
-[ ] Tôi đã đọc thông tin và đồng ý tham gia.
-[ ] Tôi đồng ý cho ghi âm / ghi hình.
-[ ] Tôi đồng ý cho dùng trích dẫn ẩn danh trong luận văn.
-[ ] Tôi muốn nhận bản tóm tắt kết quả (email: ________)
+[ ] I have read the information and agree to take part.
+[ ] I agree to the audio/video recording.
+[ ] I agree that anonymised quotes may be used in the thesis.
+[ ] I would like a summary of the results (email: ________)
 
-Mã: ______  Ngày: ______  Chữ ký hoặc "Tôi đồng ý" (email / ghi âm)
+Code: ______  Date: ______  Signature or "I agree" (email / recorded)
 ```
+
+**Vietnamese version:** the screeners, messages and consent form are in [participant-texts-vi.md](participant-texts-vi.md).
 
 
 ### Mentee interviews: what changes
-Target 4 to 6 mentees, about 50 minutes, with the [mentee guide](mentee-guide.md). The number is a proposal.
+Target 4 to 6 mentees, 45 or 30 minutes each, with the [mentee guide](mentee-guide.md). The number is a proposal.
 
 | Dimension | Aim | Why |
 |---|---|---|
@@ -108,30 +108,25 @@ Target 4 to 6 mentees, about 50 minutes, with the [mentee guide](mentee-guide.md
 
 Do not recruit your own mentees or students, current or past if they may still feel dependent on you. Survey answers are anonymous, so respondents cannot be contacted from the survey file; recruit through communities or the separate invitation form, if you made one.
 
-**Screener (4 questions)**
-<!-- lang:vi -->
-1. Bạn từ 18 tuổi trở lên chứ? (có / không; nếu không, dừng ở đây)
-2. Hiện bạn đang đi học hay đi làm, trong lĩnh vực nào, và sống ở đâu (quốc gia)?
-3. Bạn đã từng có mentor hoặc người dạy kèm chưa? (đã có, có trả phí / đã có, miễn phí / đã tìm nhưng chưa có / chưa từng tìm)
-4. Bạn muốn hoặc đã được hướng dẫn về lĩnh vực gì?
-<!-- /lang:vi -->
+**Screener (5 questions)**
+1. Are you 18 or older? (yes / no; if no, stop here)
+2. Are you studying or working at the moment, in which field, and where do you live (country)?
+3. Have you ever had a mentor or tutor? (yes, paid / yes, free / looked but have not found one / never looked)
+4. In which field would you like guidance, or have you had guidance?
+5. Would you like to talk in English or Vietnamese?
 
 **Recruitment message**
-<!-- lang:vi -->
-> Chào bạn,
+> Hello,
 >
-> Mình là <tên của bạn>, học viên thạc sĩ UX và Service Design tại SRH Fernhochschule. Mình đang làm luận văn về cách người học tìm và làm việc với mentor.
+> My name is <your name>, and I am a master student in UX and Service Design at SRH Fernhochschule. I am writing my thesis about how learners find and work with a mentor.
 >
-> Mình muốn trò chuyện khoảng 45 đến 60 phút với bạn, qua Zoom hoặc Google Meet, trong khoảng 7 đến 17/1/2027. Bạn chưa từng có mentor cũng tham gia được. Không có câu trả lời đúng hay sai, bạn có thể bỏ qua câu hỏi hoặc dừng bất cứ lúc nào, và tên bạn sẽ không xuất hiện trong luận văn. Buổi trò chuyện là tự nguyện và không có thù lao.
+> I would like to talk with you for about 45 minutes, or 30 if that suits you better, in English or Vietnamese, on Zoom or Google Meet, between 7 and 17 January 2027. You can take part even if you have never had a mentor. There are no right or wrong answers, you can skip a question or stop at any time, and your name will not appear in the thesis. The conversation is voluntary and unpaid.
 >
-> Nếu bạn đồng ý, mình xin ghi âm để làm bản gỡ băng, và sẽ xóa bản ghi sau khi gỡ băng xong. Nếu bạn quan tâm, nhắn mình qua <email của bạn> nhé. Cảm ơn bạn!
-<!-- /lang:vi -->
+> If you agree, I would like to record the conversation to make a transcript, and I will delete the recording once the transcript is done. If you are interested, write to me at <your email>. Thank you!
 
 **Consent:** use the form above with these two lines changed.
-<!-- lang:vi -->
-- Diễn ra thế nào: Một cuộc trò chuyện khoảng 45 đến 60 phút về trải nghiệm tìm và làm việc với mentor của bạn.
-- Dữ liệu của bạn: thêm câu "Bạn không cần nêu tên mentor; nếu có, mình sẽ xóa tên đó khỏi bản gỡ băng."
-<!-- /lang:vi -->
+- What happens: A conversation of about <45 / 30> minutes, in <English / Vietnamese>, about your experience of finding and working with a mentor.
+- Your data: add the sentence "You do not need to name your mentor; if you do, I will remove the name from the transcript."
 
 
 ### Schedule (proposal, re-planned on 2026-12-24)
@@ -140,7 +135,7 @@ The first plan (23 to 29 November) was not run. The new window ends well before 
 | Dates | Do |
 |---|---|
 | Thu 24 Dec to Sun 3 Jan | Send the [supervisor message](supervisor-message.md); fill in the placeholders; choose the recording and transcription tool; invite 10 to 12 mentors and 8 to 10 mentees |
-| Mon 4 to Wed 6 Jan | Follow up with the supervisor if there is no reply. Pilot one mentor and one mentee who do not depend on you; fix unclear questions; count a pilot only if its guide did not change |
+| Mon 4 to Wed 6 Jan | Follow up with the supervisor if there is no reply. Pilot one mentor and one mentee who do not depend on you; fix unclear questions in both language versions; do one pilot in each language if you can; count a pilot only if its guide did not change |
 | Thu 7 to Sun 17 Jan | Run 5 to 8 mentor and 4 to 6 mentee interviews, 1 to 2 a day; write the debrief note within 30 minutes of each |
 | Mon 18 to Thu 21 Jan | Finish transcribing and anonymising; log in `work/research-log.md`; start the synthesis |
 
@@ -149,9 +144,15 @@ The first plan (23 to 29 November) was not run. The new window ends well before 
 **Stop on Sun 17 Jan.** If fewer than 5 mentor interviews are done, record the real number as a limitation and ask the supervisor whether it is enough.
 
 
+### Two lengths: 45 or 30 minutes
+Offer 45 minutes first; use 30 when that is all the person can give. Aim for at least 3 mentor and 3 mentee interviews of 45 minutes (AI proposal), because the short version skips the questions on AI, motivation and teaching style. A 30-minute interview counts as a full interview for the questions it asks. Book a little extra time in your own calendar for the debrief note.
+
+
 ### Run sheet for each interview
 **Before (15 min)**
 - [ ] Consent sent and a reply received (or recorded yes at the start)
+- [ ] Length agreed (45 or 30 minutes) and written in the consent form; for 30 minutes, consent answered before the call
+- [ ] Language chosen by the participant (screener); guide and consent form in that language
 - [ ] Participant code assigned (I01, I02...), code-to-name list kept in a separate protected file
 - [ ] Recording tool tested; second device ready as a backup
 - [ ] Guide open, timer visible, notes template ready
@@ -164,6 +165,7 @@ The first plan (23 to 29 November) was not run. The new window ends well before 
 **After (within 30 minutes)**
 - [ ] Debrief note: three things I learned, one thing that surprised me, one thing I would change in the guide
 - [ ] Recording saved to `work/sources/_raw-private/` (I cannot read this folder, by design)
+- [ ] Interview language and length written at the top of the transcript; transcript kept in that language
 - [ ] Transcript anonymised: names, employers, usernames, places that identify the person
 - [ ] Anonymised transcript saved in `work/sources/anonymised/` with the code, and one line added to `work/research-log.md`
 
@@ -175,4 +177,4 @@ The first plan (23 to 29 November) was not run. The new window ends well before 
 
 
 ## Source and limits
-See [index.md](index.md). The recruitment message and consent are my drafts; the supervisor has not confirmed them.
+See [index.md](index.md). Participants choose English or Vietnamese. Report how many interviews were held in each language and mark every translated quote; people who speak neither are left out. The recruitment message and consent are my drafts; the supervisor has not confirmed them.

@@ -46,6 +46,17 @@ supports: []
 
 ## Entries
 
+### 2026-12-26 · 1.4 Interviews · Interview material in English and Vietnamese (AI draft)
+- **Tags:** #vietnam #global #interviews #decision
+- **Goal of this session:** Settle the interview language
+- **What I did:** Translated the [mentor guide](interviews/guide.md), the [mentee guide](interviews/mentee-guide.md), the screeners, the recruitment messages and the consent form in the [plan](interviews/plan.md) to English. Updated the [supervisor message](interviews/supervisor-message.md). Later the same day, put the Vietnamese versions back as separate files: [mentor script](interviews/guide-vi.md), [mentee script](interviews/mentee-guide-vi.md) and [participant texts](interviews/participant-texts-vi.md)
+- **Sources / data used:** The Vietnamese drafts (in git, commits 0964d23 and 0854913); [ethics plan](../context/ethics-and-consent.md)
+- **Findings:** None
+- **Decisions and why:** The owner first chose English, then decided the same day to let each participant choose English or Vietnamese. This fits the ethics plan, which says not to exclude people who struggle with English. The owner also asked for a 45-minute and a 30-minute version, because some people can only give 30 minutes; which questions the short version skips is an AI proposal
+- **Problems / open questions:** Quotes from Vietnamese interviews need an English translation, marked as such; question wording may work differently in each language. The supervisor has not confirmed the approach
+- **Next step:** Owner reads the questions aloud in both languages, sends the supervisor message and pilots both guides
+- **Time spent:**
+
 ### 2026-12-25 · 1.5 Survey · Survey report put in the SRH chapter order (AI draft)
 - **Tags:** #global #vietnam #survey
 - **Goal of this session:** Give the survey report the standard structure of a master thesis

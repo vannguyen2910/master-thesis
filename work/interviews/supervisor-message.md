@@ -13,13 +13,13 @@ supports: []
 
 > Dear <supervisor name>,
 >
-> I am preparing the interviews for my master thesis on a peer-to-peer mentoring service. The mentee survey has 121 usable responses. I would like to start pilot interviews on 4 January and hold the main interviews from 7 to 17 January 2027: 5 to 8 mentors and 4 to 6 mentees, in Vietnamese.
+> I am preparing the interviews for my master thesis on a peer-to-peer mentoring service. The mentee survey has 121 usable responses. I would like to start pilot interviews on 4 January and hold the main interviews from 7 to 17 January 2027: 5 to 8 mentors and 4 to 6 mentees, in English or Vietnamese.
 >
 > Could you please confirm four points?
 >
 > 1. Ethics: do my survey and interviews need a formal ethics review, or is it enough to describe the ethics approach in the methods chapter?
 > 2. Retention: I plan to delete each recording once the transcript has been checked, and to keep only anonymised transcripts. Is this acceptable, and how long should I keep the transcripts?
-> 3. Consent: is a Vietnamese consent form sufficient, or do you also need an English version in the annex?
+> 3. Language and consent: each participant can choose English or Vietnamese for the interview and the consent form. I would translate the Vietnamese quotes I use into English and say so in the methods chapter. Is this acceptable, and should the original quotes go in the annex?
 > 4. Scope: I plan to study mentoring across domains globally, with Vietnam as the lens. Do you agree with this scope?
 >
 > A reply by 4 January would let me keep to this schedule. I am happy to send you the consent form and both interview guides.
