@@ -6,7 +6,7 @@ status: "draft"
 summary: "Who to interview, screener, recruitment message, consent form, schedule and run sheet for the mentor and mentee interviews."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21, updated 2026-12-24 with new dates and mentees, and on 2026-12-26 so that each participant chooses English or Vietnamese (owner's choice). Part of the [interviews](index.md) card.*
+*Discover, step 1.4. AI draft on 2026-11-21, updated 2026-12-24 with new dates and mentees, and on 2026-12-26 so that each participant chooses English or Vietnamese (owner's choice) and with the first three mentors booked. Part of the [interviews](index.md) card.*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
@@ -25,6 +25,19 @@ Target 6 to 8 mentors, at least 5 completed.
 One person can fill several rows. The two minimums were approved by the owner on 2026-12-24; if they are not met, say so as a limitation when reading H1.
 
 Do not recruit people who depend on you (students you mentor, people who report to you). Voluntary, no payment (ethics plan, section 4).
+
+
+### Mentors booked (3 of at least 5)
+Reported by the owner on 2026-12-26. Codes only: the names stay in the owner's separate code-to-name list, never in this folder or on GitHub. Fill in the open cells before each interview.
+
+| Code | Date | Time | Language | Length | Fields from the screener | Consent | State |
+|---|---|---|---|---|---|---|---|
+| I01 | Tue 29 Dec 2026 | `unknown` | `unknown` | `unknown` | `unknown` | not confirmed | Booked; also the mentor pilot |
+| I02 | Sat 2 Jan 2027 | `unknown` | `unknown` | `unknown` | `unknown` | not confirmed | Booked |
+| I03 | Sat 2 Jan 2027 | `unknown` | `unknown` | `unknown` | `unknown` | not confirmed | Booked |
+
+- **Still to recruit:** at least 2 more mentors. Once the screener answers are in, check them against the table above; the two minimums (2 who never packaged or charged, 4 without a teaching qualification) decide who to invite next.
+- **I02 and I03 are on the same day:** leave at least 90 minutes between them for the debrief note and a break.
 
 
 ### Screener (7 questions, by message or form)
@@ -129,14 +142,18 @@ Do not recruit your own mentees or students, current or past if they may still f
 - Your data: add the sentence "You do not need to name your mentor; if you do, I will remove the name from the transcript."
 
 
-### Schedule (proposal, re-planned on 2026-12-24)
-The first plan (23 to 29 November) was not run. The new window ends well before Tết (6 February 2027). It overlaps the first two weeks of Develop in the [timeline](../research-timeline.md), so Define and Develop start with partial evidence or move.
+### Schedule (proposal, re-planned on 2026-12-24, updated on 2026-12-26)
+The first plan (23 to 29 November) was not run. The first three mentors are booked earlier than the 7 January start, so I01 doubles as the mentor pilot. The window still ends well before Tết (6 February 2027). It overlaps the first two weeks of Develop in the [timeline](../research-timeline.md), so Define and Develop start with partial evidence or move.
 
 | Dates | Do |
 |---|---|
-| Thu 24 Dec to Sun 3 Jan | Send the [supervisor message](supervisor-message.md); fill in the placeholders; choose the recording and transcription tool; invite 10 to 12 mentors and 8 to 10 mentees |
-| Mon 4 to Wed 6 Jan | Follow up with the supervisor if there is no reply. Pilot one mentor and one mentee who do not depend on you; fix unclear questions in both language versions; do one pilot in each language if you can; count a pilot only if its guide did not change |
-| Thu 7 to Sun 17 Jan | Run 5 to 8 mentor and 4 to 6 mentee interviews, 1 to 2 a day; write the debrief note within 30 minutes of each |
+| By Mon 28 Dec | Send the [supervisor message](supervisor-message.md); fill in the placeholders in the consent; choose and test the recording tool; ask I01, I02 and I03 for their language and length, and send each the consent and the screener in that language |
+| Tue 29 Dec | I01, used as the mentor pilot. Write the debrief note within 30 minutes |
+| Wed 30 Dec to Fri 1 Jan | Fix unclear questions in both language versions of the mentor guide. Count I01 only if the guide did not change |
+| Sat 2 Jan | I02 and I03 |
+| Until Sun 3 Jan | Invite 7 to 9 more mentors and 8 to 10 mentees |
+| Mon 4 to Wed 6 Jan | Follow up with the supervisor if there is no reply. Pilot one mentee who does not depend on you, or one in each language if you can; fix unclear questions in both language versions; count the pilot only if the guide did not change |
+| Thu 7 to Sun 17 Jan | Run the remaining mentor interviews (2 to 5 more) and 4 to 6 mentee interviews, 1 to 2 a day; write the debrief note within 30 minutes of each |
 | Mon 18 to Thu 21 Jan | Finish transcribing and anonymising; log in `work/research-log.md`; start the synthesis |
 
 **Check on Sun 10 Jan:** if fewer than 5 mentors or 4 mentees are booked, send a second round using the referrals from the closing block.

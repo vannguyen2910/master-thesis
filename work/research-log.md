@@ -57,6 +57,17 @@ supports: []
 - **Next step:** Owner reads the questions aloud in both languages, sends the supervisor message and pilots both guides
 - **Time spent:**
 
+### 2026-12-26 · 1.4 Interviews · First three mentors booked (AI draft)
+- **Tags:** #setup #interview
+- **Goal of this session:** Record the bookings and move the schedule forward
+- **What I did:** The owner recruited three mentors: I01 on 29 December, I02 and I03 on 2 January. Claude updated the [plan](interviews/plan.md), the interview card, the timeline and the [supervisor message](interviews/supervisor-message.md)
+- **Sources / data used:** The owner's message of 2026-12-26
+- **Findings:** None. No interview has been run
+- **Decisions and why:** Codes instead of names, as the ethics plan asks. I01 doubles as the mentor pilot because it comes first (proposal)
+- **Problems / open questions:** Interview times, screener answers and consent for all three; the supervisor's answer, contact details and recording tool are still open, and I01 is three days away
+- **Next step:** Owner sends the supervisor message, the consent and the screener by 28 December
+- **Time spent:**
+
 ### 2026-12-25 · 1.5 Survey · Survey report put in the SRH chapter order (AI draft)
 - **Tags:** #global #vietnam #survey
 - **Goal of this session:** Give the survey report the standard structure of a master thesis
