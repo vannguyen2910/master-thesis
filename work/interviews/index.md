@@ -5,7 +5,7 @@ stage: "Discover"
 status: "draft"
 summary: "Step 1.4: mentor and mentee interviews in English or Vietnamese, from 29 December 2026 to 17 January 2027. Plan, two guides, run sheet and, later, synthesis are in this folder."
 takeaways:
-  - "Two guides, each in a 45-minute and a 30-minute version: nine must-ask questions in 45 minutes; in 30 minutes, six for mentors and seven for mentees."
+  - "Two guides, each in a 45-minute and a 30-minute version: in 45 minutes, eleven must-ask questions for mentors and nine for mentees; in 30 minutes, eight and seven."
   - "Three things block the first interview: the supervisor's answer on ethics and retention, the contact email in the consent, and the recording and transcription tool."
   - "Three mentors are booked: I01 on 29 December, I02 and I03 on 2 January. No interview has been run yet; I01 also tests the mentor guide."
 supports: []

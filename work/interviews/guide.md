@@ -3,10 +3,10 @@ type: "generic"
 title: "Interview guide: mentors"
 stage: "Discover"
 status: "draft"
-summary: "Interview guide for mentors, in English, in a 45-minute and a 30-minute version, with nine must-ask questions (six in the short one) ordered by the riskiest assumptions, one first probe per block and a coverage check."
+summary: "Interview guide for mentors, in English, in a 45-minute and a 30-minute version, with eleven must-ask questions (eight in the short one) ordered by the riskiest assumptions, one first probe per block and a coverage check."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21, must-ask questions replaced on 2026-12-24 and reworded on 2026-12-29, before the first interview (both owner approved). Part of the [interviews](index.md) card. The questions are written from the "Test first" list in the [assumptions map](../assumptions-map.md), the [research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the pilot is how it gets tested. Translated to English on 2026-12-26 by the AI tool; the Vietnamese version is [guide-vi.md](guide-vi.md).*
+*Discover, step 1.4. AI draft on 2026-11-21, must-ask questions replaced on 2026-12-24 and reworded on 2026-12-29, before the first interview (both owner approved). Two must-asks on motivation and format (★A1, ★A2) added the same day. Part of the [interviews](index.md) card. The questions are written from the "Test first" list in the [assumptions map](../assumptions-map.md), the [research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the pilot is how it gets tested. Translated to English on 2026-12-26 by the AI tool; the Vietnamese version is [guide-vi.md](guide-vi.md).*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
@@ -30,7 +30,7 @@ H2, H5 and H6 rest mainly on the [mentee interviews](mentee-guide.md).
 
 **For 30 minutes:** the consent form must be read and answered before the call, and the screener answers replace most of the warm-up. Ask no probes unless you are ahead of time. Questions marked *[45]* are skipped.
 
-★ = must ask, 9 in all, or 6 in the 30-minute version. Ask the parts of a ★ one at a time. "First probe" is the one to ask if there is time for only one in that block. "If time" probes are optional. In the 45-minute version, when time runs short, cut probes first, then ★9, then ★8. Never cut ★2 to ★7 in either version. Block A is a warm-up and is always asked.
+★ = must ask, 11 in all, or 8 in the 30-minute version. Ask the parts of a ★ one at a time. "First probe" is the one to ask if there is time for only one in that block. "If time" probes are optional. In the 45-minute version, when time runs short, cut probes first, then ★9, then ★8. Never cut ★2 to ★7 in either version. Block A opens with the warm-up and is always asked.
 
 **Ground rules while interviewing**
 - Ask about specific past events ("the last time", "tell me about a case"), not opinions in general. Stories are more reliable than "what do you think about...".
@@ -43,19 +43,19 @@ H2, H5 and H6 rest mainly on the [mentee interviews](mentee-guide.md).
 | Block | 45 min | Ask | 30 min | Ask | Serves |
 |---|---|---|---|---|---|
 | 0 Opening and consent | 3 |  | 2 |  | Ethics |
-| A Background | 2 |  | 1 | First question only | RQ7, T4.1 |
-| B How mentees come to you | 8 | ★1, ★2, first probe | 5 | ★2 | Main, RQ1, RQ2, RQ6, T2.1, T3.1 |
+| A Background, motivation and format | 5 | ★A1, ★A2 | 3 | ★A1, ★A2 | RQ7, RQ8, T4.1 |
+| B How mentees come to you | 7 | ★1, ★2, first probe | 4 | ★2 | Main, RQ1, RQ2, RQ6, T2.1, T3.1 |
 | C Packaging what you know | 8 | ★3, ★4, first probe | 8 | ★3, ★4 | T1.1, RQ3 |
-| D Relationships that lasted or ended | 10 | ★5, ★6, first probe | 9 | ★5, ★6 | T3.2, T3.3, RQ4 |
+| D Relationships that lasted or ended | 9 | ★5, ★6, first probe | 9 | ★5, ★6 | T3.2, T3.3, RQ4 |
 | E Money | 5 | ★7, first probe | 3 | ★7 | T1.2, T7.1, T7.2 |
 | F What keeps you going | 3 | ★8 | 0 | Skip | T1.2, RQ8 |
 | G AI | 2 | ★9 | 0 | Skip | T5.1, RQ9 |
 | Closing | 2 |  | 1 |  | Snowball, check |
-| Buffer | 2 |  | 1 |  |  |
+| Buffer | 1 |  | 0 |  |  |
 
 **What 30 minutes leaves out:** ★1 (what mentees check; the mentee interviews are the main source for H6), ★8 (motivation, RQ8) and ★9 (AI, T5.1, RQ9), plus the Vietnam probe (T7.1). The platform-fee probe rarely fits in 45 minutes either; ask it only when you are ahead of time.
 
-The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45-minute version, block D should end by minute 31; if it is later than minute 34, ask only ★7 and close. In the 30-minute version, start block D by minute 16 and ★7 by minute 25.
+The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45-minute version, block D should end by minute 32; if it is later than minute 34, ask only ★7 and close. In the 30-minute version, start block D by minute 17 and ★7 by minute 26.
 
 **Which version to use (decide from the screener)**
 - **Has mentored or taught others:** use the main questions.
@@ -71,11 +71,12 @@ The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45
 
 Start the recording only after a clear yes, and say the participant's code aloud ("This is interview I0x") instead of their name. Use the name they chose for the rest of the interview.
 
-**A. Background (2 min; 30-minute version: 1, warm-up)**
+**A. Background (5 min; 30-minute version: 3)**
 - Could you briefly tell me about your current work and your field of expertise?
-- When did you start guiding or mentoring other people? How do you do it now? *[not yet a mentor]* Has anyone ever asked you for guidance in your field?
+- ★A1 What made you start mentoring outside your main job? *(Listen, then ask:)* When was that? *[not yet a mentor]* Have you ever thought about mentoring outside your main job? What made you think of it?
+- ★A2 Which formats have you mentored in: one-to-one, small group or class? *(Wait for the answer.)* Which do you like best? Why? *[not yet a mentor]* If you were to mentor, which format would you want: one-to-one, small group or class? Why?
 
-**B. How mentees come to you (8 min; 30-minute version: 5)**
+**B. How mentees come to you (7 min; 30-minute version: 4)**
 - ★1 *[45]* Tell me about the last time someone you did not know decided to learn with you. Before they decided, what did they ask or look at? *[not yet a mentor]* Tell me about the last time someone asked you for guidance or professional advice. What did they know about you before they asked?
 - ★2 In the last three months, who has asked you for mentoring? *(Ask about one person at a time.)* Did you accept that person? Why? *[not yet a mentor]* In the last three months, who has asked you for guidance? *(Ask about one person at a time.)* Did you help that person? Why? (If no one: when was the last time?)
 - First probe: do you have time to take on more people at the moment? If so: what has kept you from taking on more?
@@ -97,7 +98,7 @@ For each person named in ★2, note: accepted or not, the reason (fit, time, mon
 
 When coding ★4, sort each barrier: does not know how to begin, time, no demand, confidence, tools, or teaching skill. T1.1 asks which of these service design can solve and which need pedagogy training.
 
-**D. Relationships that lasted or ended (10 min; 30-minute version: 9)**
+**D. Relationships that lasted or ended (9 min; 30-minute version: 9)**
 - ★5 Tell me about the person you have mentored the longest. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss? *[not yet a mentor]* Tell me about the person who has guided you the longest. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss?
 - ★6 Has mentoring someone ever ended earlier than you expected? Tell me about that time. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss? (Ask it the same way for *[not yet a mentor]*.)
 - First probe: what made that relationship continue, or stop?
@@ -154,7 +155,7 @@ The checklist in [research-questions.md](../research-questions.md) asks for at l
 |---|---|---|
 | Main (A10) | ★2 | Mentor side only |
 | T1.1, RQ3 | ★3, ★4 | |
-| T1.2, RQ8 | ★7, ★8 | |
+| T1.2, RQ8 | ★A1, ★7, ★8 | ★A1 asks why they started, ★8 why they continue |
 | RQ1 | ★1, ★2, ★7 | Includes the effort of proving themselves (A2), as a probe |
 | RQ7 | A, whole interview | Profiles come from coding the answers, not from one question |
 | T2.1 | ★1 | What mentees asked or checked, as the mentor remembers it; the [mentee guide](mentee-guide.md) covers the mentee view |
@@ -169,7 +170,7 @@ The checklist in [research-questions.md](../research-questions.md) asks for at l
 
 Branches: people who have not mentored yet answer the "*[not yet a mentor]*" versions, so T3.3 and RQ4 rest mainly on the others. T7.1 rests on Vietnamese participants only, because the "*[outside VN]*" answers do not describe Vietnam.
 
-The 30-minute version skips ★1, ★8 and ★9, so T2.1, RQ8, T5.1 and RQ9 rest on the 45-minute interviews only. Report how many people were asked each question.
+The 30-minute version skips ★1, ★8 and ★9, so T2.1, T5.1 and RQ9 rest on the 45-minute interviews only. Report how many people were asked each question.
 
 Gaps: mentee-side T2.1, T3.1, RQ2 and RQ6 rest on the [mentee guide](mentee-guide.md) and stay open until those interviews are run. T3.4, T6.1 and RQ5 are not served by this guide.
 
