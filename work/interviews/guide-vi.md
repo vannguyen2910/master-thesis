@@ -6,7 +6,7 @@ status: "draft"
 summary: "Vietnamese version of the mentor interview guide: the script and questions to read aloud."
 supports: []
 ---
-*Discover, step 1.4. Vietnamese version of the [mentor guide](guide.md), with the wording drafted before the English translation of 2026-12-26. Part of the [interviews](index.md) card. Only the script is here; the coverage check and the notes on reading the answers stay in the English file. If you change a question, change it in both files. Not tested.*
+*Discover, step 1.4. Vietnamese version of the [mentor guide](guide.md), with the wording drafted before the English translation of 2026-12-26 and revised on 2026-12-29, before the first interview (owner approved). Part of the [interviews](index.md) card. Only the script is here; the coverage check and the notes on reading the answers stay in the English file. If you change a question, change it in both files. Not tested.*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
@@ -50,7 +50,11 @@ The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45
 
 **0. Opening (3 min; 30-minute version: 2)**
 <!-- lang:vi -->
-> Cảm ơn anh/chị đã dành thời gian. Trước tiên, anh/chị muốn mình xưng hô thế nào cho thoải mái ạ? Buổi này khoảng <45 / 30> phút. Mình không đánh giá anh/chị và cũng không giới thiệu hay bán sản phẩm nào; mình chỉ muốn nghe trải nghiệm thật của anh/chị, không có đúng hay sai. Anh/chị có thể bỏ qua câu hỏi hoặc dừng bất cứ lúc nào. Mình xin phép ghi âm để gỡ băng; bản ghi sẽ được xóa sau <thời hạn>, và tên anh/chị không xuất hiện trong luận văn. Anh/chị đồng ý cho mình ghi âm chứ?
+> Cảm ơn anh/chị đã dành thời gian cho mình. Trước tiên, anh/chị muốn mình xưng hô thế nào cho thoải mái ạ?
+>
+> *(Chờ trả lời.)* Buổi này khoảng <45 / 30> phút. Mình muốn nghe những chuyện anh/chị đã thật sự trải qua, nên không có câu trả lời đúng hay sai. Mình không đánh giá anh/chị, cũng không giới thiệu hay bán sản phẩm nào. Câu nào không muốn trả lời thì anh/chị cứ bỏ qua, và anh/chị có thể dừng bất cứ lúc nào.
+>
+> Mình xin phép ghi âm để gỡ băng. Bản ghi sẽ được xóa sau <thời hạn>, và tên anh/chị không xuất hiện trong luận văn. Anh/chị có đồng ý cho mình ghi âm không ạ?
 <!-- /lang:vi -->
 
 Start the recording only after a clear yes, and say the participant's code aloud ("Đây là buổi phỏng vấn I0x") instead of their name. Use the form of address they chose for the rest of the interview (the questions below use "anh/chị").
@@ -64,8 +68,8 @@ Start the recording only after a clear yes, and say the participant's code aloud
 **B. How mentees come to you (8 min; 30-minute version: 5)**
 <!-- lang:vi -->
 - ★1 *[45]* Hãy kể về lần gần nhất một người chưa quen quyết định học với anh/chị. Trước khi quyết định, họ đã hỏi hoặc xem những gì? *[chưa mentor]* Hãy kể về lần gần nhất có người nhờ anh/chị hướng dẫn hoặc xin lời khuyên chuyên môn. Họ biết gì về anh/chị trước khi hỏi?
-- ★2 Trong ba tháng gần đây, có những ai nhờ anh/chị hướng dẫn? Vì sao anh/chị nhận hoặc không nhận từng người? *[chưa mentor]* Trong ba tháng gần đây, có những ai nhờ anh/chị chỉ dẫn? Vì sao anh/chị giúp hoặc không giúp từng người? (Nếu không có ai: lần gần nhất là khi nào?)
-- Probe đầu tiên: hiện anh/chị còn thời gian nhận thêm người không? Nếu còn, vì sao chỗ đó đang trống?
+- ★2 Trong ba tháng gần đây, những ai đã nhờ anh/chị hướng dẫn? *(Hỏi lần lượt từng người.)* Anh/chị có nhận người đó không? Vì sao? *[chưa mentor]* Trong ba tháng gần đây, những ai đã nhờ anh/chị chỉ dẫn? *(Hỏi lần lượt từng người.)* Anh/chị có giúp người đó không? Vì sao? (Nếu không có ai: lần gần nhất là khi nào?)
+- Probe đầu tiên: hiện anh/chị còn thời gian nhận thêm người không? Nếu còn: điều gì khiến anh/chị chưa nhận thêm?
 - Nếu còn giờ: họ biết đến anh/chị bằng cách nào? Có ai giới thiệu không?
 - Nếu còn giờ: anh/chị đã phải làm những gì để họ yên tâm, trước khi bắt đầu?
 - Nếu còn giờ: có ai từng hỏi về bằng cấp hay chứng chỉ sư phạm của anh/chị chưa? Chuyện thế nào?
@@ -78,8 +82,8 @@ For each person named in ★2, note: accepted or not, the reason (fit, time, mon
 
 **C. Packaging what you know (8 min; 30-minute version: 8)**
 <!-- lang:vi -->
-- ★3 Hãy nhớ lại một lần anh/chị cố gắng (hoặc muốn) biến kiến thức của mình thành một chương trình có cấu trúc. Chuyện gì đã xảy ra?
-- ★4 Việc đầu tiên anh/chị làm lúc đó là gì? Đoạn nào khó nhất hoặc khiến anh/chị dừng lại? (Nếu chưa từng thử: điều gì khiến anh/chị chưa làm?)
+- ★3 Anh/chị nhớ lại giúp mình một lần anh/chị soạn, hoặc định soạn, một khóa học, chương trình hay gói hướng dẫn. Lần đó diễn ra thế nào?
+- ★4 Việc đầu tiên anh/chị làm lúc đó là gì? Đoạn nào khó nhất? Có lúc nào anh/chị dừng lại không, và vì sao? (Nếu chưa từng thử: điều gì khiến anh/chị chưa làm?)
 - Probe đầu tiên: anh/chị đã chuẩn bị những gì cho buổi hướng dẫn gần nhất? Mất bao lâu?
 - Nếu còn giờ: lúc bị kẹt, anh/chị đã nhờ ai hoặc dùng cách gì?
 - Nếu còn giờ: nếu có ai đó hỗ trợ đúng một việc để phần này dễ hơn, đó sẽ là việc gì?
@@ -89,8 +93,8 @@ When coding ★4, sort each barrier: does not know how to begin, time, no demand
 
 **D. Relationships that lasted or ended (10 min; 30-minute version: 9)**
 <!-- lang:vi -->
-- ★5 Hãy kể về mối quan hệ mentor – mentee kéo dài lâu nhất của anh/chị. Lúc bắt đầu, hai bên đã nói rõ với nhau những gì? *[chưa mentor]* Hãy kể về người đã hướng dẫn anh/chị lâu nhất. Lúc bắt đầu, hai bên đã nói rõ với nhau những gì?
-- ★6 Còn một mối quan hệ kết thúc sớm hơn anh/chị mong đợi thì sao? Lúc bắt đầu, hai bên đã nói rõ những gì? (Cùng cách hỏi cho *[chưa mentor]*.)
+- ★5 Anh/chị kể cho mình nghe về người mà anh/chị đã hướng dẫn lâu nhất. *(Nghe hết câu chuyện rồi mới hỏi.)* Lúc mới bắt đầu, hai bên đã trao đổi với nhau những gì? *[chưa mentor]* Anh/chị kể cho mình nghe về người đã hướng dẫn anh/chị lâu nhất. *(Nghe hết câu chuyện rồi mới hỏi.)* Lúc mới bắt đầu, hai bên đã trao đổi với nhau những gì?
+- ★6 Có lần nào việc hướng dẫn kết thúc sớm hơn anh/chị mong đợi không? Anh/chị kể lại lần đó giúp mình. *(Nghe hết câu chuyện rồi mới hỏi.)* Lúc mới bắt đầu, hai bên đã trao đổi với nhau những gì? (Cùng cách hỏi cho *[chưa mentor]*.)
 - Probe đầu tiên: điều gì khiến mối quan hệ đó tiếp tục, hoặc dừng lại?
 - Nếu còn giờ: anh/chị nhận ra hai bên hợp hay không hợp từ lúc nào? Nhờ điều gì?
 - Nếu còn giờ: có giai đoạn nào anh/chị quá bận để gặp mentee không? Mối quan hệ đó sau này ra sao?
@@ -101,7 +105,7 @@ Fill in the same four facts for both stories, so the two can be compared: how lo
 
 **E. Money (5 min; 30-minute version: 3)**
 <!-- lang:vi -->
-- ★7 Lần gần nhất anh/chị hướng dẫn ai đó, chuyện tiền bạc được xử lý thế nào? *[chưa mentor]* Lần gần nhất anh/chị chỉ dẫn cho ai đó, hai bên có nhắc đến chuyện tiền bạc không? Chuyện thế nào?
+- ★7 Lần gần nhất anh/chị hướng dẫn ai đó, anh/chị có thu phí không? Hai bên đã trao đổi chuyện đó thế nào? *[chưa mentor]* Lần gần nhất anh/chị chỉ dẫn cho ai đó, hai bên có nhắc đến chuyện tiền bạc không? Chuyện thế nào?
 - Hỏi tiếp, nếu có thu phí: mức bao nhiêu, và người đó phản ứng thế nào? Nếu miễn phí: vì sao anh/chị chọn không thu?
 - Probe đầu tiên: có điều gì ở Việt Nam (cách thanh toán, niềm tin, quy định, thuế) từng khiến việc nhận phí khó hơn không? *[ngoài VN]* Có điều gì ở nơi anh/chị sống từng khiến việc nhận phí khó hơn không?
 - Probe thứ hai (phí nền tảng): anh/chị đã từng dùng nền tảng nào giữ lại một phần thu nhập chưa? Mức đó anh/chị thấy sao? Nếu chưa: mức nào anh/chị thấy hợp lý, mức nào là quá nhiều?
@@ -127,7 +131,7 @@ Fill in the same four facts for both stories, so the two can be compared: how lo
 <!-- lang:vi -->
 - Còn điều gì quan trọng mà mình chưa hỏi không?
 - Anh/chị có thể giới thiệu một mentor ở lĩnh vực khác (hoặc ở Việt Nam) cho mình nói chuyện không? (Chỉ hỏi, không ép.)
-- Nhắc lại: dữ liệu ẩn danh, quyền rút lại đến <ngày>, bản tóm tắt sẽ được gửi nếu họ chọn.
+- Mình xin nhắc lại: tên anh/chị không xuất hiện trong luận văn. Nếu đổi ý, anh/chị có thể rút lại dữ liệu đến ngày <ngày>. Nếu anh/chị đã chọn nhận bản tóm tắt kết quả, mình sẽ gửi khi hoàn thành. Cảm ơn anh/chị nhiều ạ!
 <!-- /lang:vi -->
 
 After the last answer you can say that the thesis designs a mentoring service, because the invitation leaves that out.

@@ -6,7 +6,7 @@ status: "draft"
 summary: "Interview guide for mentors, in English, in a 45-minute and a 30-minute version, with nine must-ask questions (six in the short one) ordered by the riskiest assumptions, one first probe per block and a coverage check."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21, must-ask questions replaced on 2026-12-24 (owner approved). Part of the [interviews](index.md) card. The questions are written from the "Test first" list in the [assumptions map](../assumptions-map.md), the [research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the pilot is how it gets tested. Translated to English on 2026-12-26 by the AI tool; the Vietnamese version is [guide-vi.md](guide-vi.md).*
+*Discover, step 1.4. AI draft on 2026-11-21, must-ask questions replaced on 2026-12-24 and reworded on 2026-12-29, before the first interview (both owner approved). Part of the [interviews](index.md) card. The questions are written from the "Test first" list in the [assumptions map](../assumptions-map.md), the [research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the pilot is how it gets tested. Translated to English on 2026-12-26 by the AI tool; the Vietnamese version is [guide-vi.md](guide-vi.md).*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
@@ -63,7 +63,11 @@ The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45
 - **Lives outside Vietnam:** use the version marked "*[outside VN]*" in E. T7.1 then rests on the Vietnamese participants only; say so when coding.
 
 **0. Opening (3 min; 30-minute version: 2)**
-> Thank you for making time for this. First, what would you like me to call you? This will take about <45 / 30> minutes. I am not evaluating you, and I am not presenting or selling any product. I just want to hear about your real experience, and there are no right or wrong answers. You can skip a question or stop at any time. I would like to record our conversation so that I can transcribe it. The recording will be deleted after <retention period>, and your name will not appear in the thesis. Do you agree to being recorded?
+> Thank you for making time for this. First, what would you like me to call you?
+>
+> *(Wait for the answer.)* This will take about <45 / 30> minutes. I want to hear about things you have really been through, so there are no right or wrong answers. I am not evaluating you, and I am not presenting or selling any product. If there is a question you would rather not answer, just skip it, and you can stop at any time.
+>
+> I would like to record our conversation so that I can transcribe it. The recording will be deleted after <retention period>, and your name will not appear in the thesis. Do you agree to being recorded?
 
 Start the recording only after a clear yes, and say the participant's code aloud ("This is interview I0x") instead of their name. Use the name they chose for the rest of the interview.
 
@@ -73,8 +77,8 @@ Start the recording only after a clear yes, and say the participant's code aloud
 
 **B. How mentees come to you (8 min; 30-minute version: 5)**
 - ★1 *[45]* Tell me about the last time someone you did not know decided to learn with you. Before they decided, what did they ask or look at? *[not yet a mentor]* Tell me about the last time someone asked you for guidance or professional advice. What did they know about you before they asked?
-- ★2 In the last three months, who has asked you for mentoring? Why did you accept or turn down each person? *[not yet a mentor]* In the last three months, who has asked you for guidance? Why did you help or not help each person? (If no one: when was the last time?)
-- First probe: do you have time to take on more people at the moment? If so, why is that time still open?
+- ★2 In the last three months, who has asked you for mentoring? *(Ask about one person at a time.)* Did you accept that person? Why? *[not yet a mentor]* In the last three months, who has asked you for guidance? *(Ask about one person at a time.)* Did you help that person? Why? (If no one: when was the last time?)
+- First probe: do you have time to take on more people at the moment? If so: what has kept you from taking on more?
 - If time: how did they hear about you? Did someone recommend you?
 - If time: what did you have to do to reassure them before you started?
 - If time: has anyone ever asked about your teaching degree or certificates? What happened?
@@ -85,8 +89,8 @@ Start the recording only after a clear yes, and say the participant's code aloud
 For each person named in ★2, note: accepted or not, the reason (fit, time, money, other) and whether they suited the mentor. That is the evidence for H4 and H2, and the reasons show how mentors judge fit (T3.1).
 
 **C. Packaging what you know (8 min; 30-minute version: 8)**
-- ★3 Think back to a time when you tried (or wanted) to turn what you know into a structured programme. What happened?
-- ★4 What was the first thing you did then? Which part was hardest, or made you stop? (If they have never tried: what has kept you from doing it?)
+- ★3 Think back to a time when you created, or planned to create, a course, a programme or a mentoring package. How did it go?
+- ★4 What was the first thing you did then? Which part was hardest? Was there a point where you stopped, and why? (If they have never tried: what has kept you from doing it?)
 - First probe: what did you prepare for your most recent mentoring session? How long did it take?
 - If time: when you got stuck, who did you ask for help, or what did you try?
 - If time: if someone could help with just one thing to make this part easier, what would it be?
@@ -94,8 +98,8 @@ For each person named in ★2, note: accepted or not, the reason (fit, time, mon
 When coding ★4, sort each barrier: does not know how to begin, time, no demand, confidence, tools, or teaching skill. T1.1 asks which of these service design can solve and which need pedagogy training.
 
 **D. Relationships that lasted or ended (10 min; 30-minute version: 9)**
-- ★5 Tell me about your longest mentoring relationship. At the start, what did the two of you make clear to each other? *[not yet a mentor]* Tell me about the person who has guided you the longest. At the start, what did the two of you make clear to each other?
-- ★6 And what about a relationship that ended earlier than you expected? At the start, what did the two of you make clear? (Ask it the same way for *[not yet a mentor]*.)
+- ★5 Tell me about the person you have mentored the longest. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss? *[not yet a mentor]* Tell me about the person who has guided you the longest. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss?
+- ★6 Has mentoring someone ever ended earlier than you expected? Tell me about that time. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss? (Ask it the same way for *[not yet a mentor]*.)
 - First probe: what made that relationship continue, or stop?
 - If time: when did you realise that the two of you were or were not a good fit? What told you?
 - If time: was there a period when you were too busy to meet a mentee? What happened to that relationship afterwards?
@@ -104,7 +108,7 @@ When coding ★4, sort each barrier: does not know how to begin, time, no demand
 Fill in the same four facts for both stories, so the two can be compared: how long it lasted, what was agreed at the start (goal, level, format), when a mismatch showed, and why it ended. A short relationship that reached its goal is not a failure; note it separately.
 
 **E. Money (5 min; 30-minute version: 3)**
-- ★7 The last time you mentored someone, how was money handled? *[not yet a mentor]* The last time you gave someone guidance, did money come up between you? What happened?
+- ★7 The last time you mentored someone, did you charge? How did the two of you talk about it? *[not yet a mentor]* The last time you gave someone guidance, did money come up between you? What happened?
 - Follow-up, if they charged: how much was it, and how did that person react? If it was free: why did you choose not to charge?
 - First probe: has anything in Vietnam (payment methods, trust, regulation, tax) ever made it harder to get paid? *[outside VN]* Has anything where you live ever made it harder to get paid?
 - Second probe (platform fee): have you ever used a platform that keeps part of your earnings? How did you feel about the amount? If not: what amount would seem fair to you, and what would be too much?
@@ -124,7 +128,7 @@ Fill in the same four facts for both stories, so the two can be compared: how lo
 **Closing (2 min; 30-minute version: 1)**
 - Is there anything important that I have not asked about?
 - Could you introduce me to a mentor in another field (or in Vietnam) I could talk to? (Only ask, do not push.)
-- Remind them: the data is anonymised, they can withdraw until <date>, and the summary will be sent if they chose to receive it.
+- Just to remind you: your name will not appear in the thesis. If you change your mind, you can withdraw your data until <date>. If you chose to receive the summary of the results, I will send it when it is finished. Thank you very much!
 
 After the last answer you can say that the thesis designs a mentoring service, because the invitation leaves that out.
 
