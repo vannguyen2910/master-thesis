@@ -16,7 +16,7 @@ supports: []
 
 **For 30 minutes:** the consent form must be read and answered before the call, and the screener answers replace most of the warm-up. Ask no probes unless you are ahead of time. Questions marked *[45]* are skipped.
 
-★ = must ask, 11 in all, or 8 in the 30-minute version. Ask the parts of a ★ one at a time. "First probe" is the one to ask if there is time for only one in that block. "If time" probes are optional. In the 45-minute version, when time runs short, cut probes first, then ★9, then ★8. Never cut ★2 to ★7 in either version. Block A opens with the warm-up and is always asked.
+★ = must ask, 12 in all, or 9 in the 30-minute version. Ask the parts of a ★ one at a time. "First probe" is the one to ask if there is time for only one in that block. "If time" probes are optional. In the 45-minute version, when time runs short, skip the AI question first, then probes, then ★8. Never cut ★2 to ★7 in either version. Block A opens with the warm-up and is always asked.
 
 **Ground rules while interviewing**
 - Ask about specific past events ("lần gần nhất", "hãy kể về một trường hợp"), not opinions in general. Stories are more reliable than "anh/chị nghĩ gì về...".
@@ -30,18 +30,19 @@ supports: []
 |---|---|---|---|---|---|
 | 0 Opening and consent | 3 |  | 2 |  | Ethics |
 | A Background, motivation and format | 5 | ★A1, ★A2 | 3 | ★A1, ★A2 | RQ7, RQ8, T4.1 |
-| B How mentees come to you | 7 | ★1, ★2, first probe | 4 | ★2 | Main, RQ1, RQ2, RQ6, T2.1, T3.1 |
-| C Packaging what you know | 8 | ★3, ★4, first probe | 8 | ★3, ★4 | T1.1, RQ3 |
-| D Relationships that lasted or ended | 9 | ★5, ★6, first probe | 9 | ★5, ★6 | T3.2, T3.3, RQ4 |
+| B How mentees come to you | 6 | ★1, ★2, first probe | 4 | ★2 | Main, RQ1, RQ2, RQ6, T2.1, T3.1 |
+| C Packaging what you know | 7 | ★3, ★4, first probe | 7 | ★3, ★4 | T1.1, RQ3 |
+| D Relationships that lasted or ended | 8 | ★5, ★6, first probe | 8 | ★5, ★6 | T3.2, T3.3, RQ4 |
+| D2 Difficulties and a good session | 5 | ★D1, ★D2 | 2 | ★D1 | T3, RQ4 |
 | E Money | 5 | ★7, first probe | 3 | ★7 | T1.2, T7.1, T7.2 |
 | F What keeps you going | 3 | ★8 | 0 | Skip | T1.2, RQ8 |
-| G AI | 2 | ★9 | 0 | Skip | T5.1, RQ9 |
+| G AI | 0 | Only if time | 0 | Skip | T5.1, RQ9 |
 | Closing | 2 |  | 1 |  | Snowball, check |
 | Buffer | 1 |  | 0 |  |  |
 
-**What 30 minutes leaves out:** ★1 (what mentees check; the mentee interviews are the main source for H6), ★8 (motivation, RQ8) and ★9 (AI, T5.1, RQ9), plus the Vietnam probe (T7.1). The platform-fee probe rarely fits in 45 minutes either; ask it only when you are ahead of time.
+**What 30 minutes leaves out:** ★1 (what mentees check; the mentee interviews are the main source for H6), ★8 (motivation, RQ8), ★D2 (a good session) and the AI question (T5.1, RQ9), plus the Vietnam probe (T7.1). The platform-fee probe rarely fits in 45 minutes either; ask it only when you are ahead of time.
 
-The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45-minute version, block D should end by minute 32; if it is later than minute 34, ask only ★7 and close. In the 30-minute version, start block D by minute 17 and ★7 by minute 26.
+The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45-minute version, block D should end by minute 29; if it is later than minute 32, skip D2, ask only ★7 and close. In the 30-minute version, start block D by minute 16 and ★7 by minute 26.
 
 **Which version to use (decide from the screener)**
 - **Has mentored or taught others:** use the main questions.
@@ -62,11 +63,12 @@ Start the recording only after a clear yes, and say the participant's code aloud
 **A. Background (5 min; 30-minute version: 3)**
 <!-- lang:vi -->
 - Anh/chị có thể giới thiệu ngắn về công việc hiện tại và lĩnh vực chuyên môn của mình không?
+- Hỏi nhanh, bỏ câu screener đã có: Anh/chị có bao nhiêu năm kinh nghiệm? Anh/chị đang sống ở đâu? Anh/chị đã học nghiệp vụ sư phạm chưa? Hiện anh/chị đang hướng dẫn bao nhiêu người, khoảng mấy giờ mỗi tháng? Người học thường là ai?
 - ★A1 Điều gì khiến anh/chị bắt đầu nhận hướng dẫn ngoài công việc chính? *(Nghe xong rồi hỏi:)* Lúc đó là từ khi nào? *[chưa mentor]* Đã có lúc nào anh/chị nghĩ đến việc hướng dẫn ngoài công việc chính chưa? Điều gì khiến anh/chị nghĩ tới?
 - ★A2 Anh/chị đã hướng dẫn theo hình thức nào: 1-1, nhóm nhỏ hay lớp học? *(Chờ trả lời.)* Anh/chị thích hình thức nào nhất? Vì sao? *[chưa mentor]* Nếu hướng dẫn, anh/chị muốn theo hình thức nào: 1-1, nhóm nhỏ hay lớp học? Vì sao?
 <!-- /lang:vi -->
 
-**B. How mentees come to you (7 min; 30-minute version: 4)**
+**B. How mentees come to you (6 min; 30-minute version: 4)**
 <!-- lang:vi -->
 - ★1 *[45]* Hãy kể về lần gần nhất một người chưa quen quyết định học với anh/chị. Trước khi quyết định, họ đã hỏi hoặc xem những gì? *[chưa mentor]* Hãy kể về lần gần nhất có người nhờ anh/chị hướng dẫn hoặc xin lời khuyên chuyên môn. Họ biết gì về anh/chị trước khi hỏi?
 - ★2 Trong ba tháng gần đây, những ai đã nhờ anh/chị hướng dẫn? *(Hỏi lần lượt từng người.)* Anh/chị có nhận người đó không? Vì sao? *[chưa mentor]* Trong ba tháng gần đây, những ai đã nhờ anh/chị chỉ dẫn? *(Hỏi lần lượt từng người.)* Anh/chị có giúp người đó không? Vì sao? (Nếu không có ai: lần gần nhất là khi nào?)
@@ -81,7 +83,7 @@ Start the recording only after a clear yes, and say the participant's code aloud
 
 For each person named in ★2, note: accepted or not, the reason (fit, time, money, other) and whether they suited the mentor. That is the evidence for H4 and H2, and the reasons show how mentors judge fit (T3.1).
 
-**C. Packaging what you know (8 min; 30-minute version: 8)**
+**C. Packaging what you know (7 min; 30-minute version: 7)**
 <!-- lang:vi -->
 - ★3 Anh/chị nhớ lại giúp mình một lần anh/chị soạn, hoặc định soạn, một khóa học, chương trình hay gói hướng dẫn. Lần đó diễn ra thế nào?
 - ★4 Việc đầu tiên anh/chị làm lúc đó là gì? Đoạn nào khó nhất? Có lúc nào anh/chị dừng lại không, và vì sao? (Nếu chưa từng thử: điều gì khiến anh/chị chưa làm?)
@@ -92,7 +94,7 @@ For each person named in ★2, note: accepted or not, the reason (fit, time, mon
 
 When coding ★4, sort each barrier: does not know how to begin, time, no demand, confidence, tools, or teaching skill. T1.1 asks which of these service design can solve and which need pedagogy training.
 
-**D. Relationships that lasted or ended (9 min; 30-minute version: 9)**
+**D. Relationships that lasted or ended (8 min; 30-minute version: 8)**
 <!-- lang:vi -->
 - ★5 Anh/chị kể cho mình nghe về người mà anh/chị đã hướng dẫn lâu nhất. *(Nghe hết câu chuyện rồi mới hỏi.)* Lúc mới bắt đầu, hai bên đã trao đổi với nhau những gì? *[chưa mentor]* Anh/chị kể cho mình nghe về người đã hướng dẫn anh/chị lâu nhất. *(Nghe hết câu chuyện rồi mới hỏi.)* Lúc mới bắt đầu, hai bên đã trao đổi với nhau những gì?
 - ★6 Có lần nào việc hướng dẫn kết thúc sớm hơn anh/chị mong đợi không? Anh/chị kể lại lần đó giúp mình. *(Nghe hết câu chuyện rồi mới hỏi.)* Lúc mới bắt đầu, hai bên đã trao đổi với nhau những gì? (Cùng cách hỏi cho *[chưa mentor]*.)
@@ -103,6 +105,12 @@ When coding ★4, sort each barrier: does not know how to begin, time, no demand
 <!-- /lang:vi -->
 
 Fill in the same four facts for both stories, so the two can be compared: how long it lasted, what was agreed at the start (goal, level, format), when a mismatch showed, and why it ended. A short relationship that reached its goal is not a failure; note it separately.
+
+**D2. Difficulties and a good session (5 min; 30-minute version: 2)**
+<!-- lang:vi -->
+- ★D1 Lần gần nhất anh/chị thấy khó khi hướng dẫn ai đó là khi nào? Chuyện gì đã xảy ra? *(Nghe xong rồi hỏi:)* Anh/chị xử lý thế nào?
+- ★D2 *[45]* Anh/chị kể về một buổi mentoring gần đây mà anh/chị thấy thành công. Dựa vào đâu anh/chị biết là thành công? *(Nếu có đứng lớp:)* Còn một buổi lên lớp thì sao? Dựa vào đâu anh/chị đánh giá?
+<!-- /lang:vi -->
 
 **E. Money (5 min; 30-minute version: 3)**
 <!-- lang:vi -->
@@ -122,9 +130,9 @@ Fill in the same four facts for both stories, so the two can be compared: how lo
 - Probe đầu tiên, chỉ sau khi họ đã tự trả lời: trong danh tiếng, cộng đồng, được công nhận, cơ hội nghề nghiệp và thu nhập, điều nào quan trọng với anh/chị nhất, và vì sao?
 <!-- /lang:vi -->
 
-**G. AI (2 min; 30-minute version: skip)**
+**G. AI (only if time; 30-minute version: skip)**
 <!-- lang:vi -->
-- ★9 *[45]* Lần gần nhất anh/chị dùng AI để chuẩn bị nội dung hoặc hướng dẫn là khi nào? Dùng vào việc gì? (Nếu chưa từng dùng: điều gì khiến anh/chị chưa dùng?)
+- *[45]* Lần gần nhất anh/chị dùng AI để chuẩn bị nội dung hoặc hướng dẫn là khi nào? Dùng vào việc gì? (Nếu chưa từng dùng: điều gì khiến anh/chị chưa dùng?)
 - Probe đầu tiên: có việc nào khi hướng dẫn mà anh/chị không muốn giao cho AI? Vì sao?
 <!-- /lang:vi -->
 

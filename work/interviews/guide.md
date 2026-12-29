@@ -3,10 +3,10 @@ type: "generic"
 title: "Interview guide: mentors"
 stage: "Discover"
 status: "draft"
-summary: "Interview guide for mentors, in English, in a 45-minute and a 30-minute version, with eleven must-ask questions (eight in the short one) ordered by the riskiest assumptions, one first probe per block and a coverage check."
+summary: "Interview guide for mentors, in English, in a 45-minute and a 30-minute version, with twelve must-ask questions (nine in the short one) ordered by the riskiest assumptions, one first probe per block and a coverage check."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21, must-ask questions replaced on 2026-12-24 and reworded on 2026-12-29, before the first interview (both owner approved). Two must-asks on motivation and format (★A1, ★A2) added the same day. Part of the [interviews](index.md) card. The questions are written from the "Test first" list in the [assumptions map](../assumptions-map.md), the [research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the pilot is how it gets tested. Translated to English on 2026-12-26 by the AI tool; the Vietnamese version is [guide-vi.md](guide-vi.md).*
+*Discover, step 1.4. AI draft on 2026-11-21, must-ask questions replaced on 2026-12-24 and reworded on 2026-12-29, before the first interview (both owner approved). Must-asks on motivation and format (★A1, ★A2), difficulties and a good session (★D1, ★D2) and quick profile questions added the same day; the AI question became optional. Part of the [interviews](index.md) card. The questions are written from the "Test first" list in the [assumptions map](../assumptions-map.md), the [research questions](../research-questions.md) and the riskiest assumptions in the [Lean UX Canvas](../lean-ux-canvas.md). Not tested: the pilot is how it gets tested. Translated to English on 2026-12-26 by the AI tool; the Vietnamese version is [guide-vi.md](guide-vi.md).*
 
 *Feeds themes T1, T2, T3, T5 and T7; the questions are listed once in [Interviews](index.md). See [Research questions](../research-questions.md).*
 
@@ -30,7 +30,7 @@ H2, H5 and H6 rest mainly on the [mentee interviews](mentee-guide.md).
 
 **For 30 minutes:** the consent form must be read and answered before the call, and the screener answers replace most of the warm-up. Ask no probes unless you are ahead of time. Questions marked *[45]* are skipped.
 
-★ = must ask, 11 in all, or 8 in the 30-minute version. Ask the parts of a ★ one at a time. "First probe" is the one to ask if there is time for only one in that block. "If time" probes are optional. In the 45-minute version, when time runs short, cut probes first, then ★9, then ★8. Never cut ★2 to ★7 in either version. Block A opens with the warm-up and is always asked.
+★ = must ask, 12 in all, or 9 in the 30-minute version. Ask the parts of a ★ one at a time. "First probe" is the one to ask if there is time for only one in that block. "If time" probes are optional. In the 45-minute version, when time runs short, skip the AI question first, then probes, then ★8. Never cut ★2 to ★7 in either version. Block A opens with the warm-up and is always asked.
 
 **Ground rules while interviewing**
 - Ask about specific past events ("the last time", "tell me about a case"), not opinions in general. Stories are more reliable than "what do you think about...".
@@ -44,18 +44,19 @@ H2, H5 and H6 rest mainly on the [mentee interviews](mentee-guide.md).
 |---|---|---|---|---|---|
 | 0 Opening and consent | 3 |  | 2 |  | Ethics |
 | A Background, motivation and format | 5 | ★A1, ★A2 | 3 | ★A1, ★A2 | RQ7, RQ8, T4.1 |
-| B How mentees come to you | 7 | ★1, ★2, first probe | 4 | ★2 | Main, RQ1, RQ2, RQ6, T2.1, T3.1 |
-| C Packaging what you know | 8 | ★3, ★4, first probe | 8 | ★3, ★4 | T1.1, RQ3 |
-| D Relationships that lasted or ended | 9 | ★5, ★6, first probe | 9 | ★5, ★6 | T3.2, T3.3, RQ4 |
+| B How mentees come to you | 6 | ★1, ★2, first probe | 4 | ★2 | Main, RQ1, RQ2, RQ6, T2.1, T3.1 |
+| C Packaging what you know | 7 | ★3, ★4, first probe | 7 | ★3, ★4 | T1.1, RQ3 |
+| D Relationships that lasted or ended | 8 | ★5, ★6, first probe | 8 | ★5, ★6 | T3.2, T3.3, RQ4 |
+| D2 Difficulties and a good session | 5 | ★D1, ★D2 | 2 | ★D1 | T3, RQ4 |
 | E Money | 5 | ★7, first probe | 3 | ★7 | T1.2, T7.1, T7.2 |
 | F What keeps you going | 3 | ★8 | 0 | Skip | T1.2, RQ8 |
-| G AI | 2 | ★9 | 0 | Skip | T5.1, RQ9 |
+| G AI | 0 | Only if time | 0 | Skip | T5.1, RQ9 |
 | Closing | 2 |  | 1 |  | Snowball, check |
 | Buffer | 1 |  | 0 |  |  |
 
-**What 30 minutes leaves out:** ★1 (what mentees check; the mentee interviews are the main source for H6), ★8 (motivation, RQ8) and ★9 (AI, T5.1, RQ9), plus the Vietnam probe (T7.1). The platform-fee probe rarely fits in 45 minutes either; ask it only when you are ahead of time.
+**What 30 minutes leaves out:** ★1 (what mentees check; the mentee interviews are the main source for H6), ★8 (motivation, RQ8), ★D2 (a good session) and the AI question (T5.1, RQ9), plus the Vietnam probe (T7.1). The platform-fee probe rarely fits in 45 minutes either; ask it only when you are ahead of time.
 
-The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45-minute version, block D should end by minute 32; if it is later than minute 34, ask only ★7 and close. In the 30-minute version, start block D by minute 17 and ★7 by minute 26.
+The minutes are estimates (`assumed`) until the pilot. **Time check:** in the 45-minute version, block D should end by minute 29; if it is later than minute 32, skip D2, ask only ★7 and close. In the 30-minute version, start block D by minute 16 and ★7 by minute 26.
 
 **Which version to use (decide from the screener)**
 - **Has mentored or taught others:** use the main questions.
@@ -73,10 +74,11 @@ Start the recording only after a clear yes, and say the participant's code aloud
 
 **A. Background (5 min; 30-minute version: 3)**
 - Could you briefly tell me about your current work and your field of expertise?
+- Quick questions, skip what the screener already covers: How many years of experience do you have? Where do you live? Have you had any teacher training? How many people are you mentoring now, and about how many hours a month? Who are your learners usually?
 - ★A1 What made you start mentoring outside your main job? *(Listen, then ask:)* When was that? *[not yet a mentor]* Have you ever thought about mentoring outside your main job? What made you think of it?
 - ★A2 Which formats have you mentored in: one-to-one, small group or class? *(Wait for the answer.)* Which do you like best? Why? *[not yet a mentor]* If you were to mentor, which format would you want: one-to-one, small group or class? Why?
 
-**B. How mentees come to you (7 min; 30-minute version: 4)**
+**B. How mentees come to you (6 min; 30-minute version: 4)**
 - ★1 *[45]* Tell me about the last time someone you did not know decided to learn with you. Before they decided, what did they ask or look at? *[not yet a mentor]* Tell me about the last time someone asked you for guidance or professional advice. What did they know about you before they asked?
 - ★2 In the last three months, who has asked you for mentoring? *(Ask about one person at a time.)* Did you accept that person? Why? *[not yet a mentor]* In the last three months, who has asked you for guidance? *(Ask about one person at a time.)* Did you help that person? Why? (If no one: when was the last time?)
 - First probe: do you have time to take on more people at the moment? If so: what has kept you from taking on more?
@@ -89,7 +91,7 @@ Start the recording only after a clear yes, and say the participant's code aloud
 
 For each person named in ★2, note: accepted or not, the reason (fit, time, money, other) and whether they suited the mentor. That is the evidence for H4 and H2, and the reasons show how mentors judge fit (T3.1).
 
-**C. Packaging what you know (8 min; 30-minute version: 8)**
+**C. Packaging what you know (7 min; 30-minute version: 7)**
 - ★3 Think back to a time when you created, or planned to create, a course, a programme or a mentoring package. How did it go?
 - ★4 What was the first thing you did then? Which part was hardest? Was there a point where you stopped, and why? (If they have never tried: what has kept you from doing it?)
 - First probe: what did you prepare for your most recent mentoring session? How long did it take?
@@ -98,7 +100,7 @@ For each person named in ★2, note: accepted or not, the reason (fit, time, mon
 
 When coding ★4, sort each barrier: does not know how to begin, time, no demand, confidence, tools, or teaching skill. T1.1 asks which of these service design can solve and which need pedagogy training.
 
-**D. Relationships that lasted or ended (9 min; 30-minute version: 9)**
+**D. Relationships that lasted or ended (8 min; 30-minute version: 8)**
 - ★5 Tell me about the person you have mentored the longest. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss? *[not yet a mentor]* Tell me about the person who has guided you the longest. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss?
 - ★6 Has mentoring someone ever ended earlier than you expected? Tell me about that time. *(Hear the whole story before asking.)* At the very start, what did the two of you discuss? (Ask it the same way for *[not yet a mentor]*.)
 - First probe: what made that relationship continue, or stop?
@@ -107,6 +109,10 @@ When coding ★4, sort each barrier: does not know how to begin, time, no demand
 - If time: is there anything you wish the two of you had made clear earlier? (Suggest goal, level, format, style, budget or availability only if they are stuck.)
 
 Fill in the same four facts for both stories, so the two can be compared: how long it lasted, what was agreed at the start (goal, level, format), when a mismatch showed, and why it ended. A short relationship that reached its goal is not a failure; note it separately.
+
+**D2. Difficulties and a good session (5 min; 30-minute version: 2)**
+- ★D1 When did you last find it hard to mentor someone? What happened? *(Listen, then ask:)* How did you handle it?
+- ★D2 *[45]* Tell me about a recent mentoring session that you felt went well. How could you tell? *(If they also teach classes:)* And a class session? How did you judge that one?
 
 **E. Money (5 min; 30-minute version: 3)**
 - ★7 The last time you mentored someone, did you charge? How did the two of you talk about it? *[not yet a mentor]* The last time you gave someone guidance, did money come up between you? What happened?
@@ -122,8 +128,8 @@ Fill in the same four facts for both stories, so the two can be compared: how lo
 - ★8 *[45]* Apart from income, what keeps you mentoring other people? Give me an example. *[not yet a mentor]* What makes you want, or not yet want, to mentor other people? Give me an example.
 - First probe, only after they have answered in their own words: out of reputation, community, recognition, career opportunities and income, which matters most to you, and why?
 
-**G. AI (2 min; 30-minute version: skip)**
-- ★9 *[45]* When did you last use AI to prepare content or to mentor? What did you use it for? (If they have never used it: what has kept you from using it?)
+**G. AI (only if time; 30-minute version: skip)**
+- *[45]* When did you last use AI to prepare content or to mentor? What did you use it for? (If they have never used it: what has kept you from using it?)
 - First probe: is there any part of mentoring that you would not want to hand over to AI? Why?
 
 **Closing (2 min; 30-minute version: 1)**
@@ -153,6 +159,7 @@ The checklist in [research-questions.md](../research-questions.md) asks for at l
 
 | Question | Where in the guide | Note |
 |---|---|---|
+| Difficulties and success | ★D1, ★D2 | Exploratory; no hypothesis verdict rests on them |
 | Main (A10) | ★2 | Mentor side only |
 | T1.1, RQ3 | ★3, ★4 | |
 | T1.2, RQ8 | ★A1, ★7, ★8 | ★A1 asks why they started, ★8 why they continue |
@@ -163,7 +170,7 @@ The checklist in [research-questions.md](../research-questions.md) asks for at l
 | T3.2 | ★5, ★6 | |
 | T3.3, RQ4 | ★5, ★6 | Retrospective proxy only, as the exposé says |
 | RQ6 | ★2 | Mentee profiles as seen by mentors; weak without mentees |
-| T5.1, RQ9 | ★9 | Mentor side only; first ★ to cut |
+| T5.1, RQ9 | AI question (block G) | Mentor side only; asked only if time, so report how many were asked |
 | T7.1 | E, first probe | Only if the probe is asked |
 | T7.2 | ★7 | The price probes come from the [monetization plan](../monetization-plan/index.md) |
 | T4.1 | Sample across domains | No question; compare answers by domain when coding |
