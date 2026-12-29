@@ -76,7 +76,7 @@ Start the recording only after a clear yes, and say the participant's code aloud
 - Nếu còn giờ: họ biết đến anh/chị bằng cách nào? Có ai giới thiệu không?
 - Nếu còn giờ: anh/chị đã phải làm những gì để họ yên tâm, trước khi bắt đầu?
 - Nếu còn giờ: có ai từng hỏi về bằng cấp hay teaching certificate của anh/chị chưa? Chuyện thế nào?
-- Nếu còn giờ, chỉ sau khi họ đã tự trả lời: anh/chị đã từng làm cách nào trong số này: verify identity, xin feedback từ mentee, đưa ra sản phẩm đã làm, làm một trial session? Có cách nào anh/chị ngại làm không?
+- Nếu còn giờ, chỉ sau khi họ đã tự trả lời: anh/chị đã từng làm cách nào trong số này: xác minh identity, xin feedback từ mentee, đưa ra sản phẩm đã làm, làm một trial session? Có cách nào anh/chị ngại làm không?
 - Nếu còn giờ: khi có người trong field của anh/chị cần mentor, họ tìm được người dễ hay khó? Anh/chị thấy điều đó ở trường hợp nào?
 - Nếu còn giờ, chỉ nếu họ từng mentor ở hai field: cách anh/chị chọn người ở hai field đó khác nhau thế nào?
 <!-- /lang:vi -->
