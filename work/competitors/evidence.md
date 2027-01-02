@@ -8,12 +8,12 @@ supports: []
 ---
 # Competitor evidence
 
-Backup for the [competitor analysis](../competitor-analysis.md). Not a Work card. Moved here on 2026-11-29 at the owner's request; no line was changed. Facts come only from pages opened on 2026-11-20. `stated` means the page says it, `unknown` means not found or page not readable, `inferred` means my reading and not on a page.
+Backup for the [competitor analysis](../competitor-analysis.md). Not a Work card. Moved here on 2026-11-29 at the owner's request; no line was changed. Facts come only from pages opened on 2026-11-20, except MasterClass, added on 2027-01-02. `stated` means the page says it, `unknown` means not found or page not readable, `inferred` means my reading and not on a page.
 
 *Feeds themes T1, T2, T3, T5 and T7, like the [competitor analysis](../competitor-analysis.md), which lists the questions. See [Research questions](../research-questions.md).*
 
 ## Competitors
-Up to seven, one or two lines each. Read = pages opened on 2026-11-20. Full evidence for each is in the backup at the bottom.
+One or two lines each. Read = pages opened on 2026-11-20 (MasterClass: 2027-01-02). Full evidence for each is in the backup at the bottom.
 
 | Name | Kind | In one line | Read | SWOT |
 |---|---|---|---|---|
@@ -24,6 +24,7 @@ Up to seven, one or two lines each. Read = pages opened on 2026-11-20. Full evid
 | Trà Đá Mentor | Vietnam-local | Fixed-price 1:1 and group mentoring programmes for Vietnamese students, with scholarship places | Yes | Yes |
 | Clarity.fm | Mentoring platform | One-off paid calls with business and startup experts, priced per minute, 15% expert fee (`stated`) | Yes, in a browser | No |
 | italki | Tutoring marketplace | Languages-only teacher marketplace with credits, lesson packages and AI features listed in its terms (`stated`) | Partly (support pages 403) | No |
+| MasterClass | Expert-led learning platform, added 2027-01-02 | Recorded classes by famous experts, AI voice versions of them, live cohorts and a $3,900 programme; no one-to-one with the real expert (`stated`) | Partly (stored copies; no plans page, no terms) | Yes |
 
 **Not in the table.** MentorCruise, Superpeer, Mentori and Meet Your Mentor could not be read (blocked, redirected, timed out or domain not found), so they are `unknown`. LinkedIn, Reddit, Discord and Facebook groups: no mentoring feature found on the pages read; Reddit and Facebook not readable. Courses and programmes: not researched, because whether they are in scope is open (decision [D2](../../insights/decisions/D2.md)).
 
@@ -32,28 +33,28 @@ Search results also named Menteelogy (YBOX), MENTORA+, VietMentor and Vietnam Al
 ## Core-value checklist (table comparison)
 Each row is a core value or feature a mentee or expert might choose a service for. **Yes** = a page I read states it. **No** = not stated on the pages read (not proof that it is absent). **?** = the pages were unclear or conflicting. Figures are the platforms' own unless marked. Rows are grouped, with the groups closest to your positioning first (my choice; reorder if you disagree).
 
-| Core value | ADPList | Preply | Codementor | MentorX.me | Trà Đá | Clarity.fm | italki |
-|---|---|---|---|---|---|---|---|
-| **Expert side** | | | | | | | |
-| Help for experts to package or prepare an offer | No | No | No | Tools to set tiers and prices | ? (mentors "trained") | No | No |
-| Expert vetting stated | Yes (by hand) | Yes (team review) | Yes (vetting and ID) | No | ? (quality system, steps unknown) | ? ("verified expert" label, method unknown) | Yes (ID check by a third party) |
-| Platform cut from the expert | 10% (2023) | 100% on a first trial, then 33% to 18% | 13% to 22% | 10% | ? | 15% | ? (amount unknown) |
-| **Matching and fit** | | | | | | | |
-| Matching uses the learner's stated goals | Yes (onboarding answers) | No (filters and a trial) | Yes (learner describes the need) | No (browse and slots) | Yes (application and interview) | No (browse and request) | ? (a recommendation system is mentioned) |
-| Trial or satisfaction guarantee | Free to start | Yes | No | Yes (trial) | No | No | ? (credit refund if a request is cancelled) |
-| Ratings or reviews | Yes | Yes | Yes | Yes | Testimonials only | Yes | ? (not read) |
-| **Offer and money** | | | | | | | |
-| Free sessions or a free trial stated | Yes | No (not stated) | No (free account, paid sessions) | Yes (14-day trial) | No | No (not stated) | No (not stated) |
-| Paid 1:1 sessions | Yes (optional) | Yes | Yes | Yes | Yes | Yes | Yes |
-| Subscription or membership | No | Yes | Yes (Pro plan) | Yes | No | No | ? (terms say yes, home page says no) |
-| Multi-session programme or package | Yes (2023 article) | Yes (subscription) | Yes (long-term option) | Yes (examples) | Yes | No (one-off calls) | Yes (packages within six months) |
-| Progress or follow-up for the learner | Session notes (AI) | Lesson insights | No | No | Yes | No | Yes (AI summaries on Smart Lessons) |
-| **Reach** | | | | | | | |
-| More than one field | Yes | Yes (100+ subjects) | No | Yes | Yes (life mentoring) | No (business and startup) | No (languages) |
-| AI features | Yes (note taker) | Yes (tutoring co-pilot, per the funding article) | No | No | No | No | Yes (terms) |
-| Local currency and language for Vietnam | No | No | No | Yes | Yes | No | No |
+| Core value | ADPList | Preply | Codementor | MentorX.me | Trà Đá | Clarity.fm | italki | MasterClass (2027-01-02) |
+|---|---|---|---|---|---|---|---|---|
+| **Expert side** | | | | | | | |  |
+| Help for experts to package or prepare an offer | No | No | No | Tools to set tiers and prices | ? (mentors "trained") | No | No | Yes, for experts it selects: producers build the class with them (`reported`, 2020) |
+| Expert vetting stated | Yes (by hand) | Yes (team review) | Yes (vetting and ID) | No | ? (quality system, steps unknown) | ? ("verified expert" label, method unknown) | Yes (ID check by a third party) | ? (a talent team picks them, `reported`, 2020; no criteria found) |
+| Platform cut from the expert | 10% (2023) | 100% on a first trial, then 33% to 18% | 13% to 22% | 10% | ? | 15% | ? (amount unknown) | ? (about $100,000 up front plus 30% of class revenue to the expert, `reported`, 2017) |
+| **Matching and fit** | | | | | | | |  |
+| Matching uses the learner's stated goals | Yes (onboarding answers) | No (filters and a trial) | Yes (learner describes the need) | No (browse and slots) | Yes (application and interview) | No (browse and request) | ? (a recommendation system is mentioned) | No (Executive adapts content to goals, but matches no person) |
+| Trial or satisfaction guarantee | Free to start | Yes | No | Yes (trial) | No | No | ? (credit refund if a request is cancelled) | Yes (30-day refund; 7 days for On Call) |
+| Ratings or reviews | Yes | Yes | Yes | Yes | Testimonials only | Yes | ? (not read) | ? (not found on the pages read) |
+| **Offer and money** | | | | | | | |  |
+| Free sessions or a free trial stated | Yes | No (not stated) | No (free account, paid sessions) | Yes (14-day trial) | No | No (not stated) | No (not stated) | No for classes (Coach beta: "Get free access", terms apply) |
+| Paid 1:1 sessions | Yes (optional) | Yes | Yes | Yes | Yes | Yes | Yes | No with a person (On Call: one-on-one calls with an AI version) |
+| Subscription or membership | No | Yes | Yes (Pro plan) | Yes | No | No | ? (terms say yes, home page says no) | Yes (annual) |
+| Multi-session programme or package | Yes (2023 article) | Yes (subscription) | Yes (long-term option) | Yes (examples) | Yes | No (one-off calls) | Yes (packages within six months) | Yes (4-week cohorts; 12-week Executive) |
+| Progress or follow-up for the learner | Session notes (AI) | Lesson insights | No | No | Yes | No | Yes (AI summaries on Smart Lessons) | Yes (AI feedback and graded projects, in paid programmes) |
+| **Reach** | | | | | | | |  |
+| More than one field | Yes | Yes (100+ subjects) | No | Yes | Yes (life mentoring) | No (business and startup) | No (languages) | Yes |
+| AI features | Yes (note taker) | Yes (tutoring co-pilot, per the funding article) | No | No | No | No | Yes (terms) | Yes |
+| Local currency and language for Vietnam | No | No | No | Yes | Yes | No | No | No (not stated; only English captions are named) |
 
-**Reading it.**
+**Reading it.** *The first four points describe the seven services read on 2026-11-20. MasterClass changes two of them: it does help experts package, but only those it selects, and it is a Yes for AI.*
 - "Help for experts to package or prepare an offer" has no clear Yes for any of the seven. It is the same gap flagged in Patterns, and it rests on absence in the pages read.
 - AI is Yes for ADPList, Preply and italki; none states AI for matching.
 - The Vietnam row is Yes only for the two local services.
@@ -89,8 +90,8 @@ Ranked by my judgement of how well the evidence supports it and how reachable it
 
 **Cautions.** (1) Opportunity 2 depends on two Vietnamese services that could not be read (Mentori, Meet Your Mentor) and one that looks early (MentorX.me). (2) Reviews on Trustpilot are not fact-checked, and the Codementor point rests on one review. (3) Whether Vietnam's data and platform tax rules apply to a mentoring service is `unknown` ([Legal](../pestel/legal.md)). (4) Nothing here tests what your own learners want; the survey and interviews do.
 
-## SWOT for the five most potential competitors (AI draft)
-**How I picked the five (my choice; change it if you disagree).** I looked for services that (1) do the same job as your concept, helping a learner get help from someone more experienced, (2) were readable well enough to support a SWOT, and (3) speak to your levers: paid, longer than a few sessions, several fields, Vietnam. The five: **ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor.** Confirmed by the owner on 2026-11-20.
+## SWOT for the six most potential competitors (AI draft)
+**How I picked the five (my choice; change it if you disagree).** I looked for services that (1) do the same job as your concept, helping a learner get help from someone more experienced, (2) were readable well enough to support a SWOT, and (3) speak to your levers: paid, longer than a few sessions, several fields, Vietnam. The five: **ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor.** Confirmed by the owner on 2026-11-20. MasterClass was added as the sixth on the owner's decision of 2027-01-02.
 - **Left out, and why:** italki (languages only, so it overlaps Preply); Clarity.fm (one-off business calls); MentorCruise, Superpeer, Mentori and Meet Your Mentor (could not be read, so a SWOT would be guesswork).
 - **MentorX.me is on the list with a warning.** It is the only readable Vietnamese service built around paid mentoring by professionals, but it shows signs of being early or partly demo content (see the caution above).
 
@@ -135,6 +136,24 @@ Ranked by my judgement of how well the evidence supports it and how reachable it
 | **Weaknesses** | **Students only:** high-school and university students; professionals are not mentioned as learners (`stated`). **Small mentor pool:** 80 mentors, a figure it states itself, and application-based intake (`stated`); whether capacity is fixed is `inferred`. **Page inconsistencies:** programme titles in weeks, durations in months (`stated`, observed). **No AI stated.** Mentor pay and vetting steps: `unknown`. |
 | **Opportunities** | A trusted student brand that could extend to young professionals (`inferred`; no source says it plans to). |
 | **Threats** | It relies on scholarships and a donor-style model for access (`inferred` from the scholarship places; its funding model is `unknown`). No independent coverage found. |
+
+### 6. MasterClass (added 2027-01-02)
+The owner decided on 2027-01-02 to treat MasterClass as a direct competitor, after rethinking it following the mentor interviews. The reason in the owner's words: *to be added by the owner*. Against the three tests above it meets "readable" and three of the four levers (paid, longer than a few sessions, several fields; not Vietnam), and meets "same job" only in part: the help comes from a recording or an AI version, not one-to-one from the person.
+
+| | |
+|---|---|
+| **Strengths** | **Famous experts as the trust signal:** "200+ world-class instructors" (`stated`, [site summary](https://www.masterclass.com/llms.txt)). **It packages the expert's knowledge for them:** a producer owns the class from start to finish and a class takes about four to six months to develop (`reported`, [Built In, 2020](https://www.builtinsf.com/articles/masterclass-behind-scenes-coo)). **Low price for wide access:** $120, $180 or $240 a year before discounts (`reported`, [Dreamgrow, Dec 2026](https://www.dreamgrow.com/masterclass-review/), an affiliate site). **AI practice at any time:** voice calls and role play with AI versions of its experts (`stated`, [On Call help](https://www.masterclass.com/help-center/oncall/answers/speaking-with-the-experts--id--OU-_oaj_SUC_Cz8kTm2ACw), [On Call](https://oncall.masterclass.com/categories/communication)). **A ladder of formats,** from classes to 4-week live cohorts and a 12-week programme (`stated`, [cohort page](https://www.masterclass.com/certificates/ai-agent-fundamentals-live-cohort), [Executive](https://www.masterclass.com/executive/program-details)). **30-day refund** on a first purchase made on its website (`stated`, [guarantee](https://www.masterclass.com/help-center/masterclass/answers/what-is-your-30-day-satisfaction-guarantee--id--7RGbse64Rhyb35P39wYrBw)). |
+| **Weaknesses** | **No access to the real person:** classes "don't include direct feedback from instructors" (`stated`, [how it works](https://www.masterclass.com/help-center/masterclass/answers/how-does-master-class-work--id--GfYxwjzXQuSxglxsayS8Hg)); On Call users "will not be speaking live with MasterClass instructors" (`stated`, [On Call help](https://www.masterclass.com/help-center/oncall/answers/speaking-with-the-experts--id--OU-_oaj_SUC_Cz8kTm2ACw)); Executive has no one-on-one instructor interaction, though it has office hours (`stated`, [who it's for](https://www.masterclass.com/help-center/executive/answers/who-its-for-and-what-makes-it-different--id--mFc2OddFSn-DHX7bpH9OGg)). **Poor public reviews:** Trustpilot 1.6 from 1,184 reviews, 43% one-star and 40% five-star, with complaints about auto-renewal, cancelling and refunds (`reported`, [Trustpilot](https://www.trustpilot.com/review/masterclass.com?page=8), copy of 31 Oct 2026; not fact-checked). **No open route for an ordinary expert** to teach was found (`unknown`, an absence in pages read). **No Vietnam offer found.** |
+| **Opportunities** | Move from watching to practising: On Call, the Coach app and AI-graded projects already point that way (`inferred`). Career-focused programmes: Executive asks for 3+ years of experience and is open to professionals globally (`stated`, [who it's for](https://www.masterclass.com/help-center/executive/answers/who-its-for-and-what-makes-it-different--id--mFc2OddFSn-DHX7bpH9OGg)), which overlaps with working professionals. |
+| **Threats** | **High cost per class:** production averaged nearly $1M per course at its peak (`reported`, [Contrary Research, June 2024](https://research.contrary.com/reports/masterclass)). **A shrinking company:** staff fell from over 600 to around 300 in about 18 months, by September 2023 (`reported`, same report). General AI assistants and free video could replace its AI advice and its classes (`inferred`; no evidence collected). |
+
+**What this means for the positioning (`inferred`, to be tested).**
+1. **The expert-preparation gap needs new wording.** "Nobody helps experts package their knowledge" no longer holds: MasterClass does it, for the 200 or so experts it selects. The open space is the same help for *ordinary* experts. This makes the claim narrower and easier to defend.
+2. **Where MasterClass is hard to beat:** price per hour of content, production quality, famous names, and help at any hour. Do not compete on these.
+3. **Where its format does not reach:** a real person who knows the learner's situation, gives feedback on their work and stays with them. It adapts content by AI; on the pages read it does not match a learner with a person.
+4. **The sharper threat is On Call, not the classes.** If an AI version of an expert is good enough, the human mentor has to be worth the extra price. That is a question for T5.1 and RQ9, and no page answers it.
+
+**Questions to take to participants.** Learners: "When did you last choose a video course or an AI tool instead of a person? What was missing?" Mentors: "Which part of your help could a recording or an AI version of you do, and which part could it not?"
 
 ### Clarity.fm and italki (not in the SWOT)
 Both were read well enough for the checklist but are left out of the SWOT (reason as above). Full lines are in the evidence backup.
@@ -224,6 +243,22 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 - **AI:** none mentioned: `unknown`.
 - Own claims (page published 8 November 2026): 80 mentors, 300+ mentees, an NPS of 8.6/10 with no survey base shown.
 
+### MasterClass
+Read on 2027-01-02, later than the others. Most pages came back as stored copies without a copy date, so check prices again before citing them.
+- **Domain:** many fields, such as business, writing, food, and science and tech ([site summary](https://www.masterclass.com/llms.txt), `stated`). Product lines: classes, Certificates, On Call, Coach, Executive and At Work ([home](https://www.masterclass.com/), [Coach](https://www.masterclass.com/coach)).
+- **Matching:** none between people. Learners browse classes. The On Call sign-up button links to a quiz ([On Call](https://oncall.masterclass.com/categories/communication)); what the quiz does is `unknown`. Executive adapts to the learner's goals, industry and role ([who it's for](https://www.masterclass.com/help-center/executive/answers/who-its-for-and-what-makes-it-different--id--mFc2OddFSn-DHX7bpH9OGg)).
+- **Pricing, classes:** billed annually, no monthly option; price varies by plan, region and where you buy ([cost](https://www.masterclass.com/help-center/masterclass/answers/master-class-subscription-cost--id--9o8pLZZVQlm8HzxkDty7hQ), `stated`, no figures). US list prices of $120, $180 and $240 a year ([Dreamgrow](https://www.dreamgrow.com/masterclass-review/), `reported`, seen by its author on 9 Dec 2026). The home page showed "Get 50% off for the New Year" ([home](https://www.masterclass.com/)).
+- **Pricing, On Call:** the help page gives no figure and states a 7-day guarantee ([pricing](https://www.masterclass.com/help-center/oncall/answers/pricing--id--tXXpR0amReCXGvoGlo3eNA)). The App Store lists $10 and $15 a month and $84 and $90 a year ([App Store](https://apps.apple.com/app/id6504948244), copy of 16 Dec 2026).
+- **Pricing, programmes:** live cohorts at $1,500 list, $1,000 to $1,200 with early enrolment ([AI agents](https://www.masterclass.com/certificates/ai-agent-fundamentals-live-cohort), [AI sales](https://www.masterclass.com/certificates/ai-powered-sales)); Executive $3,900 plus taxes, which may vary by region ([cost](https://www.masterclass.com/help-center/executive/answers/cost-and-payment-plans--id--h9T4qdngTuO3rXBu-TQaog)). A March 2026 article gave $2,500 for Executive ([Poets&Quants](https://poetsandquants.com/2026/03/16/the-story-behind-chicago-booths-masterclass-new-2500-business-school-built-with-openai/?pq-category=news)), so the price seems to have risen (`inferred`).
+- **Expert side, money:** about $100,000 up front plus 30% of the revenue from the class ([Hollywood Reporter](https://www.hollywoodreporter.com/news/what-masterclass-online-courses-pay-lure-hollywood-stars-as-teachers-993159), `reported`, from unnamed sources; about 2017; the CEO declined to comment). Current terms: `unknown`.
+- **Expert side, preparation:** a talent team finds and supports instructors; producers build the curriculum with them, and the final call is the instructor's ([Built In, 5 June 2020](https://www.builtinsf.com/articles/masterclass-behind-scenes-coo), `reported`). A contractor job advert for a learning designer includes the task "Extract and codify expertise from high-profile subject matter experts" ([job advert](https://job-boards.greenhouse.io/masterclass/jobs/7414613), `stated`, undated).
+- **Trust:** famous names; a 30-day refund on a first purchase on its website, not on renewals ([guarantee](https://www.masterclass.com/help-center/masterclass/answers/what-is-your-30-day-satisfaction-guarantee--id--7RGbse64Rhyb35P39wYrBw)); renewals are automatic, with a notice 30 days before ([renewal](https://www.masterclass.com/help-center/masterclass/answers/master-class-subscription-charge--id--q3jd0bW7TXSVZP7pTXYV6Q)). Trustpilot 1.6 from 1,184 reviews ([Trustpilot](https://www.trustpilot.com/review/masterclass.com?page=8), `reported`).
+- **Feedback:** none from instructors in classes; AI feedback in Certificates; in Executive, personalised feedback and team review of AI Labs projects ([how it works](https://www.masterclass.com/help-center/masterclass/answers/how-does-master-class-work--id--GfYxwjzXQuSxglxsayS8Hg)). Cohort projects are "graded by AI and reviewed by our team" ([live sessions](https://www.masterclass.com/help-center/certificates/answers/live-sessions-community-and-your-certificate--id--HWssIIUoQK6oGWLvHgrxag)).
+- **Long-term:** an annual membership; 4-week cohorts with 1 to 3 hours of live events a week ([cohort page](https://www.masterclass.com/certificates/ai-agent-fundamentals-live-cohort)); Executive is "12 weeks self-paced" on one page ([details](https://www.masterclass.com/executive/program-details)) and "12-16 weeks" on another ([site summary](https://www.masterclass.com/llms.txt)). A lasting relationship with one expert: not offered on the pages read.
+- **AI:** On Call gives "one-on-one voice calls with an AI version of the real-life expert" ([On Call help](https://www.masterclass.com/help-center/oncall/answers/speaking-with-the-experts--id--OU-_oaj_SUC_Cz8kTm2ACw)), built from data sets made with the instructors ([accuracy](https://www.masterclass.com/help-center/oncall/answers/conversation-accuracy--id--lEGTr_-sQ9-eqJUQfCDZ9A)). Coach is a Mac app, in beta, that gives feedback based on the user's calls ([Coach](https://www.masterclass.com/coach)). Executive has an AI tutor ([details](https://www.masterclass.com/executive/program-details)). The voice supplier says over 75% of On Call users use voice ([ElevenLabs, 15 Jan 2026](https://elevenlabs.io/blog/masterclass), its own marketing).
+- **Vietnam:** all classes have English captions and some have other languages, not named ([captions](https://www.masterclass.com/help-center/masterclass/answers/subtitles-closed-caption-for-classes-on-master-class--id--yYHVYXdyTqKeUsQCZ0RnZQ)). Vietnamese, VND and local payment: `unknown`.
+- **Contradictions:** the help centre calls On Call a beta ([about](https://www.masterclass.com/help-center/oncall/answers/about-master-class-on-call--id--KKfzh9wwSBy9ds4vs6Gnzg)) while the App Store sells paid plans. The site summary lists downloadable workbooks ([site summary](https://www.masterclass.com/llms.txt)) while the help centre says guides need a paid add-on and some classes have none ([how it works](https://www.masterclass.com/help-center/masterclass/answers/how-does-master-class-work--id--GfYxwjzXQuSxglxsayS8Hg)).
+
 ### LinkedIn, Reddit, Discord, Facebook groups
 - **LinkedIn:** its help and policy pages list no mentoring or "find a mentor" feature; policies require a true identity and restrict promotional spam ([help](https://www.linkedin.com/help/linkedin), [policies](https://www.linkedin.com/legal/professional-community-policies)). A LinkedIn Learning help article for library patrons describes "expert-led courses" ([article](https://www.linkedin.com/help/learning/answer/a705966)); the main Learning help page does not use that wording. This is what the pages say, not proof that no feature exists.
 - **Discord:** the community pages are about game communities and say nothing about mentoring ([community](https://discord.com/community)).
@@ -276,7 +311,10 @@ Each line is a paraphrase unless quoted. Marketing figures are the platform's ow
 
 **What is still not verified:** the patterns and insights below, which are my interpretation and cannot be checked against a page; every `unknown` (which means "not found", not "absent"); pages that were blocked or not opened (italki's support pages, Preply's help centre, MentorCruise, Superpeer, Mentori, Meet Your Mentor, Reddit, Facebook); Trà Đá's team and mentor pages beyond the lines above; the long help-centre collections of ADPList and Codementor. Everything else in the evidence sections has now been checked against the live pages on 2026-11-20. For the paper, re-check each number at the time of citing, since pages change and some figures already drifted.
 
+**MasterClass (2027-01-02) is not part of the four rounds above.** The pages were read once, and the key lines (instructor feedback, On Call, Executive, Trustpilot, list prices) a second time. The owner has not verified it yet.
+
 ## Patterns (AI draft, `inferred`)
+*Written for the seven services read on 2026-11-20. For MasterClass, see its SWOT: it weakens pattern 4 and adds AI versions of experts to pattern 7.*
 1. **Domain scope.** ADPList spans several professional fields and Preply lists over 100 subjects, so "almost all single-domain" from the exposé is only partly supported. What none of the pages read describes is a matching approach designed to work across very different kinds of expertise. This counts against the exposé's wording, so the exposé sentence may need softening.
 2. **Pricing is set by the expert or the programme, and the platform takes a cut.** Per-minute (Codementor, Clarity), per-lesson plus subscription (Preply), credits (italki), free to start with some paid sets (ADPList), community memberships (MentorX), fixed programme prices (Trà Đá). Platform cuts stated: Clarity 15%, ADPList 10% (2023 article), MentorX 10%, Codementor 13% to 22%, Preply 33% down to 18% after a 100% first-lesson commission; italki amount unknown. This feeds the pricing work (decision [D4](../../insights/decisions/D4.md)).
 3. **Trust is built from vetting, reviews and refund rules.** All platforms read use a mix. Only italki states ID verification through a third party; Codementor states ID and payment verification. Nothing read tests whether an expert can mentor.
@@ -308,3 +346,5 @@ Read level: full = the page text was read; partial = part only. Format for the p
 | ADPList stats (19 Nov 2026) and its help-centre no-show collection | https://adplist.org/stats , https://intercom.help/adplist-community/en/collections/10445431-no-shows-and-blocking-a-mentee | full |
 | Tech.eu, Preply Series D (21 Jan 2026), a news report repeating the company's announcement | https://tech.eu/2026/01/21/ukrainian-founded-language-learning-edtech-preply-hits-12b-valuation-with-150m-series-d/ | full |
 | Trustpilot, ADPList and Codementor review pages (accessed 2026-11-20; reviews are not fact-checked) | https://www.trustpilot.com/review/adplist.org , https://www.trustpilot.com/review/codementor.io | partial (summary and first reviews) |
+| MasterClass (accessed 2027-01-02, mostly stored copies): home, help centre, On Call, Coach, Certificates, Executive, site summary, App Store listing | [masterclass.com](https://www.masterclass.com/) , [App Store](https://apps.apple.com/app/id6504948244) | partial: plans page and terms not read |
+| About MasterClass (accessed 2027-01-02): Hollywood Reporter (about 2017), Built In (2020), Contrary Research (2024), Poets&Quants (2026), ElevenLabs (2026), Dreamgrow (2026, earns affiliate commission), a job advert, Trustpilot | [THR](https://www.hollywoodreporter.com/news/what-masterclass-online-courses-pay-lure-hollywood-stars-as-teachers-993159) , [Built In](https://www.builtinsf.com/articles/masterclass-behind-scenes-coo) , [Contrary](https://research.contrary.com/reports/masterclass) , [P&Q](https://poetsandquants.com/2026/03/16/the-story-behind-chicago-booths-masterclass-new-2500-business-school-built-with-openai/?pq-category=news) , [ElevenLabs](https://elevenlabs.io/blog/masterclass) , [Dreamgrow](https://www.dreamgrow.com/masterclass-review/) , [job advert](https://job-boards.greenhouse.io/masterclass/jobs/7414613) , [Trustpilot](https://www.trustpilot.com/review/masterclass.com?page=8) | partial: read as extracts, check quotes before citing |

@@ -11,7 +11,7 @@ Show, not only tell, what each competitor offers at each step of finding and wor
 
 ## Content
 ### Scope (owner's choices, 2026-11-20)
-- **Products:** ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor; Clarity.fm and italki added 2026-12-19 (the other two services in the [competitor analysis](../competitor-analysis.md)). Nothing captured for them yet.
+- **Products:** ADPList, Preply, Codementor, MentorX.me, Trà Đá Mentor; Clarity.fm and italki added 2026-12-19 (the other two services in the [competitor analysis](../competitor-analysis.md)). Nothing captured for them yet. MasterClass added 2027-01-02 as a direct competitor; nothing captured yet.
 - **Platforms:** web and mobile app. I can only capture the web; the owner captures the phone.
 - **Uses:** evidence for the competitor analysis, flow and UX comparison, inspiration for the owner's design. Not thesis figures.
 - **Organised by feature**, one row per feature, one column per product.
@@ -26,19 +26,19 @@ Show, not only tell, what each competitor offers at each step of finding and wor
 ### Feature checklist
 Feature names are my proposal; change them before capturing. `W` = web, `M` = mobile. ☐ = not captured, ✔ = captured, `n/a` = the product has no such screen, `login` = behind a login, so the owner captures it.
 
-| # | Feature | What the screen should show | ADPList | Preply | Codementor | MentorX.me | Trà Đá | Clarity.fm | italki |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | Value proposition | Home page above the fold: who it is for and what it promises | ☐ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 2 | Pricing and fees | What the learner pays and any plan or subscription | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 3 | Mentor search and filters | The list, the filters, how results are ordered | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 4 | Mentor profile | Bio, price, reviews, badges, verification, AI mention | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 5 | Sign-up and onboarding (mentee) | Questions asked at the start; any matching quiz | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 6 | Request or match | How a mentee asks or is suggested a mentor | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 7 | Booking and scheduling | Choosing a slot, session or plan | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 8 | Chat and session room | Messaging, video room, notes, whiteboard, recording | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 9 | Dashboard and progress | What the mentee sees between sessions: goals, history, next steps | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 10 | After the session | Review, rebook, follow-up | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
-| 11 | Mentor side: sign-up and listing | How an expert applies, sets a price, packages an offer | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| # | Feature | What the screen should show | ADPList | Preply | Codementor | MentorX.me | Trà Đá | Clarity.fm | italki | MasterClass |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Value proposition | Home page above the fold: who it is for and what it promises | ☐ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 2 | Pricing and fees | What the learner pays and any plan or subscription | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 3 | Mentor search and filters | The list, the filters, how results are ordered | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 4 | Mentor profile | Bio, price, reviews, badges, verification, AI mention | ✔ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 5 | Sign-up and onboarding (mentee) | Questions asked at the start; any matching quiz | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 6 | Request or match | How a mentee asks or is suggested a mentor | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 7 | Booking and scheduling | Choosing a slot, session or plan | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 8 | Chat and session room | Messaging, video room, notes, whiteboard, recording | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 9 | Dashboard and progress | What the mentee sees between sessions: goals, history, next steps | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 10 | After the session | Review, rebook, follow-up | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
+| 11 | Mentor side: sign-up and listing | How an expert applies, sets a price, packages an offer | ✔ W ☐ M | ☐ W ☐ M | ✔ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M | ☐ W ☐ M |
 
 I expect rows 1 to 4 to be mostly public and 5 to 11 mostly behind a login. That is a guess; I will mark `login` when I find out.
 
@@ -76,6 +76,11 @@ Draft on 2026-11-20. I have not seen any screen behind a login, so each line say
 **Clarity.fm and italki (new, no accounts)**
 - Public pages only so far. The analysis read Clarity.fm in a browser and italki's support pages returned 403, so expect some pages to be yours. Rows 1 to 4 are the first to try; no sign-up without your decision.
 
+**MasterClass (new, no account)**
+- My cloud browser cannot open the site, so no screens yet. Public pages to capture first: home (row 1), the plans page (row 2), the class catalogue (row 3), one instructor page (row 4), the first step of the On Call quiz (row 5), and the Executive page (row 2).
+- Row 6 to 10: capture only if you choose to open an account. Look for what replaces a person: AI feedback, progress, peer community. Stop before paying, and do not start a trial that renews on its own.
+- Row 11: look for any page where an expert can apply to teach. I found none; if there is none, write `n/a`.
+
 **Codementor, MentorX.me, Trà Đá Mentor (no accounts yet)**
 - **Trà Đá:** open the "Đăng ký tại đây" form from the home page and screenshot the first screen. Do not submit it. This is row 5.
 - **MentorX.me:** the sign-up page (row 5) is public. Screenshot it without creating an account.
@@ -87,7 +92,7 @@ Draft on 2026-11-20. I have not seen any screen behind a login, so each line say
 - If a product has no app, write `n/a (no app found)` rather than leaving it blank.
 
 ### File names
-Drop files in the competitor's own folder (`adplist/`, `preply/`, `codementor/`, `mentorx/`, `trada/`, `clarity/`, `italki/`; make a new one for a new competitor). Start with the feature number so the report shows them in order, then the product, then the platform: `03-search-adplist-web.png`, `03-search-adplist-app.png`. Lower case, joined with hyphens. For each file add one line in the log below.
+Drop files in the competitor's own folder (`adplist/`, `preply/`, `codementor/`, `mentorx/`, `trada/`, `clarity/`, `italki/`, `masterclass/`; make a new one for a new competitor). Start with the feature number so the report shows them in order, then the product, then the platform: `03-search-adplist-web.png`, `03-search-adplist-app.png`. Lower case, joined with hyphens. For each file add one line in the log below.
 
 ### Capture log
 | File | Feature | Product | Platform | URL or app version | Date | Captured by | What it proves or inspires |
