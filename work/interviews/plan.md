@@ -32,7 +32,7 @@ Reported by the owner on 2026-12-26. Codes only: the names stay in the owner's s
 
 | Code | Date | Time | Language | Length | Fields from the screener | Consent | State |
 |---|---|---|---|---|---|---|---|
-| I01 | Tue 29 Dec 2026 | `unknown` | `unknown` | `unknown` | `unknown` | not confirmed | Booked; also the mentor pilot |
+| I01 | Tue 29 Dec 2026 | `unknown` | `unknown` | `unknown` | `unknown` | not confirmed | Done, transcript made (owner, 2027-01-02); also the mentor pilot |
 | I02 | Sat 2 Jan 2027 | `unknown` | `unknown` | `unknown` | `unknown` | not confirmed | Booked |
 | I03 | Sat 2 Jan 2027 | `unknown` | `unknown` | `unknown` | `unknown` | not confirmed | Booked |
 
