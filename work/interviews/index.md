@@ -5,12 +5,12 @@ stage: "Discover"
 status: "draft"
 summary: "Step 1.4: mentor and mentee interviews in English or Vietnamese, from 29 December 2026 to 17 January 2027. Plan, two guides, run sheet and, later, synthesis are in this folder."
 takeaways:
-  - "Two guides, each in a 45-minute and a 30-minute version: nine must-ask questions in 45 minutes; in 30 minutes, six for mentors and seven for mentees."
+  - "Two guides, each in a 45-minute and a 30-minute version: in 45 minutes, thirteen must-ask questions for mentors and nine for mentees; in 30 minutes, nine and seven."
   - "Three things block the first interview: the supervisor's answer on ethics and retention, the contact email in the consent, and the recording and transcription tool."
-  - "Three mentors are booked: I01 on 29 December, I02 and I03 on 2 January. No interview has been run yet; I01 also tests the mentor guide."
+  - "Three mentors are booked: I01 on 29 December, I02 and I03 on 2 January. I01 is done and has a transcript; it also tested the mentor guide."
 supports: []
 ---
-*Discover, step 1.4. AI draft on 2026-11-21, updated 2026-12-26. Work card for the mentor and mentee interviews; keep every interview file in this folder, except transcripts (see Where the data goes). Since 2026-12-26 everything for participants exists in English and Vietnamese. Each participant chooses the language (owner's choice); use it for the whole interview and note which one. Nothing here is evidence: no interview has been run. Owner decides.*
+*Discover, step 1.4. AI draft on 2026-11-21, updated 2027-01-02. Work card for the mentor and mentee interviews; keep every interview file in this folder, except transcripts (see Where the data goes). Since 2026-12-26 everything for participants exists in English and Vietnamese. Each participant chooses the language (owner's choice); use it for the whole interview and note which one. Nothing here is evidence yet: I01 is done, but no transcript has been analysed. Owner decides.*
 
 *Feeds research questions: T1.1, T1.2, T2.1, T3.1, T3.2, T3.3, T5.1, T7.1, T7.2, RQ1, RQ2, RQ3, RQ4, RQ6, RQ7, RQ8, RQ9, and T4.1 through the choice of domains. See [Research questions](../research-questions.md).*
 
